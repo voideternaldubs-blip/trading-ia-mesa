@@ -17,8 +17,8 @@
   {
    "robo": "Foguete v2 (Binance demo)",
    "inicial": 100.0,
-   "atual": 102.34,
-   "retorno_pct": 2.34,
+   "atual": 102.4,
+   "retorno_pct": 2.4,
    "operacoes": 51,
    "acerto_pct": 13.7,
    "ganho_medio": 0.06,
