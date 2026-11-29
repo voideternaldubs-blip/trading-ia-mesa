@@ -1,11 +1,11 @@
 {
  "versao": 2,
  "conta": {
-  "caixa": 46.29374802996053,
+  "caixa": 46.307667236257124,
   "cofre": 50.0,
   "marca_dobra": 100.0,
   "taxas": 0.5334569557545003,
-  "funding": -0.19253512303110004,
+  "funding": -0.20645432932770008,
   "status": "ATIVO",
   "pausa_ate": null,
   "inicio": "2026-11-26T03:14"
@@ -3506,7 +3506,7 @@
   "em": "2026-11-29T00:00"
  },
  "ultima_4h": 1795910400000,
- "ultimo_minuto": 1795910400000,
+ "ultimo_minuto": 1795910760000,
  "hist": [
   {
    "quando": "2026-11-26T03:14",
@@ -7371,6 +7371,12 @@
    "valor": 102.6,
    "foguete": 52.6,
    "exposicao": 475.62
+  },
+  {
+   "quando": "2026-11-29T00:06",
+   "valor": 102.6,
+   "foguete": 52.6,
+   "exposicao": 475.63
   }
  ],
  "filtros": {
@@ -7429,7 +7435,7 @@
  },
  "demo": {
   "saldo": 4921.32802009,
-  "pnl_aberto": 6.49985061,
-  "disponivel": 4907.03309662
+  "pnl_aberto": 6.36880735,
+  "disponivel": 4906.90088906
  }
 }
