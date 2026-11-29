@@ -1,55 +1,5 @@
 [
  {
-  "quando": "2026-11-28T07:40",
-  "simbolo": "UNIUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:40",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:40",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:46",
-  "simbolo": "UNIUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:46",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:46",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:52",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:52",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:52",
-  "simbolo": "UNIUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T07:58",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
   "quando": "2026-11-28T07:58",
   "simbolo": "BTCUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
@@ -10102,5 +10052,91 @@
   "quando": "2026-11-29T11:33",
   "simbolo": "ETHUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "BNBUSDT",
+  "lado": "BUY",
+  "qtd": 0.03,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 2687523198
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "SOLUSDT",
+  "lado": "BUY",
+  "qtd": 0.09,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 4253112915
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "DOGEUSDT",
+  "lado": "BUY",
+  "qtd": 185.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 2400661383
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "ENAUSDT",
+  "lado": "BUY",
+  "qtd": 116.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 547051982
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "BTCUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "XRPUSDT",
+  "lado": "BUY",
+  "qtd": 13.3,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 3552778530
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "WLDUSDT",
+  "lado": "BUY",
+  "qtd": 51.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 559264415
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "UNIUSDT",
+  "lado": "BUY",
+  "qtd": 1.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 501299137
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "ADAUSDT",
+  "lado": "BUY",
+  "qtd": 57.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 1344662902
+ },
+ {
+  "quando": "2026-11-29T11:39",
+  "simbolo": "ZECUSDT",
+  "lado": "BUY",
+  "qtd": 0.01,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 3005055484
  }
 ]
