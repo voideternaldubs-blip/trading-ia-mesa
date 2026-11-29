@@ -1,21 +1,21 @@
 {
- "gerado": "2026-11-29T02:46",
- "segundos": 71,
+ "gerado": "2026-11-29T03:16",
+ "segundos": 82,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 8
+   "usados_hoje": 9
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 13
+   "usados_hoje": 14
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 9
+   "usados_hoje": 10
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 9
+   "usados_hoje": 10
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 59324.26,
+     "preco": 59410.23,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": -1.17,
-     "var_7d_pct": -0.06,
+     "var_24h_pct": -1.03,
+     "var_7d_pct": 0.08,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.06,
-     "chance_stop_compra": 0.52,
-     "chance_alvo_venda": 0.04,
-     "chance_stop_venda": 0.52,
-     "valor_esperado_compra": -0.0,
-     "valor_esperado_venda": -0.05,
+     "chance_alvo_compra": 0.08,
+     "chance_stop_compra": 0.56,
+     "chance_alvo_venda": 0.06,
+     "chance_stop_venda": 0.5,
+     "valor_esperado_compra": -0.03,
+     "valor_esperado_venda": 0.03,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Bitcoin e Ethereum encerram semana volátil em queda com saídas de ETF e demanda fraca pesam",
-      "Bitcoin cai abaixo de suas mínimas de junho quando o Crypto Fear & Greed Index atinge 9",
-      "Peter Schiff: \"Muitas razões para vender Bitcoin e Ethereum\"... 8-9 dias consecutivos de saídas de ETF",
-      "O que o relatório de empregos dos EUA de 4 de dezembro poderia mudar para o Bitcoin"
+      "Tether compra mais US$ 10 milhões em ações da mineradora de bitcoin Bitdeer",
+      "Previsão do preço do Bitcoin: o BTC conseguirá alcançar o Nasdaq antes de dezembro?",
+      "Previsão do preço do Bitcoin: mês mais fraco desde junho de 2022",
+      "Scaramucci afirma que o JPMorgan está construindo um grande negócio de Bitcoin - JPMorgan Chase (NYSE:JPM)"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
@@ -95,37 +95,35 @@
      "simbolo": "BTCUSDT",
      "decisao": "VENDA",
      "confianca": 3,
-     "motivo": "Tendência negativa e histórico positivo de vendas",
+     "motivo": "Tendência negativa indica venda",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T02:44",
-     "ev_escolhido": -0.05,
+     "quando": "2026-11-29T03:15",
+     "ev_escolhido": 0.03,
      "comite": {
-      "aprova": false,
-      "motivo": "Tendência 4h negativa, porém o valor esperado da venda não confirma o veredito",
+      "aprova": true,
+      "motivo": "Tendência 4h negativa e valor esperado de venda positivo confirmam a decisão",
       "cerebro": "GPT-OSS 120B"
-     },
-     "vetado": true
+     }
     },
     {
      "moeda": "ETH",
-     "preco": 1644.13,
+     "preco": 1647.46,
      "stop_pct": 3.41,
-     "alvo_pct": 10.24,
-     "var_24h_pct": -1.31,
-     "var_7d_pct": -1.04,
+     "alvo_pct": 10.23,
+     "var_24h_pct": -1.11,
+     "var_7d_pct": -0.84,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.1,
-     "chance_stop_compra": 0.56,
+     "chance_stop_compra": 0.57,
      "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.61,
-     "valor_esperado_compra": 0.07,
-     "valor_esperado_venda": -0.13,
-     "financiamento_pct": 0.0093,
+     "chance_stop_venda": 0.53,
+     "valor_esperado_compra": 0.03,
+     "valor_esperado_venda": 0.1,
+     "financiamento_pct": 0.01,
      "noticias": [
-      "Bitcoin e Ethereum encerram semana volátil em queda com saídas de ETF e demanda fraca pesam",
       "Queda clássica do Ethereum explicada pelo amplo retrocesso da criptografia",
       "Vitalik Buterin alerta contra um grande risco de criptografia antes do Ethereum Glamsterdam",
-      "Peter Schiff: \"Muitas razões para vender Bitcoin e Ethereum\"... 8-9 dias consecutivos de saídas de ETF"
+      "Vitalik Buterin exorta Ethereum a não apressar Glamsterdam"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
@@ -163,35 +161,35 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nesta moeda estão errando e o mercado está em pânico extremo, sem vantagem clara.",
+     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nessa moeda têm errado consistentemente, indicando reversão ou falta de vantagem clara.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-11-29T02:44",
+     "quando": "2026-11-29T03:15",
      "ev_escolhido": 0
     },
     {
      "moeda": "WLFI",
-     "preco": 0.0167,
+     "preco": 0.0178,
      "stop_pct": 12.0,
      "alvo_pct": 36.0,
-     "var_24h_pct": -51.45,
-     "var_7d_pct": -62.22,
+     "var_24h_pct": -48.26,
+     "var_7d_pct": -59.73,
      "tendencia_4h": -1.0,
-     "chance_alvo_compra": 0.0,
-     "chance_stop_compra": 0.14,
+     "chance_alvo_compra": 0.01,
+     "chance_stop_compra": 0.2,
      "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.37,
-     "valor_esperado_compra": 0.33,
-     "valor_esperado_venda": -0.08,
+     "chance_stop_venda": 0.29,
+     "valor_esperado_compra": 0.21,
+     "valor_esperado_venda": 0.06,
      "financiamento_pct": 0.005,
      "noticias": [],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [],
      "simbolo": "WLFIUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "confianca": 3,
+     "motivo": "Tendência é de queda, mas após desabar quase 60% na semana a venda não oferece vantagem clara: valor esperado perto de zero e risco forte de repique.",
      "cerebro": "GLM 5.3",
-     "quando": "2026-11-29T02:46",
+     "quando": "2026-11-29T03:16",
      "ev_escolhido": 0
     }
    ]
@@ -199,7 +197,9 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": []
+   "ranking": [
+    "BTCUSDT"
+   ]
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -212,10 +212,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 155,
-   "acertos": 88,
-   "soma_pct": 241.69,
-   "acerto_pct": 56.8
+   "vereditos": 156,
+   "acertos": 89,
+   "soma_pct": 244.94,
+   "acerto_pct": 57.1
   },
   "Qwen 27B": {
    "vereditos": 82,
@@ -7564,7 +7564,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 752.67,
    "quando": "2026-11-28T03:06",
-   "resultado": null
+   "resultado": 3.25
   },
   {
    "simbolo": "XRPUSDT",
@@ -10112,11 +10112,38 @@
    "preco": 0.0167,
    "quando": "2026-11-29T02:46",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 59410.23,
+   "quando": "2026-11-29T03:15",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1647.46,
+   "quando": "2026-11-29T03:15",
+   "resultado": null
+  },
+  {
+   "simbolo": "WLFIUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GLM 5.3",
+   "preco": 0.0178,
+   "quando": "2026-11-29T03:16",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.567,
+   "GPT-OSS 20B": 0.57,
    "Qwen 27B": 0.488,
    "GLM 5.3": 0.375
   },
