@@ -1,21 +1,21 @@
 {
- "gerado": "2026-11-29T00:02",
- "segundos": 99,
+ "gerado": "2026-11-29T00:33",
+ "segundos": 98,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 1
+   "usados_hoje": 2
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 2
+   "usados_hoje": 4
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 1
+   "usados_hoje": 2
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 1
+   "usados_hoje": 2
   }
  },
  "andares": {
@@ -40,32 +40,27 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 59316.01,
+     "preco": 59192.87,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": -1.19,
-     "var_7d_pct": -0.07,
+     "var_24h_pct": -1.39,
+     "var_7d_pct": -0.28,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.09,
-     "chance_stop_compra": 0.5,
-     "chance_alvo_venda": 0.05,
-     "chance_stop_venda": 0.49,
-     "valor_esperado_compra": 0.1,
-     "valor_esperado_venda": 0.07,
+     "chance_alvo_compra": 0.08,
+     "chance_stop_compra": 0.54,
+     "chance_alvo_venda": 0.04,
+     "chance_stop_venda": 0.55,
+     "valor_esperado_compra": 0.05,
+     "valor_esperado_venda": -0.05,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Bitcoin cai abaixo de US$ 60.000 enquanto saídas de ETF atingem US$ 5,8 bilhões e baleias se dividem na direção",
       "Dois mineradores de Bitcoin Solo atingiram US$ 376 mil em jackpots quando a contagem de 2026 chega a 41",
       "Bitcoin a US$ 60 mil – Por que o medo da multidão e o posicionamento de mercado contam histórias diferentes",
-      "Blackrock lidera êxodo recorde de ETF de Bitcoin de US$ 5,78 bilhões com saída de US$ 4,83 bilhões",
-      "Previsão do preço do Bitcoin: o BTC corre o risco de cair para US$ 50 mil com a capitulação das baleias"
+      "Blackrock lidera êxodo recorde de ETF de Bitcoin de US$ 5,78 bilhões com saída de US$ 4,83 bilhões"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "VENDA",
-       "resultado_24h_pct": 3.85
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
@@ -90,35 +85,41 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
        "resultado_24h_pct": 1.0
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "VENDA",
+       "resultado_24h_pct": 1.23
       }
      ],
      "simbolo": "BTCUSDT",
      "decisao": "VENDA",
-     "confianca": 4,
-     "motivo": "Tendência de queda e histórico de sucesso ao vender",
+     "confianca": 3,
+     "motivo": "Tendência negativa indica venda, EV próximo a zero",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T00:00",
-     "ev_escolhido": 0.07,
+     "quando": "2026-11-29T00:32",
+     "ev_escolhido": -0.05,
      "comite": {
-      "aprova": true,
-      "motivo": "Tendência e valor esperado suportam a venda",
+      "aprova": false,
+      "motivo": "Tendência e EV de venda não concordam",
       "cerebro": "GPT-OSS 120B"
-     }
+     },
+     "vetado": true
     },
     {
      "moeda": "ETH",
-     "preco": 1646.35,
-     "stop_pct": 3.33,
-     "alvo_pct": 9.98,
-     "var_24h_pct": -1.18,
-     "var_7d_pct": -0.91,
+     "preco": 1640.22,
+     "stop_pct": 3.4,
+     "alvo_pct": 10.2,
+     "var_24h_pct": -1.55,
+     "var_7d_pct": -1.28,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
+     "chance_alvo_compra": 0.09,
      "chance_stop_compra": 0.58,
      "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.6,
-     "valor_esperado_compra": 0.05,
-     "valor_esperado_venda": -0.05,
+     "chance_stop_venda": 0.57,
+     "valor_esperado_compra": -0.04,
+     "valor_esperado_venda": 0.02,
      "financiamento_pct": 0.01,
      "noticias": [
       "Queda clássica do Ethereum explicada pelo amplo retrocesso da criptografia",
@@ -160,36 +161,36 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nessa moeda têm errado consistentemente, indicando falta de vantagem clara.",
+     "confianca": 5,
+     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nessa moeda estão errando e o valor esperado é neutro.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-11-29T00:00",
+     "quando": "2026-11-29T00:32",
      "ev_escolhido": 0
     },
     {
      "moeda": "WLFI",
-     "preco": 0.0169,
+     "preco": 0.0161,
      "stop_pct": 12.0,
      "alvo_pct": 36.0,
-     "var_24h_pct": -50.87,
-     "var_7d_pct": -61.76,
+     "var_24h_pct": -53.2,
+     "var_7d_pct": -63.57,
      "tendencia_4h": -1.0,
      "chance_alvo_compra": 0.0,
-     "chance_stop_compra": 0.17,
-     "chance_alvo_venda": 0.08,
-     "chance_stop_venda": 0.3,
-     "valor_esperado_compra": 0.25,
-     "valor_esperado_venda": -0.03,
-     "financiamento_pct": -0.009,
+     "chance_stop_compra": 0.18,
+     "chance_alvo_venda": 0.07,
+     "chance_stop_venda": 0.31,
+     "valor_esperado_compra": 0.21,
+     "valor_esperado_venda": -0.11,
+     "financiamento_pct": -0.0189,
      "noticias": [],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [],
      "simbolo": "WLFIUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Trend indica queda e não há vantagem esperada",
+     "confianca": 4,
+     "motivo": "Tendência negativa e expectativa de perda na venda",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T00:02",
+     "quando": "2026-11-29T00:33",
      "ev_escolhido": 0
     }
    ]
@@ -197,9 +198,7 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": [
-    "BTCUSDT"
-   ]
+   "ranking": []
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -212,10 +211,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 151,
-   "acertos": 84,
-   "soma_pct": 235.24,
-   "acerto_pct": 55.6
+   "vereditos": 152,
+   "acertos": 85,
+   "soma_pct": 236.47,
+   "acerto_pct": 55.9
   },
   "Qwen 27B": {
    "vereditos": 82,
@@ -7177,7 +7176,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 59930.19,
    "quando": "2026-11-28T00:21",
-   "resultado": null
+   "resultado": 1.23
   },
   {
    "simbolo": "ETHUSDT",
@@ -9896,11 +9895,38 @@
    "preco": 0.0169,
    "quando": "2026-11-29T00:02",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 59192.87,
+   "quando": "2026-11-29T00:32",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1640.22,
+   "quando": "2026-11-29T00:32",
+   "resultado": null
+  },
+  {
+   "simbolo": "WLFIUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 0.0161,
+   "quando": "2026-11-29T00:33",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.556,
+   "GPT-OSS 20B": 0.558,
    "Qwen 27B": 0.488,
    "GLM 5.3": 0.375
   },
