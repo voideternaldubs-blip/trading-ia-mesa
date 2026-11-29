@@ -1,6 +1,6 @@
 {
- "gerado": "2026-11-29T19:12",
- "segundos": 99,
+ "gerado": "2026-11-29T19:22",
+ "segundos": 26,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 96
+   "usados_hoje": 98
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 56
+   "usados_hoje": 57
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 43
+   "usados_hoje": 44
   }
  },
  "andares": {
@@ -40,32 +40,27 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 60650.0,
+     "preco": 60536.01,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 2.2,
-     "var_7d_pct": -0.14,
+     "var_24h_pct": 2.01,
+     "var_7d_pct": -0.33,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.07,
-     "chance_stop_compra": 0.5,
-     "chance_alvo_venda": 0.05,
-     "chance_stop_venda": 0.53,
-     "valor_esperado_compra": 0.07,
-     "valor_esperado_venda": -0.04,
-     "financiamento_pct": -0.0168,
+     "chance_alvo_compra": 0.08,
+     "chance_stop_compra": 0.53,
+     "chance_alvo_venda": 0.04,
+     "chance_stop_venda": 0.54,
+     "valor_esperado_compra": 0.04,
+     "valor_esperado_venda": -0.03,
+     "financiamento_pct": -0.0154,
      "noticias": [
+      "Preço do Bitcoin: US$ 257 milhões em liquidações curtas em risco acima de US$ 59.900",
       "Pequena ilha caribenha recorre ao magnata do Bitcoin para ajudar a salvar sua economia quando o programa de cidadania termina - ABC News",
       "Estratégia enfrenta liquidação MSCI de US$ 1,6 bilhão enquanto Saylor provoca compra de Bitcoin",
-      "Pequena ilha caribenha recorre ao magnata do Bitcoin para ajudar a salvar sua economia quando o programa de cidadania termina",
-      "Carteira Bitcoin acorda após 16 anos, alimentando temores de ataques quânticos"
+      "Pequena ilha caribenha recorre ao magnata do Bitcoin para ajudar a salvar sua economia quando o programa de cidadania termina"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "VENDA",
-       "resultado_24h_pct": -0.85
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
@@ -90,31 +85,36 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
        "resultado_24h_pct": -1.96
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "VENDA",
+       "resultado_24h_pct": -2.29
       }
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Sem vantagem clara, evitando risco",
+     "motivo": "Trend baixa, mas sem vantagem esperada",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T19:11",
+     "quando": "2026-11-29T19:22",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1672.73,
+     "preco": 1669.74,
      "stop_pct": 3.35,
-     "alvo_pct": 10.04,
-     "var_24h_pct": 1.56,
-     "var_7d_pct": -2.51,
+     "alvo_pct": 10.06,
+     "var_24h_pct": 1.38,
+     "var_7d_pct": -2.68,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.12,
-     "chance_stop_compra": 0.57,
-     "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.08,
-     "valor_esperado_venda": -0.0,
-     "financiamento_pct": -0.002,
+     "chance_alvo_compra": 0.11,
+     "chance_stop_compra": 0.58,
+     "chance_alvo_venda": 0.07,
+     "chance_stop_venda": 0.59,
+     "valor_esperado_compra": 0.03,
+     "valor_esperado_venda": -0.1,
+     "financiamento_pct": -0.0023,
      "noticias": [
       "endereço público Ethereum - GlobeNewswire"
      ],
@@ -154,25 +154,25 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 2,
-     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nessa moeda têm sofrido correções de alta, eliminando a vantagem estatística.",
+     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que as vendas anteriores resultaram em perdas, indicando que o preço está resistindo à queda.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-11-29T19:11",
+     "quando": "2026-11-29T19:22",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 72.65,
-     "stop_pct": 3.44,
-     "alvo_pct": 10.32,
-     "var_24h_pct": 2.98,
-     "var_7d_pct": 3.31,
+     "preco": 72.46,
+     "stop_pct": 3.45,
+     "alvo_pct": 10.35,
+     "var_24h_pct": 2.71,
+     "var_7d_pct": 3.04,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.59,
-     "chance_alvo_venda": 0.1,
-     "chance_stop_venda": 0.63,
-     "valor_esperado_compra": 0.03,
-     "valor_esperado_venda": -0.06,
+     "chance_alvo_compra": 0.16,
+     "chance_stop_compra": 0.6,
+     "chance_alvo_venda": 0.11,
+     "chance_stop_venda": 0.64,
+     "valor_esperado_compra": 0.12,
+     "valor_esperado_venda": -0.08,
      "financiamento_pct": 0.01,
      "noticias": [
       "O cofundador da Solana, Anatoly Yakovenko, descreve a visão para um fundo de índice global on-chain"
@@ -211,33 +211,28 @@
       }
      ],
      "simbolo": "SOLUSDT",
-     "decisao": "VENDA",
-     "confianca": 3,
-     "motivo": "Tendência negativa indica venda",
-     "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T19:12",
-     "ev_escolhido": -0.06,
-     "comite": {
-      "aprova": true,
-      "motivo": "Tendência e valor esperado confirmam a venda",
-      "cerebro": "GPT-OSS 120B"
-     }
+     "decisao": "FORA",
+     "confianca": 1,
+     "motivo": "",
+     "cerebro": "GLM 5.3",
+     "quando": "2026-11-29T19:22",
+     "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 760.86,
-     "stop_pct": 6.78,
-     "alvo_pct": 20.34,
-     "var_24h_pct": 5.45,
-     "var_7d_pct": -3.48,
+     "preco": 754.91,
+     "stop_pct": 6.86,
+     "alvo_pct": 20.57,
+     "var_24h_pct": 4.63,
+     "var_7d_pct": -4.23,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
+     "chance_alvo_compra": 0.1,
      "chance_stop_compra": 0.58,
      "chance_alvo_venda": 0.07,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.03,
-     "valor_esperado_venda": 0.0,
-     "financiamento_pct": -0.0077,
+     "chance_stop_venda": 0.56,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": -0.01,
+     "financiamento_pct": -0.0049,
      "noticias": [],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
@@ -277,7 +272,7 @@
      "confianca": 3,
      "motivo": "Sem vantagem clara, melhor ficar fora",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T19:11",
+     "quando": "2026-11-29T19:22",
      "ev_escolhido": 0
     }
    ]
@@ -285,9 +280,7 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": [
-    "SOLUSDT"
-   ]
+   "ranking": []
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -11379,11 +11372,47 @@
    "preco": 760.86,
    "quando": "2026-11-29T19:11",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 60536.01,
+   "quando": "2026-11-29T19:22",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "Qwen 27B",
+   "preco": 1669.74,
+   "quando": "2026-11-29T19:22",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 72.46,
+   "quando": "2026-11-29T19:22",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 754.91,
+   "quando": "2026-11-29T19:22",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.599,
+   "GPT-OSS 20B": 0.596,
    "Qwen 27B": 0.477,
    "GLM 5.3": 0.375
   },
