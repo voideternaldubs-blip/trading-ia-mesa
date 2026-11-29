@@ -1,11 +1,6 @@
 [
  {
   "quando": "2026-11-28T10:08",
-  "simbolo": "ADAUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T10:08",
   "simbolo": "BNBUSDT",
   "lado": "SELL",
   "qtd": 0.01,
@@ -10176,6 +10171,11 @@
  },
  {
   "quando": "2026-11-29T15:15",
+  "simbolo": "BTCUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T15:21",
   "simbolo": "BTCUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
  }
