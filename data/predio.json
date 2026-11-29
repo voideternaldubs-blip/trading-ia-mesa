@@ -1,6 +1,6 @@
 {
- "gerado": "2026-11-29T13:50",
- "segundos": 99,
+ "gerado": "2026-11-29T14:20",
+ "segundos": 98,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 63
+   "usados_hoje": 65
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 41
+   "usados_hoje": 42
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 28
+   "usados_hoje": 29
   }
  },
  "andares": {
@@ -40,32 +40,27 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 59483.66,
+     "preco": 59634.65,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": -0.02,
-     "var_7d_pct": -2.32,
+     "var_24h_pct": 0.23,
+     "var_7d_pct": -2.07,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.08,
+     "chance_alvo_compra": 0.06,
      "chance_stop_compra": 0.56,
-     "chance_alvo_venda": 0.04,
-     "chance_stop_venda": 0.5,
-     "valor_esperado_compra": -0.03,
-     "valor_esperado_venda": 0.03,
-     "financiamento_pct": 0.0025,
+     "chance_alvo_venda": 0.05,
+     "chance_stop_venda": 0.52,
+     "valor_esperado_compra": -0.08,
+     "valor_esperado_venda": -0.01,
+     "financiamento_pct": -0.0024,
      "noticias": [
-      "'Momento FTX' - o império criptográfico de Donald Trump está desabando repentinamente enquanto os temores da 'espiral da morte' provocam pânico no preço do Bitcoin",
-      "Carteira de Bitcoin inativa movimenta US$ 3 mil após 16 anos",
-      "Bitcoin é negociado com desconto na Coinbase por 50 das 57 semanas, mostram dados da CryptoQuant",
-      "Ethereum Whale sai da participação de 11.106 ETH em meio a questões de perda"
+      "Previsão do preço do Bitcoin: 11,1 milhões de BTC agora estão com prejuízo",
+      "Reservas da Crypto.com questionadas: Bitcoin de US$ 15 mil, disputa de 4 dias",
+      "O preço do Bitcoin oscila perto de US$ 59 mil, enquanto as perdas dos investidores alimentam o debate mais profundo",
+      "'Momento FTX' - o império criptográfico de Donald Trump está desabando repentinamente enquanto os temores da 'espiral da morte' provocam pânico no preço do Bitcoin"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "VENDA",
-       "resultado_24h_pct": 0.6
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
@@ -90,34 +85,37 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
        "resultado_24h_pct": -0.55
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "VENDA",
+       "resultado_24h_pct": -0.9
       }
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "confianca": 3,
+     "motivo": "Sem vantagem clara e risco de stop alto",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T13:48",
+     "quando": "2026-11-29T14:18",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1651.66,
-     "stop_pct": 3.37,
-     "alvo_pct": 10.1,
-     "var_24h_pct": 0.04,
-     "var_7d_pct": -3.88,
+     "preco": 1652.6,
+     "stop_pct": 3.36,
+     "alvo_pct": 10.09,
+     "var_24h_pct": 0.1,
+     "var_7d_pct": -3.83,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.12,
+     "chance_alvo_compra": 0.09,
      "chance_stop_compra": 0.59,
-     "chance_alvo_venda": 0.07,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.06,
-     "valor_esperado_venda": -0.04,
-     "financiamento_pct": -0.0005,
-     "noticias": [
-      "Ethereum Whale sai da participação de 11.106 ETH em meio a questões de perda"
-     ],
+     "chance_alvo_venda": 0.1,
+     "chance_stop_venda": 0.57,
+     "valor_esperado_compra": -0.02,
+     "valor_esperado_venda": 0.01,
+     "financiamento_pct": 0.0003,
+     "noticias": [],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
       {
@@ -153,27 +151,27 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 2,
-     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nesta moeda têm errado consistentemente, e o valor esperado é fraco demais para arriscar.",
+     "confianca": 5,
+     "motivo": "A tendência aponta queda, mas o histórico recente mostra que vendas nessa moeda estão errando consistentemente, indicando reversão ou lateralização perigosa.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-11-29T13:48",
+     "quando": "2026-11-29T14:18",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 71.39,
-     "stop_pct": 3.43,
-     "alvo_pct": 10.28,
-     "var_24h_pct": 0.98,
-     "var_7d_pct": 1.52,
+     "preco": 71.59,
+     "stop_pct": 3.42,
+     "alvo_pct": 10.25,
+     "var_24h_pct": 1.26,
+     "var_7d_pct": 1.81,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.11,
-     "chance_stop_compra": 0.62,
+     "chance_alvo_compra": 0.13,
+     "chance_stop_compra": 0.63,
      "chance_alvo_venda": 0.1,
-     "chance_stop_venda": 0.62,
-     "valor_esperado_compra": -0.07,
-     "valor_esperado_venda": -0.04,
-     "financiamento_pct": 0.0084,
+     "chance_stop_venda": 0.61,
+     "valor_esperado_compra": -0.02,
+     "valor_esperado_venda": -0.03,
+     "financiamento_pct": 0.0034,
      "noticias": [
       "O cofundador da Solana, Anatoly Yakovenko, descreve a visão para um fundo de índice global on-chain"
      ],
@@ -215,7 +213,7 @@
      "confianca": 3,
      "motivo": "Sem vantagem clara diante da tendência negativa e valor esperado próximo de zero",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T13:50",
+     "quando": "2026-11-29T14:20",
      "ev_escolhido": 0
     }
    ]
@@ -236,10 +234,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 192,
+   "vereditos": 193,
    "acertos": 123,
-   "soma_pct": 304.46,
-   "acerto_pct": 64.1
+   "soma_pct": 303.56,
+   "acerto_pct": 63.7
   },
   "Qwen 27B": {
    "vereditos": 84,
@@ -9037,7 +9035,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 59100.0,
    "quando": "2026-11-28T14:09",
-   "resultado": null
+   "resultado": -0.9
   },
   {
    "simbolo": "ETHUSDT",
@@ -10883,11 +10881,38 @@
    "preco": 71.39,
    "quando": "2026-11-29T13:50",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 59634.65,
+   "quando": "2026-11-29T14:18",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1652.6,
+   "quando": "2026-11-29T14:18",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 71.59,
+   "quando": "2026-11-29T14:20",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.639,
+   "GPT-OSS 20B": 0.636,
    "Qwen 27B": 0.477,
    "GLM 5.3": 0.375
   },
