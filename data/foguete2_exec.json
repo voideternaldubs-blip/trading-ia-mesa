@@ -1,40 +1,5 @@
 [
  {
-  "quando": "2026-11-27T22:41",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-27T22:41",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-27T22:47",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-27T22:47",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-27T22:47",
-  "simbolo": "UNIUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-27T22:53",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-27T22:53",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
   "quando": "2026-11-27T22:53",
   "simbolo": "UNIUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
@@ -10018,5 +9983,40 @@
   "quando": "2026-11-29T05:59",
   "simbolo": "BTCUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T06:05",
+  "simbolo": "NEARUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T06:05",
+  "simbolo": "ZECUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T06:05",
+  "simbolo": "SOLUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T06:05",
+  "simbolo": "BTCUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T06:05",
+  "simbolo": "ETHUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T06:05",
+  "simbolo": "ADAUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T06:05",
+  "simbolo": "XRPUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
  }
 ]
