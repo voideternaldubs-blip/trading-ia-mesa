@@ -1,59 +1,77 @@
 {
- "gerado": "2026-11-29T05:29",
+ "gerado": "2026-11-29T06:15",
  "eventos": [
   {
-   "quando": "2026-11-23T09:45",
-   "titulo": "Flash Manufacturing PMI",
-   "nome": "Flash Manufacturing PMI",
-   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "quando": "2026-12-01T10:00",
+   "titulo": "ISM Manufacturing PMI",
+   "nome": "Índice ISM (indústria/serviços)",
+   "explica": "Mostra se as empresas estão crescendo (acima de 50) ou encolhendo.",
    "impacto": "médio",
-   "previsto": "54.5",
-   "anterior": "56.0"
+   "previsto": "55.2",
+   "anterior": "55.5"
   },
   {
-   "quando": "2026-11-23T09:45",
-   "titulo": "Flash Services PMI",
-   "nome": "Flash Services PMI",
+   "quando": "2026-12-01T10:00",
+   "titulo": "JOLTS Job Openings",
+   "nome": "JOLTS Job Openings",
    "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
    "impacto": "médio",
-   "previsto": "55.6",
-   "anterior": "57.9"
+   "previsto": "7.49M",
+   "anterior": "7.52M"
   },
   {
-   "quando": "2026-11-24T10:00",
-   "titulo": "CB Consumer Confidence",
-   "nome": "CB Consumer Confidence",
-   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "quando": "2026-12-03T10:00",
+   "titulo": "ISM Services PMI",
+   "nome": "Índice ISM (indústria/serviços)",
+   "explica": "Mostra se as empresas estão crescendo (acima de 50) ou encolhendo.",
    "impacto": "médio",
-   "previsto": "92.4",
-   "anterior": "91.7"
+   "previsto": "54.6",
+   "anterior": "54.5"
   },
   {
-   "quando": "2026-11-25T08:30",
-   "titulo": "Core PCE Price Index m/m",
-   "nome": "Inflação PCE (a preferida do Fed)",
-   "explica": "O índice de inflação que o Fed mais olha para decidir os juros.",
+   "quando": "2026-12-04T08:30",
+   "titulo": "Average Hourly Earnings m/m",
+   "nome": "Average Hourly Earnings m/m",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
    "impacto": "alto",
    "previsto": "0.3%",
-   "anterior": "0.3%"
+   "anterior": "0.4%"
   },
   {
-   "quando": "2026-11-25T08:30",
-   "titulo": "Prelim GDP q/q",
-   "nome": "PIB",
-   "explica": "O tamanho da economia. Crescimento fraco assusta; forte demais pode manter juros altos.",
+   "quando": "2026-12-04T08:30",
+   "titulo": "Non-Farm Employment Change",
+   "nome": "Relatório de empregos (Payroll)",
+   "explica": "Quantos empregos os EUA criaram. Emprego forte demais pode atrasar o corte de juros.",
    "impacto": "alto",
-   "previsto": "3.5%",
-   "anterior": "3.4%"
+   "previsto": "92K",
+   "anterior": "165K"
   },
   {
-   "quando": "2026-11-25T08:30",
-   "titulo": "Prelim GDP Price Index q/q",
-   "nome": "PIB",
-   "explica": "O tamanho da economia. Crescimento fraco assusta; forte demais pode manter juros altos.",
+   "quando": "2026-12-04T08:30",
+   "titulo": "Unemployment Rate",
+   "nome": "Taxa de desemprego",
+   "explica": "Desemprego subindo indica economia esfriando.",
+   "impacto": "alto",
+   "previsto": "4.1%",
+   "anterior": "4.1%"
+  },
+  {
+   "quando": "2026-12-04T10:00",
+   "titulo": "Prelim UoM Consumer Sentiment",
+   "nome": "Prelim UoM Consumer Sentiment",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
    "impacto": "médio",
-   "previsto": "2.3%",
-   "anterior": "2.3%"
+   "previsto": "53.1",
+   "anterior": "51.0"
+  },
+  {
+   "quando": "2026-12-04T10:00",
+   "titulo": "Prelim UoM Inflation Expectations",
+   "nome": "Prelim UoM Inflation Expectations",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "impacto": "médio",
+   "previsto": "",
+   "anterior": "4.3%"
   }
  ],
  "balancos": [],
