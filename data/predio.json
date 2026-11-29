@@ -1,21 +1,21 @@
 {
- "gerado": "2026-11-29T11:46",
+ "gerado": "2026-11-29T12:16",
  "segundos": 97,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 26
+   "usados_hoje": 28
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 51
+   "usados_hoje": 53
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 35
+   "usados_hoje": 36
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 22
+   "usados_hoje": 23
   }
  },
  "andares": {
@@ -40,32 +40,27 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 59040.15,
+     "preco": 59032.86,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": -0.33,
-     "var_7d_pct": -3.31,
+     "var_24h_pct": -0.78,
+     "var_7d_pct": -3.06,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.05,
-     "chance_stop_compra": 0.56,
-     "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.5,
-     "valor_esperado_compra": -0.1,
-     "valor_esperado_venda": 0.16,
+     "chance_alvo_compra": 0.06,
+     "chance_stop_compra": 0.54,
+     "chance_alvo_venda": 0.06,
+     "chance_stop_venda": 0.51,
+     "valor_esperado_compra": -0.02,
+     "valor_esperado_venda": 0.05,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Volatilidade do Bitcoin Cash: oscilação de 3% em meio à desaceleração do mercado",
-      "Bitcoin SV cai 3,3% em meio ao fraco sentimento do mercado criptográfico",
-      "CEO da SharpLink espera Ethereum, Bitcoin Rally após IPO antrópico, aponta para salto de 40% na ETH que se seguiu à listagem da SpaceX",
-      "CEO da SharpLink espera Ethereum, Bitcoin Rally após IPO antrópico, aponta para salto de 40% na ETH que se seguiu à listagem da SpaceX"
+      "Participação do investidor russo Tether: Vitaly Bezrodnykh",
+      "Bitcoin x Ethereum: ChatGPT, Gemini e Perplexity se dividem no Top Crypto de dezembro",
+      "O maior mercado em baixa do Bitcoin até agora: a próxima queda para US$ 44.000?",
+      "O preço do Bitcoin cai abaixo de US$ 59 mil enquanto WLFI cai 65%, BTW sobe 77%: Observação do mercado"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "VENDA",
-       "resultado_24h_pct": 1.42
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
@@ -90,39 +85,43 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
        "resultado_24h_pct": 0.5
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "VENDA",
+       "resultado_24h_pct": 0.56
       }
      ],
      "simbolo": "BTCUSDT",
      "decisao": "VENDA",
-     "confianca": 4,
-     "motivo": "Tendência negativa e valor esperado positivo indicam venda",
+     "confianca": 3,
+     "motivo": "Tendência negativa e valor esperado positivo para venda",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T11:44",
-     "ev_escolhido": 0.16,
+     "quando": "2026-11-29T12:14",
+     "ev_escolhido": 0.05,
      "comite": {
       "aprova": true,
-      "motivo": "tendência e valor esperado confirmam venda",
+      "motivo": "Tendência negativa e valor esperado positivo para venda",
       "cerebro": "GPT-OSS 120B"
      }
     },
     {
      "moeda": "ETH",
-     "preco": 1634.27,
-     "stop_pct": 3.28,
-     "alvo_pct": 9.84,
-     "var_24h_pct": -0.87,
-     "var_7d_pct": -4.34,
+     "preco": 1636.0,
+     "stop_pct": 3.07,
+     "alvo_pct": 9.2,
+     "var_24h_pct": -0.9,
+     "var_7d_pct": -4.8,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.59,
-     "chance_alvo_venda": 0.08,
+     "chance_stop_compra": 0.62,
+     "chance_alvo_venda": 0.12,
      "chance_stop_venda": 0.58,
      "valor_esperado_compra": 0.03,
-     "valor_esperado_venda": -0.03,
-     "financiamento_pct": 0.0015,
+     "valor_esperado_venda": 0.03,
+     "financiamento_pct": 0.0013,
      "noticias": [
-      "CEO da SharpLink espera Ethereum, Bitcoin Rally após IPO antrópico, aponta para salto de 40% na ETH que se seguiu à listagem da SpaceX",
-      "CEO da SharpLink espera Ethereum, Bitcoin Rally após IPO antrópico, aponta para salto de 40% na ETH que se seguiu à listagem da SpaceX"
+      "Bitcoin x Ethereum: ChatGPT, Gemini e Perplexity se dividem no Top Crypto de dezembro"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
@@ -160,36 +159,31 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "A tendência aponta para baixo, mas o histórico mostra que vendas recentes nessa moeda resultaram em perdas, e o valor esperado é praticamente zero.",
+     "motivo": "A tendência aponta para baixo, mas o valor esperado é quase zero e o histórico recente mostra que vender ETH tem dado lucro, indicando que o movimento de queda já pode ter esticado demais.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-11-29T11:44",
+     "quando": "2026-11-29T12:14",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 70.42,
-     "stop_pct": 3.28,
-     "alvo_pct": 9.85,
-     "var_24h_pct": -0.75,
-     "var_7d_pct": -0.33,
+     "preco": 70.48,
+     "stop_pct": 3.12,
+     "alvo_pct": 9.36,
+     "var_24h_pct": -0.31,
+     "var_7d_pct": 0.23,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.16,
-     "chance_stop_compra": 0.63,
-     "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.61,
-     "valor_esperado_compra": 0.04,
-     "valor_esperado_venda": -0.04,
-     "financiamento_pct": -0.002,
+     "chance_alvo_compra": 0.14,
+     "chance_stop_compra": 0.65,
+     "chance_alvo_venda": 0.15,
+     "chance_stop_venda": 0.62,
+     "valor_esperado_compra": -0.02,
+     "valor_esperado_venda": 0.07,
+     "financiamento_pct": -0.0014,
      "noticias": [
       "O cofundador da Solana, Anatoly Yakovenko, descreve a visão para um fundo de índice global on-chain"
      ],
      "medo_ganancia": 11.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "VENDA",
-       "resultado_24h_pct": 1.8
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
@@ -214,15 +208,25 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
        "resultado_24h_pct": 1.13
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "VENDA",
+       "resultado_24h_pct": 0.89
       }
      ],
      "simbolo": "SOLUSDT",
-     "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Trend indica queda, mas risco alto",
+     "decisao": "VENDA",
+     "confianca": 4,
+     "motivo": "Tendência negativa e valor esperado positivo favorecem venda",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-29T11:46",
-     "ev_escolhido": 0
+     "quando": "2026-11-29T12:16",
+     "ev_escolhido": 0.07,
+     "comite": {
+      "aprova": true,
+      "motivo": "Tendência e valor esperado confirmam venda",
+      "cerebro": "GPT-OSS 120B"
+     }
     }
    ]
   },
@@ -230,6 +234,7 @@
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
    "ranking": [
+    "SOLUSDT",
     "BTCUSDT"
    ]
   },
@@ -244,10 +249,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 185,
-   "acertos": 118,
-   "soma_pct": 286.44,
-   "acerto_pct": 63.8
+   "vereditos": 187,
+   "acertos": 120,
+   "soma_pct": 287.89,
+   "acerto_pct": 64.2
   },
   "Qwen 27B": {
    "vereditos": 84,
@@ -8775,7 +8780,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 59367.73,
    "quando": "2026-11-28T12:06",
-   "resultado": null
+   "resultado": 0.56
   },
   {
    "simbolo": "ETHUSDT",
@@ -8793,7 +8798,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 71.12,
    "quando": "2026-11-28T12:07",
-   "resultado": null
+   "resultado": 0.89
   },
   {
    "simbolo": "WLFIUSDT",
@@ -10729,11 +10734,38 @@
    "preco": 70.42,
    "quando": "2026-11-29T11:46",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 59032.86,
+   "quando": "2026-11-29T12:14",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1636.0,
+   "quando": "2026-11-29T12:14",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "VENDA",
+   "confianca": 4,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 70.48,
+   "quando": "2026-11-29T12:16",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.636,
+   "GPT-OSS 20B": 0.64,
    "Qwen 27B": 0.477,
    "GLM 5.3": 0.375
   },
