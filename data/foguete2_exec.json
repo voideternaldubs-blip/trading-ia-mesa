@@ -1,11 +1,6 @@
 [
  {
   "quando": "2026-11-28T10:13",
-  "simbolo": "SOLUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T10:13",
   "simbolo": "ZECUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 5 (unless you choose reduce only).\"}"
  },
@@ -10171,6 +10166,11 @@
  },
  {
   "quando": "2026-11-29T16:32",
+  "simbolo": "BTCUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T16:37",
   "simbolo": "BTCUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
  },
