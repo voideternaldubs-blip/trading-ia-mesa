@@ -1,65 +1,5 @@
 [
  {
-  "quando": "2026-11-28T08:50",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T08:51",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T08:51",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T08:57",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T08:57",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T09:03",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T09:03",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T09:09",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T09:09",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T09:15",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T09:15",
-  "simbolo": "ETHUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
- },
- {
-  "quando": "2026-11-28T09:21",
-  "simbolo": "BTCUSDT",
-  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
- },
- {
   "quando": "2026-11-28T09:21",
   "simbolo": "ETHUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 20 (unless you choose reduce only).\"}"
@@ -10142,5 +10082,109 @@
   "quando": "2026-11-29T13:19",
   "simbolo": "BTCUSDT",
   "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "NEARUSDT",
+  "lado": "BUY",
+  "qtd": 2.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 666988970
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "WLDUSDT",
+  "lado": "BUY",
+  "qtd": 61.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 559294972
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "SOLUSDT",
+  "lado": "BUY",
+  "qtd": 0.13,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 4253151228
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "ENAUSDT",
+  "lado": "BUY",
+  "qtd": 139.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 547089343
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "ZECUSDT",
+  "lado": "BUY",
+  "qtd": 0.011,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 3005088252
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "ETHUSDT",
+  "lado": "BUY",
+  "qtd": 0.01,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 16884339237
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "BTCUSDT",
+  "erro": "Binance demo 400: {\"code\":-4164,\"msg\":\"Order's notional must be no smaller than 50 (unless you choose reduce only).\"}"
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "DOGEUSDT",
+  "lado": "BUY",
+  "qtd": 222.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 2400723440
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "XRPUSDT",
+  "lado": "BUY",
+  "qtd": 11.5,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 3552849769
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "ADAUSDT",
+  "lado": "BUY",
+  "qtd": 69.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 1344690762
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "BNBUSDT",
+  "lado": "BUY",
+  "qtd": 0.04,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 2687562558
+ },
+ {
+  "quando": "2026-11-29T13:25",
+  "simbolo": "UNIUSDT",
+  "lado": "BUY",
+  "qtd": 1.0,
+  "preco": 0.0,
+  "status": "FILLED",
+  "id": 501324467
  }
 ]
