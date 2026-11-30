@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T00:14",
+ "gerado": "2026-11-30T14:01",
  "documentos": [
   {
    "ticker": "AAPL",
@@ -8,6 +8,14 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/320193/000195004726011560/xsl144X01/primary_doc.xml",
    "descricao": ""
+  },
+  {
+   "ticker": "MSTR",
+   "form": "8-K",
+   "dia": "2026-11-30",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+   "descricao": "8-K"
   }
  ],
  "compras_de_diretores": []
