@@ -1,21 +1,21 @@
 {
- "gerado": "2026-11-30T04:12",
- "segundos": 76,
+ "gerado": "2026-11-30T04:22",
+ "segundos": 40,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 6
+   "usados_hoje": 7
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 30
+   "usados_hoje": 32
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 12
+   "usados_hoje": 13
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 12
+   "usados_hoje": 13
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 60432.5,
+     "preco": 60314.0,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.77,
-     "var_7d_pct": -1.67,
+     "var_24h_pct": 1.57,
+     "var_7d_pct": -1.86,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.07,
+     "chance_alvo_compra": 0.09,
      "chance_stop_compra": 0.53,
-     "chance_alvo_venda": 0.03,
-     "chance_stop_venda": 0.55,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": -0.12,
+     "chance_alvo_venda": 0.04,
+     "chance_stop_venda": 0.51,
+     "valor_esperado_compra": 0.03,
+     "valor_esperado_venda": -0.0,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Na cadeia: Bitcoin recupera US$ 60.000 enquanto as retiradas de ETF em novembro atingem o recorde de US$ 5,78 bilhões",
-      "As 3 principais previsões de preços: Bitcoin, Ethereum, Ripple – BTC, ETH e XRP tentam se estabilizar enquanto a recuperação permanece frágil",
-      "Na cadeia: Bitcoin recupera US$ 60.000 enquanto as retiradas de ETF em novembro atingem o recorde de US$ 5,78 bilhões",
-      "Latvijas Banka esfria a conversa sobre uma reserva nacional de Bitcoin e títulos tokenizados de 2027"
+      "Notícias sobre preços de BTC, ETH, SOL: Bitcoin volta a ultrapassar US$ 60.000",
+      "As 3 principais previsões de preços: Bitcoin, Ethereum, Ripple – BTC, ETH e XRP buscam estabilidade em meio a uma recuperação frágil",
+      "Bitcoin volta a ultrapassar US$ 60.000 com recuperação da IA ​​elevando ações asiáticas",
+      "Na cadeia: Bitcoin recupera US$ 60.000 enquanto as retiradas de ETF em novembro atingem o recorde de US$ 5,78 bilhões"
      ],
      "medo_ganancia": 19.0,
      "historico_desta_moeda": [
@@ -94,30 +94,30 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "Trend negativa e histórico de perdas, não há vantagem",
+     "confianca": 3,
+     "motivo": "Trend baixa, mas risco alto e retorno esperado quase zero",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-30T04:11",
+     "quando": "2026-11-30T04:22",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1677.37,
+     "preco": 1674.09,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.74,
-     "var_7d_pct": -2.62,
+     "var_24h_pct": 1.54,
+     "var_7d_pct": -2.81,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.15,
-     "chance_stop_compra": 0.64,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.59,
-     "valor_esperado_compra": 0.0,
-     "valor_esperado_venda": 0.08,
-     "financiamento_pct": 0.0051,
+     "chance_stop_compra": 0.59,
+     "chance_alvo_venda": 0.12,
+     "chance_stop_venda": 0.61,
+     "valor_esperado_compra": 0.15,
+     "valor_esperado_venda": 0.03,
+     "financiamento_pct": 0.0057,
      "noticias": [
       "Os mercados de 15 minutos do ouro ultrapassam o Ethereum na Kalshi Fee Race",
-      "As 3 principais previsões de preços: Bitcoin, Ethereum, Ripple – BTC, ETH e XRP tentam se estabilizar enquanto a recuperação permanece frágil",
+      "As 3 principais previsões de preços: Bitcoin, Ethereum, Ripple – BTC, ETH e XRP buscam estabilidade em meio a uma recuperação frágil",
       "endereço público Ethereum - GlobeNewswire"
      ],
      "medo_ganancia": 19.0,
@@ -156,25 +156,25 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "A tendência é de queda, mas o histórico mostra que vender ETH tem sido um erro constante e o valor esperado é neutro.",
+     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nessa moeda têm errado consistentemente, indicando reversão ou falta de força vendedora.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-11-30T04:11",
+     "quando": "2026-11-30T04:22",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 71.94,
-     "stop_pct": 3.23,
-     "alvo_pct": 9.7,
-     "var_24h_pct": 1.7,
-     "var_7d_pct": -0.15,
+     "preco": 71.87,
+     "stop_pct": 3.26,
+     "alvo_pct": 9.79,
+     "var_24h_pct": 1.6,
+     "var_7d_pct": -0.25,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.62,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.67,
-     "valor_esperado_compra": -0.01,
-     "valor_esperado_venda": -0.03,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.58,
+     "chance_alvo_venda": 0.11,
+     "chance_stop_venda": 0.61,
+     "valor_esperado_compra": 0.1,
+     "valor_esperado_venda": 0.02,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 19.0,
@@ -215,24 +215,24 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-11-30T04:12",
+     "quando": "2026-11-30T04:22",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 769.68,
-     "stop_pct": 6.22,
-     "alvo_pct": 18.66,
-     "var_24h_pct": 7.32,
-     "var_7d_pct": -2.45,
+     "preco": 766.12,
+     "stop_pct": 6.31,
+     "alvo_pct": 18.93,
+     "var_24h_pct": 6.82,
+     "var_7d_pct": -2.91,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.16,
-     "chance_stop_compra": 0.6,
+     "chance_alvo_compra": 0.17,
+     "chance_stop_compra": 0.58,
      "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.63,
-     "valor_esperado_compra": 0.08,
-     "valor_esperado_venda": -0.04,
-     "financiamento_pct": 0.0082,
+     "chance_stop_venda": 0.64,
+     "valor_esperado_compra": 0.14,
+     "valor_esperado_venda": -0.06,
+     "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 19.0,
      "historico_desta_moeda": [
@@ -268,19 +268,26 @@
       }
      ],
      "simbolo": "ZECUSDT",
-     "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "decisao": "VENDA",
+     "confianca": 3,
+     "motivo": "Tendência negativa indica venda, mas risco moderado",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-30T04:11",
-     "ev_escolhido": 0
+     "quando": "2026-11-30T04:22",
+     "ev_escolhido": -0.06,
+     "comite": {
+      "aprova": true,
+      "motivo": "Tendência e valor esperado confirmam venda",
+      "cerebro": "GPT-OSS 120B"
+     }
     }
    ]
   },
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": []
+   "ranking": [
+    "ZECUSDT"
+   ]
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -12307,6 +12314,42 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 769.68,
    "quando": "2026-11-30T04:11",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 60314.0,
+   "quando": "2026-11-30T04:22",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1674.09,
+   "quando": "2026-11-30T04:22",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 71.87,
+   "quando": "2026-11-30T04:22",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 766.12,
+   "quando": "2026-11-30T04:22",
    "resultado": null
   }
  ],
