@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T07:08",
+ "gerado": "2026-11-30T07:38",
  "segundos": 97,
  "cerebros": {
   "GPT-OSS 120B": {
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 56
+   "usados_hoje": 59
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 21
+   "usados_hoje": 22
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 21
+   "usados_hoje": 22
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 60011.01,
+     "preco": 59521.42,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.06,
-     "var_7d_pct": -2.36,
+     "var_24h_pct": 0.24,
+     "var_7d_pct": -3.15,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.08,
-     "chance_stop_compra": 0.48,
+     "chance_alvo_compra": 0.06,
+     "chance_stop_compra": 0.52,
      "chance_alvo_venda": 0.06,
-     "chance_stop_venda": 0.5,
-     "valor_esperado_compra": 0.09,
-     "valor_esperado_venda": 0.05,
+     "chance_stop_venda": 0.54,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": -0.02,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Ripple Veteran zomba da afirmação sobre a quebra da criptografia do Bitcoin",
-      "Previsão de preço do Bitcoin: BTC luta para encontrar direção após seqüência de oito semanas de derrotas",
-      "Bitcoin e ouro são os principais ativos de pior desempenho em 2026, e poucos previram isso",
-      "Bitcoin se estabiliza acima de US$ 60 mil, mas deve sofrer profundas perdas em novembro"
+      "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed",
+      "'Big Short' Investor Steve Eisman Reveals That He Owns A 'Token Amount' Of Bitcoin – But Says Crypto Has ‘No Thesis’",
+      "XRP Price Prediction: $0.91 Support Divides Analysts",
+      "Previsão de preço do Bitcoin: BTC luta para encontrar direção após seqüência de oito semanas de derrotas"
      ],
      "medo_ganancia": 19.0,
      "historico_desta_moeda": [
@@ -94,26 +94,26 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Trend baixa e histórico mostra perdas ao vender, então não entra",
+     "confianca": 4,
+     "motivo": "Sem vantagem clara, risco de perda.",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-30T07:06",
+     "quando": "2026-11-30T07:36",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1672.07,
-     "stop_pct": 3.14,
-     "alvo_pct": 9.43,
-     "var_24h_pct": 1.42,
-     "var_7d_pct": -2.93,
+     "preco": 1660.06,
+     "stop_pct": 3.21,
+     "alvo_pct": 9.63,
+     "var_24h_pct": 0.69,
+     "var_7d_pct": -3.63,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.64,
-     "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.59,
-     "valor_esperado_compra": -0.04,
-     "valor_esperado_venda": 0.01,
+     "chance_alvo_compra": 0.14,
+     "chance_stop_compra": 0.58,
+     "chance_alvo_venda": 0.08,
+     "chance_stop_venda": 0.62,
+     "valor_esperado_compra": 0.09,
+     "valor_esperado_venda": -0.14,
      "financiamento_pct": 0.01,
      "noticias": [
       "Os mercados de 15 minutos do ouro ultrapassam o Ethereum na Kalshi Fee Race"
@@ -153,28 +153,30 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "A tendência aponta queda, mas o histórico recente mostra que vendas nessa moeda estão errando consistentemente, indicando falta de vantagem clara.",
+     "confianca": 2,
+     "motivo": "A tendência aponta queda, mas o histórico recente mostra que vendas nessa moeda estão errando e o valor esperado é fraco.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-11-30T07:06",
+     "quando": "2026-11-30T07:36",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 71.99,
-     "stop_pct": 3.36,
-     "alvo_pct": 10.07,
-     "var_24h_pct": 1.77,
-     "var_7d_pct": -0.08,
+     "preco": 71.54,
+     "stop_pct": 3.38,
+     "alvo_pct": 10.14,
+     "var_24h_pct": 1.13,
+     "var_7d_pct": -0.71,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.65,
-     "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.63,
-     "valor_esperado_compra": -0.06,
-     "valor_esperado_venda": -0.1,
+     "chance_stop_compra": 0.61,
+     "chance_alvo_venda": 0.11,
+     "chance_stop_venda": 0.61,
+     "valor_esperado_compra": 0.08,
+     "valor_esperado_venda": 0.0,
      "financiamento_pct": 0.01,
-     "noticias": [],
+     "noticias": [
+      "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed"
+     ],
      "medo_ganancia": 19.0,
      "historico_desta_moeda": [
       {
@@ -210,26 +212,26 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara, melhor ficar fora",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-30T07:08",
+     "quando": "2026-11-30T07:38",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 762.64,
-     "stop_pct": 6.62,
-     "alvo_pct": 19.87,
-     "var_24h_pct": 6.34,
-     "var_7d_pct": -3.35,
+     "preco": 759.15,
+     "stop_pct": 6.65,
+     "alvo_pct": 19.96,
+     "var_24h_pct": 5.85,
+     "var_7d_pct": -3.79,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.15,
-     "chance_stop_compra": 0.6,
+     "chance_alvo_compra": 0.11,
+     "chance_stop_compra": 0.64,
      "chance_alvo_venda": 0.07,
-     "chance_stop_venda": 0.63,
-     "valor_esperado_compra": 0.11,
-     "valor_esperado_venda": -0.13,
+     "chance_stop_venda": 0.62,
+     "valor_esperado_compra": -0.09,
+     "valor_esperado_venda": -0.14,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 19.0,
@@ -267,10 +269,10 @@
      ],
      "simbolo": "ZECUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "confianca": 3,
+     "motivo": "Sem vantagem clara, melhor ficar fora.",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-11-30T07:06",
+     "quando": "2026-11-30T07:36",
      "ev_escolhido": 0
     }
    ]
@@ -12629,6 +12631,42 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 762.64,
    "quando": "2026-11-30T07:06",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 59521.42,
+   "quando": "2026-11-30T07:36",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "Qwen 27B",
+   "preco": 1660.06,
+   "quando": "2026-11-30T07:36",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 71.54,
+   "quando": "2026-11-30T07:38",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 759.15,
+   "quando": "2026-11-30T07:36",
    "resultado": null
   }
  ],
