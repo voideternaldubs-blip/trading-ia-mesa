@@ -3507,7 +3507,7 @@
   "em": "2026-11-30T00:05"
  },
  "ultima_4h": 1796025600000,
- "ultimo_minuto": 1796038500000,
+ "ultimo_minuto": 1796038860000,
  "hist": [
   {
    "quando": "2026-11-26T03:14",
@@ -9838,6 +9838,12 @@
    "valor": 92.41,
    "foguete": 42.41,
    "exposicao": 373.45
+  },
+  {
+   "quando": "2026-11-30T11:41",
+   "valor": 92.3,
+   "foguete": 42.3,
+   "exposicao": 373.56
   }
  ],
  "filtros": {
@@ -9892,7 +9898,7 @@
  },
  "demo": {
   "saldo": 4920.01696423,
-  "pnl_aberto": -1.43439795,
-  "disponivel": 4900.50387872
+  "pnl_aberto": -1.60797552,
+  "disponivel": 4900.33955407
  }
 }
