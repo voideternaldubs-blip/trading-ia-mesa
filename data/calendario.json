@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T21:11",
+ "gerado": "2026-12-01T21:52",
  "eventos": [
   {
    "quando": "2026-12-01T10:00",
@@ -43,7 +43,7 @@
    "nome": "Relatório de empregos (Payroll)",
    "explica": "Quantos empregos os EUA criaram. Emprego forte demais pode atrasar o corte de juros.",
    "impacto": "alto",
-   "previsto": "94K",
+   "previsto": "92K",
    "anterior": "165K"
   },
   {
