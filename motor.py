@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable
 SALVAR = ["data/relatorio_aranha.json", "data/carteira.json", "data/prova.json", "data/foguete2.json", "data/ia_pura.json", "data/carteira_predio.json",
-          "data/probabilidades.json", "data/predio.json", "data/cotas_ia.json", "data/foguete2_trades.csv", "data/foguete2_exec.json", "data/sentinela.json", "diario", "site"]
+          "data/probabilidades.json", "data/predio.json", "data/cotas_ia.json", "data/foguete2_trades.csv", "data/foguete2_exec.json", "data/sentinela.json", "data/robo4h", "diario", "site"]
 
 
 def roda(nome, args, cwd=AQUI, limite=240):
@@ -40,7 +40,7 @@ def salva(extra=()):
 def main(minutos):
     fim = time.time() + minutos * 60
     n = 0
-    ult_fog = ult_maq = 0
+    ult_fog = ult_maq = ult_4h = 0
     ult_pred = 0; proc_pred = None
     while time.time() < fim:
         n += 1
@@ -48,6 +48,8 @@ def main(minutos):
         print(f"[ciclo {n}] {datetime.now(timezone.utc):%H:%M:%S} UTC", flush=True)
         roda("ARANHA", ["-c", "import aranha; c=aranha.db(); print('notícias novas', aranha.noticias(c)); c.commit()"])
         roda("EXPLICADOR", ["explicador.py"], cwd=os.path.join(AQUI, "mesa"))
+        if os.environ.get("BINANCE4H_KEY") and time.time() - ult_4h >= 290:  # robô 4h do Claude do Breno (conta demo separada)
+            roda("ROBÔ 4H", [os.path.join("robo4h", "robo4h.py"), "ciclo"]); ult_4h = time.time()
         OPERA = bool(os.environ.get("BINANCE_KEY"))  # 01/12: trades da nuvem desligados (conta demo agora é do robô do PC do Murilo)
         if OPERA and time.time() - ult_fog >= 290:
             roda("FOGUETE v2", ["foguete2.py"]); ult_fog = time.time()
