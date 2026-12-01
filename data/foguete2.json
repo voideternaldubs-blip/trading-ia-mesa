@@ -11494,6 +11494,12 @@
    "valor": 77.3,
    "foguete": 27.3,
    "exposicao": 190.59
+  },
+  {
+   "quando": "2026-12-01T11:29",
+   "valor": 77.37,
+   "foguete": 27.37,
+   "exposicao": 190.51
   }
  ],
  "filtros": {
@@ -11548,7 +11554,7 @@
  },
  "demo": {
   "saldo": 4910.14050257,
-  "pnl_aberto": -6.23742181,
-  "disponivel": 4894.40177996
+  "pnl_aberto": -6.22330086,
+  "disponivel": 4894.42312856
  }
 }
