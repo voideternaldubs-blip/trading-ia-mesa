@@ -63,15 +63,15 @@ jobs:
       - name: FOGUETE v2 (Binance demo, toda rodada)
         if: always()
         env:
-          BINANCE_KEY: ${{ secrets.BINANCE_KEY }}
-          BINANCE_SECRET: ${{ secrets.BINANCE_SECRET }}
+          BINANCE_KEY: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_KEY || '' }}
+          BINANCE_SECRET: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_SECRET || '' }}
         run: python foguete2.py || true
 
       - name: CARTEIRAS (do Prédio e manual) conferem stop/alvo
         if: always()
         env:
-          BINANCE_KEY: ${{ secrets.BINANCE_KEY }}
-          BINANCE_SECRET: ${{ secrets.BINANCE_SECRET }}
+          BINANCE_KEY: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_KEY || '' }}
+          BINANCE_SECRET: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_SECRET || '' }}
         run: |
           python ia_pura.py data/carteira_predio.json || true
           python ia_pura.py || true
@@ -152,8 +152,8 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-          BINANCE_KEY: ${{ secrets.BINANCE_KEY }}
-          BINANCE_SECRET: ${{ secrets.BINANCE_SECRET }}
+          BINANCE_KEY: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_KEY || '' }}
+          BINANCE_SECRET: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_SECRET || '' }}
         run: python motor.py --minutos 40 || true
 
       - name: PRÓXIMA RODADA (a corrente não para)

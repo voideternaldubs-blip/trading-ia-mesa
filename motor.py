@@ -48,18 +48,20 @@ def main(minutos):
         print(f"[ciclo {n}] {datetime.now(timezone.utc):%H:%M:%S} UTC", flush=True)
         roda("ARANHA", ["-c", "import aranha; c=aranha.db(); print('notícias novas', aranha.noticias(c)); c.commit()"])
         roda("EXPLICADOR", ["explicador.py"], cwd=os.path.join(AQUI, "mesa"))
-        if time.time() - ult_fog >= 290:
+        OPERA = bool(os.environ.get("BINANCE_KEY"))  # 01/12: trades da nuvem desligados (conta demo agora é do robô do PC do Murilo)
+        if OPERA and time.time() - ult_fog >= 290:
             roda("FOGUETE v2", ["foguete2.py"]); ult_fog = time.time()
         # PRÉDIO: 30+ analistas (um por moeda) em paralelo, a cada 30 min, sem segurar o motor
         if proc_pred is not None and proc_pred.poll() is not None:
             print(f"  PRÉDIO         terminou: {(proc_pred.stdout.read() or '').strip().splitlines()[-1:]}", flush=True)
             proc_pred = None
-            roda("DIRETORIA", ["predio.py", "--so-diretoria"])   # na sequência, antes do gerente da carteira
+            if OPERA: roda("DIRETORIA", ["predio.py", "--so-diretoria"])   # na sequência, antes do gerente da carteira
         if proc_pred is None and time.time() - ult_pred >= 1790:
             proc_pred = subprocess.Popen([PY, "predio.py", "--sem-diretoria"], cwd=AQUI, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             ult_pred = time.time(); print("  PRÉDIO         começou (roda em paralelo)", flush=True)
-        roda("CARTEIRA PRÉDIO", ["ia_pura.py", "data/carteira_predio.json"])
-        roda("IA MANUAL", ["ia_pura.py"])
+        if OPERA:
+            roda("CARTEIRA PRÉDIO", ["ia_pura.py", "data/carteira_predio.json"])
+            roda("IA MANUAL", ["ia_pura.py"])
         if time.time() - ult_maq >= 890:
             roda("MÁQUINA TEMPO", [os.path.join("equipe", "maquina_tempo.py")]); ult_maq = time.time()
         roda("PROVA", ["prova.py"], cwd=os.path.join(AQUI, "equipe"))
