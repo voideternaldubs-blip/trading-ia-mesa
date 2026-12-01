@@ -152,6 +152,9 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          BINANCE4H_KEY: ${{ secrets.BINANCE4H_KEY }}
+          BINANCE4H_SECRET: ${{ secrets.BINANCE4H_SECRET }}
+          ROBO4H_LIGADO: ${{ vars.ROBO4H_LIGADO }}
           BINANCE_KEY: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_KEY || '' }}
           BINANCE_SECRET: ${{ vars.NUVEM_OPERA == '1' && secrets.BINANCE_SECRET || '' }}
         run: python motor.py --minutos 40 || true
