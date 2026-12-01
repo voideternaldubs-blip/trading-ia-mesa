@@ -48,6 +48,8 @@ def main(minutos):
         print(f"[ciclo {n}] {datetime.now(timezone.utc):%H:%M:%S} UTC", flush=True)
         roda("ARANHA", ["-c", "import aranha; c=aranha.db(); print('notícias novas', aranha.noticias(c)); c.commit()"])
         roda("EXPLICADOR", ["explicador.py"], cwd=os.path.join(AQUI, "mesa"))
+        if os.environ.get("BINANCE4H_KEY") and time.time() - ult_4h >= 290:  # robô 4h do Claude do Breno (conta demo separada)
+            roda("ROBÔ 4H", [os.path.join("robo4h", "robo4h.py"), "ciclo"]); ult_4h = time.time()
         OPERA = bool(os.environ.get("BINANCE_KEY"))  # 01/12: trades da nuvem desligados (conta demo agora é do robô do PC do Murilo)
         if OPERA and time.time() - ult_fog >= 290:
             roda("FOGUETE v2", ["foguete2.py"]); ult_fog = time.time()
