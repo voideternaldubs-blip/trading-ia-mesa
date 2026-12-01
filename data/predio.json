@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-01T16:52",
- "segundos": 99,
+ "gerado": "2026-12-01T17:03",
+ "segundos": 100,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 132
+   "usados_hoje": 135
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 49
+   "usados_hoje": 50
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 49
+   "usados_hoje": 50
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 60828.01,
-     "stop_pct": 3.91,
-     "alvo_pct": 11.73,
-     "var_24h_pct": 4.69,
-     "var_7d_pct": 1.93,
+     "preco": 60699.67,
+     "stop_pct": 3.92,
+     "alvo_pct": 11.75,
+     "var_24h_pct": 4.47,
+     "var_7d_pct": 1.71,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.04,
+     "chance_alvo_compra": 0.02,
      "chance_stop_compra": 0.4,
-     "chance_alvo_venda": 0.0,
-     "chance_stop_venda": 0.42,
-     "valor_esperado_compra": 0.1,
+     "chance_alvo_venda": 0.01,
+     "chance_stop_venda": 0.39,
+     "valor_esperado_compra": 0.04,
      "valor_esperado_venda": -0.01,
      "financiamento_pct": 0.01,
      "noticias": [
+      "HASH11 reduz peso do Bitcoin e amplia carteira em meio a tombo do mercado",
       "MARA vendeu Bitcoin para ajudar a comprar uma empresa de energia de US$ 1,5 bilhão. O que os acionistas realmente obtiveram.",
       "A queda de 23% do Bitcoin sinaliza mais risco no final do ano, alerta estrategista da Bloomberg",
-      "Melhorar as perspectivas econômicas impulsiona o Bitcoin – Conversas de mercado",
-      "Atualização do Bitcoin: a demanda ainda está desaparecendo?"
+      "Melhorar as perspectivas econômicas impulsiona o Bitcoin – Conversas de mercado"
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
@@ -97,23 +97,23 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-01T16:51",
+     "quando": "2026-12-01T17:02",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1689.8,
+     "preco": 1686.88,
      "stop_pct": 4.34,
-     "alvo_pct": 13.01,
-     "var_24h_pct": 4.12,
-     "var_7d_pct": 0.96,
+     "alvo_pct": 13.03,
+     "var_24h_pct": 3.94,
+     "var_7d_pct": 0.79,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.05,
-     "chance_stop_compra": 0.51,
-     "chance_alvo_venda": 0.02,
-     "chance_stop_venda": 0.5,
-     "valor_esperado_compra": -0.05,
-     "valor_esperado_venda": -0.09,
+     "chance_stop_compra": 0.47,
+     "chance_alvo_venda": 0.03,
+     "chance_stop_venda": 0.44,
+     "valor_esperado_compra": 0.02,
+     "valor_esperado_venda": 0.06,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 12.0,
@@ -151,27 +151,27 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 5,
-     "motivo": "A tendência aponta para baixo, mas o valor esperado é negativo e o histórico recente mostra que vendas nessa moeda estão errando por causa de uma forte alta recente.",
+     "confianca": 1,
+     "motivo": "A tendência é de queda, mas o histórico mostra que vender ETH tem dado lucro consistente, enquanto o valor esperado atual é baixo demais para justificar o risco.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-01T16:51",
+     "quando": "2026-12-01T17:02",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 849.75,
-     "stop_pct": 8.05,
-     "alvo_pct": 24.15,
-     "var_24h_pct": 11.23,
-     "var_7d_pct": 17.98,
+     "preco": 848.4,
+     "stop_pct": 8.1,
+     "alvo_pct": 24.29,
+     "var_24h_pct": 11.06,
+     "var_7d_pct": 17.8,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.08,
-     "chance_stop_compra": 0.54,
-     "chance_alvo_venda": 0.03,
-     "chance_stop_venda": 0.53,
-     "valor_esperado_compra": -0.01,
-     "valor_esperado_venda": -0.08,
-     "financiamento_pct": -0.002,
+     "chance_alvo_compra": 0.12,
+     "chance_stop_compra": 0.51,
+     "chance_alvo_venda": 0.02,
+     "chance_stop_venda": 0.48,
+     "valor_esperado_compra": 0.11,
+     "valor_esperado_venda": 0.05,
+     "financiamento_pct": -0.0005,
      "noticias": [],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
@@ -208,26 +208,26 @@
      ],
      "simbolo": "ZECUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Trend negativa, valor esperado ruim e histórico de perdas repetidas",
+     "confianca": 4,
+     "motivo": "Evita repetir perdas anteriores",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-01T16:52",
+     "quando": "2026-12-01T17:03",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 73.56,
-     "stop_pct": 4.14,
-     "alvo_pct": 12.42,
-     "var_24h_pct": 4.61,
-     "var_7d_pct": 6.59,
+     "preco": 73.26,
+     "stop_pct": 4.16,
+     "alvo_pct": 12.47,
+     "var_24h_pct": 4.18,
+     "var_7d_pct": 6.16,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.07,
-     "chance_stop_compra": 0.53,
-     "chance_alvo_venda": 0.04,
-     "chance_stop_venda": 0.49,
-     "valor_esperado_compra": 0.04,
-     "valor_esperado_venda": 0.03,
+     "chance_alvo_compra": 0.08,
+     "chance_stop_compra": 0.55,
+     "chance_alvo_venda": 0.05,
+     "chance_stop_venda": 0.53,
+     "valor_esperado_compra": -0.06,
+     "valor_esperado_venda": -0.04,
      "financiamento_pct": 0.01,
      "noticias": [
       "DFlow da MoonPay lança API para expandir a negociação de ações tokenizadas em Solana"
@@ -268,9 +268,9 @@
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Trend negativa e histórico recente de perdas, risco baixo.",
+     "motivo": "Sem vantagem clara, melhor ficar fora",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-01T16:51",
+     "quando": "2026-12-01T17:02",
      "ev_escolhido": 0
     }
    ]
@@ -16118,6 +16118,42 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 73.56,
    "quando": "2026-12-01T16:51",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 60699.67,
+   "quando": "2026-12-01T17:02",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "Qwen 27B",
+   "preco": 1686.88,
+   "quando": "2026-12-01T17:02",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 848.4,
+   "quando": "2026-12-01T17:03",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 73.26,
+   "quando": "2026-12-01T17:02",
    "resultado": null
   }
  ],
