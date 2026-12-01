@@ -1,6 +1,25 @@
 {
- "gerado": "2026-12-01T18:24",
- "execucoes": [],
+ "gerado": "2026-12-01T19:05",
+ "execucoes": [
+  {
+   "quando": "2026-12-01T19:05",
+   "ativo": "TSLL",
+   "lado": "compra",
+   "valor_usd": 33.32,
+   "preco": 11.84,
+   "preco_esperado": null,
+   "escorregao_pct": null
+  },
+  {
+   "quando": "2026-12-01T19:05",
+   "ativo": "LABU",
+   "lado": "compra",
+   "valor_usd": 33.32,
+   "preco": 254.638,
+   "preco_esperado": null,
+   "escorregao_pct": null
+  }
+ ],
  "alertas": 0,
  "escorregao_medio_pct": null
 }
