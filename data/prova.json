@@ -17,13 +17,13 @@
   {
    "robo": "Foguete v2 (Binance demo)",
    "inicial": 100.0,
-   "atual": 80.62,
-   "retorno_pct": -19.38,
+   "atual": 80.59,
+   "retorno_pct": -19.41,
    "operacoes": 159,
    "acerto_pct": 20.8,
    "ganho_medio": 0.08,
    "perda_media": -0.11,
-   "maior_queda_pct": -30.71
+   "maior_queda_pct": -30.73
   },
   {
    "robo": "Tendência cripto",
