@@ -1,6 +1,15 @@
 {
- "gerado": "2026-12-02T19:20",
+ "gerado": "2026-12-02T20:02",
  "execucoes": [
+  {
+   "quando": "2026-12-02T20:01",
+   "ativo": "UPRO",
+   "lado": "compra",
+   "valor_usd": 33.32,
+   "preco": 128.504,
+   "preco_esperado": 128.48500061035156,
+   "escorregao_pct": 0.015
+  },
   {
    "quando": "2026-12-01T19:05",
    "ativo": "TSLL",
@@ -21,5 +30,5 @@
   }
  ],
  "alertas": 0,
- "escorregao_medio_pct": null
+ "escorregao_medio_pct": 0.015
 }
