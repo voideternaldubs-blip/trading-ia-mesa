@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T23:55",
+ "gerado": "2026-12-02T00:37",
  "eventos": [
   {
    "quando": "2026-12-01T10:00",
@@ -74,7 +74,15 @@
    "anterior": "4.3%"
   }
  ],
- "balancos": [],
+ "balancos": [
+  {
+   "dia": "2026-12-09",
+   "ticker": "AVGO",
+   "empresa": "Broadcom Inc.",
+   "hora": "time-after-hours",
+   "previsao_lucro": "$3.45"
+  }
+ ],
  "hoje_alto_impacto": [],
  "aviso": "Sem evento de alto impacto hoje."
 }
