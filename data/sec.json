@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T22:06",
+ "gerado": "2026-12-03T00:15",
  "documentos": [
   {
    "ticker": "AAPL",
@@ -24,6 +24,14 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml",
    "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "META",
+   "form": "4",
+   "dia": "2026-12-02",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/xslF345X06/ownership.xml",
+   "descricao": "FORM 4"
   },
   {
    "ticker": "META",
