@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T20:33",
+ "gerado": "2026-12-03T01:44",
  "periodo_1h": "2025-01-01 até hoje",
  "periodo_5m": "últimos 120 dias",
  "moedas_1h": [
@@ -41,10 +41,10 @@
   {
    "estrategia": "Strategy003",
    "tempo": "5m",
-   "trades": 198,
-   "acerto_pct": 66.7,
-   "media_trade_pct": 0.148,
-   "fator_lucro": 1.51,
+   "trades": 200,
+   "acerto_pct": 66.0,
+   "media_trade_pct": 0.145,
+   "fator_lucro": 1.5,
    "retorno_medio_moeda_pct": 2.9
   },
   {
@@ -79,8 +79,8 @@
    "tempo": "5m",
    "trades": 166,
    "acerto_pct": 59.6,
-   "media_trade_pct": -0.08,
-   "fator_lucro": 0.85,
+   "media_trade_pct": -0.084,
+   "fator_lucro": 0.84,
    "retorno_medio_moeda_pct": -1.5
   },
   {
@@ -95,17 +95,17 @@
   {
    "estrategia": "MACDCrossoverWithTrend",
    "tempo": "1h",
-   "trades": 865,
-   "acerto_pct": 24.9,
-   "media_trade_pct": -0.103,
-   "fator_lucro": 0.9,
-   "retorno_medio_moeda_pct": -5.1
+   "trades": 870,
+   "acerto_pct": 24.7,
+   "media_trade_pct": -0.11,
+   "fator_lucro": 0.89,
+   "retorno_medio_moeda_pct": -5.4
   },
   {
    "estrategia": "RSIDirectionalWithTrend",
    "tempo": "1h",
-   "trades": 629,
-   "acerto_pct": 33.1,
+   "trades": 631,
+   "acerto_pct": 33.0,
    "media_trade_pct": -0.204,
    "fator_lucro": 0.82,
    "retorno_medio_moeda_pct": -6.3
@@ -113,101 +113,101 @@
   {
    "estrategia": "Quickie",
    "tempo": "5m",
-   "trades": 375,
-   "acerto_pct": 93.3,
-   "media_trade_pct": -0.361,
+   "trades": 389,
+   "acerto_pct": 92.8,
+   "media_trade_pct": -0.359,
    "fator_lucro": 0.71,
-   "retorno_medio_moeda_pct": -18.0
+   "retorno_medio_moeda_pct": -18.4
   },
   {
    "estrategia": "Strategy005",
    "tempo": "5m",
-   "trades": 278,
-   "acerto_pct": 80.9,
-   "media_trade_pct": -0.717,
-   "fator_lucro": 0.62,
-   "retorno_medio_moeda_pct": -19.6
+   "trades": 280,
+   "acerto_pct": 79.3,
+   "media_trade_pct": -0.743,
+   "fator_lucro": 0.6,
+   "retorno_medio_moeda_pct": -20.3
   },
   {
    "estrategia": "MACDStrategy",
    "tempo": "5m",
-   "trades": 387,
-   "acerto_pct": 94.6,
-   "media_trade_pct": -0.368,
-   "fator_lucro": 0.71,
-   "retorno_medio_moeda_pct": -20.0
+   "trades": 376,
+   "acerto_pct": 94.1,
+   "media_trade_pct": -0.456,
+   "fator_lucro": 0.66,
+   "retorno_medio_moeda_pct": -22.5
   },
   {
    "estrategia": "DoubleEMACrossoverWithTrend",
    "tempo": "1h",
-   "trades": 2565,
-   "acerto_pct": 25.5,
-   "media_trade_pct": -0.191,
+   "trades": 2574,
+   "acerto_pct": 25.4,
+   "media_trade_pct": -0.196,
    "fator_lucro": 0.84,
-   "retorno_medio_moeda_pct": -22.3
+   "retorno_medio_moeda_pct": -22.9
   },
   {
    "estrategia": "Strategy001",
    "tempo": "5m",
-   "trades": 700,
-   "acerto_pct": 84.7,
-   "media_trade_pct": -0.424,
-   "fator_lucro": 0.66,
-   "retorno_medio_moeda_pct": -28.3
+   "trades": 698,
+   "acerto_pct": 84.4,
+   "media_trade_pct": -0.447,
+   "fator_lucro": 0.65,
+   "retorno_medio_moeda_pct": -29.5
   },
   {
    "estrategia": "BbandRsi",
    "tempo": "1h",
-   "trades": 1349,
+   "trades": 1352,
    "acerto_pct": 62.0,
-   "media_trade_pct": -0.376,
-   "fator_lucro": 0.9,
-   "retorno_medio_moeda_pct": -39.2
+   "media_trade_pct": -0.381,
+   "fator_lucro": 0.89,
+   "retorno_medio_moeda_pct": -39.4
   },
   {
    "estrategia": "AdxSmas",
    "tempo": "1h",
-   "trades": 4455,
+   "trades": 4457,
    "acerto_pct": 45.3,
-   "media_trade_pct": -0.203,
+   "media_trade_pct": -0.206,
    "fator_lucro": 0.88,
-   "retorno_medio_moeda_pct": -45.2
+   "retorno_medio_moeda_pct": -45.6
   },
   {
    "estrategia": "NOSSA tendência (Donchian, só compra)",
    "tempo": "1h",
-   "trades": 809,
-   "acerto_pct": 27.4,
-   "media_trade_pct": -1.775,
+   "trades": 810,
+   "acerto_pct": 27.2,
+   "media_trade_pct": -1.796,
    "fator_lucro": 0.63,
-   "retorno_medio_moeda_pct": -53.4
+   "retorno_medio_moeda_pct": -53.8
   },
   {
    "estrategia": "Supertrend",
    "tempo": "1h",
-   "trades": 4104,
-   "acerto_pct": 51.3,
-   "media_trade_pct": -0.298,
-   "fator_lucro": 0.86,
-   "retorno_medio_moeda_pct": -54.7
+   "trades": 4107,
+   "acerto_pct": 51.1,
+   "media_trade_pct": -0.307,
+   "fator_lucro": 0.85,
+   "retorno_medio_moeda_pct": -55.6
   },
   {
    "estrategia": "ADXMomentum",
    "tempo": "1h",
-   "trades": 11157,
+   "trades": 11159,
    "acerto_pct": 82.5,
-   "media_trade_pct": -0.154,
-   "fator_lucro": 0.83,
-   "retorno_medio_moeda_pct": -60.7
+   "media_trade_pct": -0.156,
+   "fator_lucro": 0.82,
+   "retorno_medio_moeda_pct": -61.3
   },
   {
    "estrategia": "Comprar e segurar",
    "tempo": "1h",
    "trades": 20,
    "acerto_pct": 5.0,
-   "media_trade_pct": -62.774,
+   "media_trade_pct": -63.42,
    "fator_lucro": 0.01,
-   "retorno_medio_moeda_pct": -62.8
+   "retorno_medio_moeda_pct": -63.4
   }
  ]
 }
