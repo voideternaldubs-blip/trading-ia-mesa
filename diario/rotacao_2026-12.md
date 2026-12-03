@@ -4,3 +4,6 @@
 - ALPACA: LABU compra 33.33 USD
 - ALPACA: TSLL compra 33.33 USD
 
+## 2026-12-03 19:00 | rotação de ações: 102.71 USD (+2.7%) | LABU, TSLL
+
+
