@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T23:52",
+ "gerado": "2026-12-04T00:34",
  "eventos": [
   {
    "quando": "2026-12-01T10:00",
@@ -83,6 +83,10 @@
    "previsao_lucro": "$3.45"
   }
  ],
- "hoje_alto_impacto": [],
- "aviso": "Sem evento de alto impacto hoje."
+ "hoje_alto_impacto": [
+  "Average Hourly Earnings m/m",
+  "Relatório de empregos (Payroll)",
+  "Taxa de desemprego"
+ ],
+ "aviso": "Hoje tem Average Hourly Earnings m/m, Relatório de empregos (Payroll), Taxa de desemprego: dia de mercado nervoso."
 }
