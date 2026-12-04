@@ -1,6 +1,14 @@
 {
- "gerado": "2026-12-03T16:14",
+ "gerado": "2026-12-04T02:01",
  "documentos": [
+  {
+   "ticker": "AAPL",
+   "form": "4",
+   "dia": "2026-12-03",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/xslF345X06/form4.xml",
+   "descricao": "FORM 4"
+  },
   {
    "ticker": "AAPL",
    "form": "4",
@@ -112,6 +120,30 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/xslF345X06/ownership.xml",
    "descricao": "4"
+  },
+  {
+   "ticker": "AMZN",
+   "form": "4",
+   "dia": "2026-12-03",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/xslF345X06/wk-form4_1796333012.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "PLTR",
+   "form": "4",
+   "dia": "2026-12-03",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000184024426000025/xslF345X06/wk-form4_1796346326.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "PLTR",
+   "form": "4",
+   "dia": "2026-12-03",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/xslF345X06/wk-form4_1796346242.xml",
+   "descricao": "FORM 4"
   },
   {
    "ticker": "PLTR",
