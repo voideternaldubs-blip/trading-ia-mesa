@@ -1,101 +1,100 @@
 {
  "analises": {
-  "https://www.prnewswire.com/news-releases/sunrise-technologies-to-spotlight-goodwill-and-feeding-americas-erp-experiences-at-microsoft-convergence-2026-302954221.html": {
-   "id": "https://www.prnewswire.com/news-releases/sunrise-technologies-to-spotlight-goodwill-and-feeding-americas-erp-experiences-at-microsoft-convergence-2026-302954221.html",
-   "resumo": "A Sunrise Technologies, empresa parceira da Microsoft, vai mostrar em um evento como organizações de caridade usam um software chamado ERP. ERP é um programa que ajuda a administrar dinheiro, estoque e operações de uma empresa.",
-   "por_que_importa": "É uma notícia de divulgação de evento, sem números de vendas ou lucros. Não muda a situação financeira da Microsoft no curto prazo. Serve mais para mostrar que a Microsoft tem parceiros ativos no mercado.",
+  "https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml": {
+   "id": "https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml",
+   "resumo": "A China testou uma arma disparada de um satélite no espaço. Ela tentou derrubar um míssil em pleno voo, algo nunca visto antes em público. Isso assustou os Estados Unidos.",
+   "por_que_importa": "Tensão entre potências faz investidores ficarem com medo. Com medo, eles vendem ações e compram proteção, como ouro e dólar.",
    "impactos": [
     {
-     "ativo": "MSFT",
+     "ativo": "OURO",
+     "direcao": "alta",
+     "forca": 2,
+     "prazo": "dias"
+    },
+    {
+     "ativo": "DÓLAR",
      "direcao": "alta",
      "forca": 1,
      "prazo": "dias"
-    }
-   ],
-   "relevancia": 1,
-   "licao": "Nem toda notícia sobre uma empresa grande mexe com o preço da ação. Divulgações de evento são ruído, não sinal.",
-   "confianca": "baixa",
-   "quando": "2026-12-01T21:10"
-  },
-  "https://www.prnewswire.com/news-releases/deledao-lets-schools-block-google-ai-overviews-and-ai-mode-without-losing-google-search-302954378.html": {
-   "id": "https://www.prnewswire.com/news-releases/deledao-lets-schools-block-google-ai-overviews-and-ai-mode-without-losing-google-search-302954378.html",
-   "resumo": "Uma empresa chamada Deledao criou um filtro que permite escolas bloquearem as respostas de inteligência artificial do Google. As escolas podem manter a busca normal do Google, só sem a parte de IA.",
-   "por_que_importa": "O Google investe bilhões em IA e quer que todo mundo use. Se escolas bloqueiam essa função, é um pequeno sinal de resistência à IA nas buscas. Ainda assim, é um mercado pequeno perto do tamanho do Google.",
-   "impactos": [
-    {
-     "ativo": "GOOGL",
-     "direcao": "baixa",
-     "forca": 1,
-     "prazo": "semanas"
-    }
-   ],
-   "relevancia": 1,
-   "licao": "Quando uma empresa aposta tudo em uma tecnologia, qualquer resistência ao seu uso merece atenção, mesmo que pequena.",
-   "confianca": "baixa",
-   "quando": "2026-12-01T21:10"
-  },
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVNlNTlfUXdPMloxRVBId2RGMHVmREdyNFpSc2JVVXRzbGFVSzdIWkVmRXBhNlREbTJhdXdiSThCQTRGd0ZhVjE2QlBRbTFNVnhnYTMwM25ZbV9xVHQ2VURjcEtpbE51aWFpZS16WjRGNEg4aDdONURvR21JUmRIVU9IcWpBeFNpdFhYOWJybHRIUmFLSmNvSGRidFE4eGtYOXQ5QzJRY29BdmFxMkVNMWdfMm5HdzZhTE5nYWplUlVOZm9zdWpxVlUtN3ZwNlU?oc=5": {
-   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVNlNTlfUXdPMloxRVBId2RGMHVmREdyNFpSc2JVVXRzbGFVSzdIWkVmRXBhNlREbTJhdXdiSThCQTRGd0ZhVjE2QlBRbTFNVnhnYTMwM25ZbV9xVHQ2VURjcEtpbE51aWFpZS16WjRGNEg4aDdONURvR21JUmRIVU9IcWpBeFNpdFhYOWJybHRIUmFLSmNvSGRidFE4eGtYOXQ5QzJRY29BdmFxMkVNMWdfMm5HdzZhTE5nYWplUlVOZm9zdWpxVlUtN3ZwNlU?oc=5",
-   "resumo": "Novas tarifas (impostos sobre produtos importados) vão poupar os chips de Taiwan. Isso é bom para a TSMC, a maior fábrica de chips do mundo, e para a Apple, que compra esses chips.",
-   "por_que_importa": "Tarifas podem aumentar muito o custo de produtos eletrônicos. Se os chips de Taiwan ficam de fora, a TSMC mantém suas vendas e a Apple evita custos extras. Menos custo significa margem de lucro mais protegida.",
-   "impactos": [
-    {
-     "ativo": "TSM",
-     "direcao": "alta",
-     "forca": 3,
-     "prazo": "semanas"
-    },
-    {
-     "ativo": "AAPL",
-     "direcao": "alta",
-     "forca": 2,
-     "prazo": "semanas"
     },
     {
      "ativo": "NASDAQ",
-     "direcao": "alta",
+     "direcao": "baixa",
      "forca": 1,
-     "prazo": "semanas"
-    }
-   ],
-   "relevancia": 3,
-   "licao": "Chips são o coração da economia digital hoje. Notícias sobre tarifas de semicondutores movem várias ações ao mesmo tempo.",
-   "confianca": "média",
-   "quando": "2026-12-01T21:10"
-  },
-  "https://www.prnewswire.com/news-releases/grail-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302954451.html": {
-   "id": "https://www.prnewswire.com/news-releases/grail-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302954451.html",
-   "resumo": "A GRAIL, empresa de exames de câncer, deu ações da própria empresa como bônus para novos funcionários. Foram cerca de 20 mil ações restritas, ou seja, ações que o funcionário só recebe de verdade se ficar na empresa e cumprir metas.",
-   "por_que_importa": "Esse tipo de anúncio é burocracia normal de empresa que contrata gente nova. Não indica mudança nos negócios nem nos lucros. O impacto no preço da ação costuma ser quase zero.",
-   "impactos": [
+     "prazo": "dias"
+    },
     {
-     "ativo": "GRAL",
+     "ativo": "PETRÓLEO",
      "direcao": "alta",
      "forca": 1,
      "prazo": "dias"
     }
    ],
-   "relevancia": 1,
-   "licao": "Empresas listadas na bolsa precisam avisar tudo ao público, até bônus em ações. Aprenda a separar avisos rotineiros de notícias que mudam o jogo.",
+   "relevancia": 2,
+   "licao": "Guerra e ameaça de guerra movem mercados: o dinheiro corre para ativos de proteção, como o ouro.",
    "confianca": "baixa",
-   "quando": "2026-12-01T21:10"
+   "quando": "2026-12-04T18:03"
   },
-  "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories": {
-   "id": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-   "resumo": "Executivos e diretores das próprias empresas (chamados de insiders) estão comprando ações depois da queda nos preços. Esse movimento, chamado de comprar a queda, costuma indicar confiança de quem conhece a empresa por dentro.",
-   "por_que_importa": "Quando quem manda na empresa gasta o próprio dinheiro para comprar as ações, é um sinal de que acha o preço barato. Historicamente, muito insider comprando junto costuma anteceder altas do mercado.",
+  "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-treva-j-powell-rn-as-a-pinnacle-lifetime-member-302958046.html": {
+   "id": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-treva-j-powell-rn-as-a-pinnacle-lifetime-member-302958046.html",
+   "resumo": "Uma enfermeira do Texas recebeu um título de reconhecimento por sua carreira. É uma homenagem pessoal, sem relação com empresas ou governos.",
+   "por_que_importa": "Não mexe com dinheiro nenhum. Nenhuma empresa, cotação ou país é afetado por essa homenagem.",
+   "impactos": [],
+   "relevancia": 1,
+   "licao": "Nem toda notícia move o mercado. Aprender a filtrar o que é ruído é tão importante quanto ler muito.",
+   "confianca": "alta",
+   "quando": "2026-12-04T18:03"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZQY29HdFBEUE5RemNhZTRqem82S19zQVNJUXVEeXQtMVFKRUV6QW9IYVVDbEtWdUo0WDBfQlZNbjFkV1JycTctZFo0QUppNXhCeWRLdWNBX1M3NWRsLVF5TGVmNmRXSnFUZFFiYzJFamR1dDNIMjIzQ091MFZHc0FHQ2lhVUJqSERnOVlSLVhVZw?oc=5": {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZQY29HdFBEUE5RemNhZTRqem82S19zQVNJUXVEeXQtMVFKRUV6QW9IYVVDbEtWdUo0WDBfQlZNbjFkV1JycTctZFo0QUppNXhCeWRLdWNBX1M3NWRsLVF5TGVmNmRXSnFUZFFiYzJFamR1dDNIMjIzQ091MFZHc0FHQ2lhVUJqSERnOVlSLVhVZw?oc=5",
+   "resumo": "Elon Musk disse que a Tesla e a SpaceX não estão se unindo em uma empresa só. Ele avisou que também não dá garantia de que isso acontecerá um dia.",
+   "por_que_importa": "Falava-se que a união das duas empresas poderia criar uma companhia gigante. Negar isso tira um pouco do otimismo que sustenta o preço das ações da Tesla.",
    "impactos": [
     {
-     "ativo": "S&P500",
+     "ativo": "TSLA",
+     "direcao": "baixa",
+     "forca": 1,
+     "prazo": "dias"
+    }
+   ],
+   "relevancia": 1,
+   "licao": "Ações de empresas famosas sobem só com expectativa. Quando a expectativa não se confirma, o preço cai.",
+   "confianca": "baixa",
+   "quando": "2026-12-04T18:03"
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGlKUUZvamVqWFlod1MzZExtamJoYTluMXdoQVF3Y0VoUVVKQ2t5WUNHTU00QmdQSEpvVnd2anozRkQ2Vzc2cEFaUnZQVVdjbFNUM3Ywc3hGSi1uYTcwaFFqWnYxWl9QTGtZTHpHZHBRVzdtVEgzUUo5djl1V1liZVM1RjVBaV9WcU5lSW9HNjFPWkYzN0h3UURoLUdUWVcxWkV4ZDRobWoxdDdrMjM5ZldKOW5SYVZiUVo2aQ?oc=5": {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGlKUUZvamVqWFlod1MzZExtamJoYTluMXdoQVF3Y0VoUVVKQ2t5WUNHTU00QmdQSEpvVnd2anozRkQ2Vzc2cEFaUnZQVVdjbFNUM3Ywc3hGSi1uYTcwaFFqWnYxWl9QTGtZTHpHZHBRVzdtVEgzUUo5djl1V1liZVM1RjVBaV9WcU5lSW9HNjFPWkYzN0h3UURoLUdUWVcxWkV4ZDRobWoxdDdrMjM5ZldKOW5SYVZiUVo2aQ?oc=5",
+   "resumo": "O chefe da Opep (grupo de países que controla boa parte da venda de petróleo do mundo) negou que o Iraque vá sair. Mas ele avisou: se a aliança se desfizer, o mercado de petróleo pode virar uma montanha-russa.",
+   "por_que_importa": "Se a Opep se dividir, cada país pode produzir o quanto quiser. Isso pode derrubar o preço do petróleo de forma brusca, ou causar saltos de incerteza.",
+   "impactos": [
+    {
+     "ativo": "PETRÓLEO",
      "direcao": "alta",
      "forca": 2,
      "prazo": "semanas"
     }
    ],
    "relevancia": 2,
-   "licao": "Acompanhe o que os insiders fazem com o próprio dinheiro. Fala vale pouco; compra com dinheiro próprio vale muito.",
+   "licao": "Mercados odeiam incerteza: só a ameaça de mudança já faz o preço do petróleo subir, mesmo sem nada ter acontecido ainda.",
+   "confianca": "baixa",
+   "quando": "2026-12-04T18:03"
+  },
+  "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories": {
+   "id": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+   "resumo": "O S&P 500 (lista das 500 maiores empresas dos EUA) vai trocar algumas empresas da lista. Analistas apontam quais têm mais chance de entrar.",
+   "por_que_importa": "Fundos que copiam o índice são obrigados a comprar as ações das empresas que entram. Essa compra forçada costuma empurrar o preço dessas ações para cima.",
+   "impactos": [
+    {
+     "ativo": "S&P500",
+     "direcao": "alta",
+     "forca": 1,
+     "prazo": "semanas"
+    }
+   ],
+   "relevancia": 2,
+   "licao": "Entrar num índice famoso é quase um carimbo de aprovação: dinheiro automático entra na ação e o preço sobe. Chama-se 'efeito inclusão'.",
    "confianca": "média",
-   "quando": "2026-12-01T21:10"
+   "quando": "2026-12-04T18:03"
   }
  },
  "briefing": null
