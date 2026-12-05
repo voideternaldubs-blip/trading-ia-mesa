@@ -1,50 +1,5 @@
 {
  "analises": {
-  "https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml": {
-   "id": "https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml",
-   "resumo": "A China testou uma arma disparada de um satélite no espaço. Ela tentou derrubar um míssil em pleno voo, algo nunca visto antes em público. Isso assustou os Estados Unidos.",
-   "por_que_importa": "Tensão entre potências faz investidores ficarem com medo. Com medo, eles vendem ações e compram proteção, como ouro e dólar.",
-   "impactos": [
-    {
-     "ativo": "OURO",
-     "direcao": "alta",
-     "forca": 2,
-     "prazo": "dias"
-    },
-    {
-     "ativo": "DÓLAR",
-     "direcao": "alta",
-     "forca": 1,
-     "prazo": "dias"
-    },
-    {
-     "ativo": "NASDAQ",
-     "direcao": "baixa",
-     "forca": 1,
-     "prazo": "dias"
-    },
-    {
-     "ativo": "PETRÓLEO",
-     "direcao": "alta",
-     "forca": 1,
-     "prazo": "dias"
-    }
-   ],
-   "relevancia": 2,
-   "licao": "Guerra e ameaça de guerra movem mercados: o dinheiro corre para ativos de proteção, como o ouro.",
-   "confianca": "baixa",
-   "quando": "2026-12-04T18:03"
-  },
-  "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-treva-j-powell-rn-as-a-pinnacle-lifetime-member-302958046.html": {
-   "id": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-treva-j-powell-rn-as-a-pinnacle-lifetime-member-302958046.html",
-   "resumo": "Uma enfermeira do Texas recebeu um título de reconhecimento por sua carreira. É uma homenagem pessoal, sem relação com empresas ou governos.",
-   "por_que_importa": "Não mexe com dinheiro nenhum. Nenhuma empresa, cotação ou país é afetado por essa homenagem.",
-   "impactos": [],
-   "relevancia": 1,
-   "licao": "Nem toda notícia move o mercado. Aprender a filtrar o que é ruído é tão importante quanto ler muito.",
-   "confianca": "alta",
-   "quando": "2026-12-04T18:03"
-  },
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZQY29HdFBEUE5RemNhZTRqem82S19zQVNJUXVEeXQtMVFKRUV6QW9IYVVDbEtWdUo0WDBfQlZNbjFkV1JycTctZFo0QUppNXhCeWRLdWNBX1M3NWRsLVF5TGVmNmRXSnFUZFFiYzJFamR1dDNIMjIzQ091MFZHc0FHQ2lhVUJqSERnOVlSLVhVZw?oc=5": {
    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZQY29HdFBEUE5RemNhZTRqem82S19zQVNJUXVEeXQtMVFKRUV6QW9IYVVDbEtWdUo0WDBfQlZNbjFkV1JycTctZFo0QUppNXhCeWRLdWNBX1M3NWRsLVF5TGVmNmRXSnFUZFFiYzJFamR1dDNIMjIzQ091MFZHc0FHQ2lhVUJqSERnOVlSLVhVZw?oc=5",
    "resumo": "Elon Musk disse que a Tesla e a SpaceX não estão se unindo em uma empresa só. Ele avisou que também não dá garantia de que isso acontecerá um dia.",
@@ -60,40 +15,6 @@
    "relevancia": 1,
    "licao": "Ações de empresas famosas sobem só com expectativa. Quando a expectativa não se confirma, o preço cai.",
    "confianca": "baixa",
-   "quando": "2026-12-04T18:03"
-  },
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGlKUUZvamVqWFlod1MzZExtamJoYTluMXdoQVF3Y0VoUVVKQ2t5WUNHTU00QmdQSEpvVnd2anozRkQ2Vzc2cEFaUnZQVVdjbFNUM3Ywc3hGSi1uYTcwaFFqWnYxWl9QTGtZTHpHZHBRVzdtVEgzUUo5djl1V1liZVM1RjVBaV9WcU5lSW9HNjFPWkYzN0h3UURoLUdUWVcxWkV4ZDRobWoxdDdrMjM5ZldKOW5SYVZiUVo2aQ?oc=5": {
-   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGlKUUZvamVqWFlod1MzZExtamJoYTluMXdoQVF3Y0VoUVVKQ2t5WUNHTU00QmdQSEpvVnd2anozRkQ2Vzc2cEFaUnZQVVdjbFNUM3Ywc3hGSi1uYTcwaFFqWnYxWl9QTGtZTHpHZHBRVzdtVEgzUUo5djl1V1liZVM1RjVBaV9WcU5lSW9HNjFPWkYzN0h3UURoLUdUWVcxWkV4ZDRobWoxdDdrMjM5ZldKOW5SYVZiUVo2aQ?oc=5",
-   "resumo": "O chefe da Opep (grupo de países que controla boa parte da venda de petróleo do mundo) negou que o Iraque vá sair. Mas ele avisou: se a aliança se desfizer, o mercado de petróleo pode virar uma montanha-russa.",
-   "por_que_importa": "Se a Opep se dividir, cada país pode produzir o quanto quiser. Isso pode derrubar o preço do petróleo de forma brusca, ou causar saltos de incerteza.",
-   "impactos": [
-    {
-     "ativo": "PETRÓLEO",
-     "direcao": "alta",
-     "forca": 2,
-     "prazo": "semanas"
-    }
-   ],
-   "relevancia": 2,
-   "licao": "Mercados odeiam incerteza: só a ameaça de mudança já faz o preço do petróleo subir, mesmo sem nada ter acontecido ainda.",
-   "confianca": "baixa",
-   "quando": "2026-12-04T18:03"
-  },
-  "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories": {
-   "id": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
-   "resumo": "O S&P 500 (lista das 500 maiores empresas dos EUA) vai trocar algumas empresas da lista. Analistas apontam quais têm mais chance de entrar.",
-   "por_que_importa": "Fundos que copiam o índice são obrigados a comprar as ações das empresas que entram. Essa compra forçada costuma empurrar o preço dessas ações para cima.",
-   "impactos": [
-    {
-     "ativo": "S&P500",
-     "direcao": "alta",
-     "forca": 1,
-     "prazo": "semanas"
-    }
-   ],
-   "relevancia": 2,
-   "licao": "Entrar num índice famoso é quase um carimbo de aprovação: dinheiro automático entra na ação e o preço sobe. Chama-se 'efeito inclusão'.",
-   "confianca": "média",
    "quando": "2026-12-04T18:03"
   }
  },
