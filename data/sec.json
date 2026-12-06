@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T14:12",
+ "gerado": "2026-12-06T04:03",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -16,22 +16,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/xslF345X06/form4.xml",
    "descricao": "FORM 4"
-  },
-  {
-   "ticker": "MSFT",
-   "form": "4",
-   "dia": "2026-12-01",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml",
-   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-  },
-  {
-   "ticker": "MSFT",
-   "form": "4",
-   "dia": "2026-12-01",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml",
-   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
   },
   {
    "ticker": "TSLA",
@@ -66,14 +50,6 @@
    "descricao": "4"
   },
   {
-   "ticker": "GOOGL",
-   "form": "144",
-   "dia": "2026-12-01",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000192109426001265/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
    "ticker": "AMZN",
    "form": "8-K",
    "dia": "2026-12-04",
@@ -104,22 +80,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/xslF345X06/wk-form4_1796346242.xml",
    "descricao": "FORM 4"
-  },
-  {
-   "ticker": "PLTR",
-   "form": "144",
-   "dia": "2026-12-01",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011699/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "PLTR",
-   "form": "144",
-   "dia": "2026-12-01",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011697/xsl144X01/primary_doc.xml",
-   "descricao": ""
   }
  ],
  "compras_de_diretores": []
