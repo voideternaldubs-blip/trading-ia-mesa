@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T20:10",
+ "gerado": "2026-12-07T10:04",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -24,30 +24,6 @@
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
    "descricao": "8-K"
-  },
-  {
-   "ticker": "META",
-   "form": "4",
-   "dia": "2026-12-02",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/xslF345X06/ownership.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "GOOGL",
-   "form": "4",
-   "dia": "2026-12-02",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/xslF345X06/ownership.xml",
-   "descricao": "4"
-  },
-  {
-   "ticker": "GOOGL",
-   "form": "4",
-   "dia": "2026-12-02",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/xslF345X06/ownership.xml",
-   "descricao": "4"
   },
   {
    "ticker": "AMZN",
