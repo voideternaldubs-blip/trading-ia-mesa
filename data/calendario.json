@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T23:38",
+ "gerado": "2026-12-07T00:19",
  "eventos": [
   {
    "quando": "2026-12-09T14:00",
@@ -90,6 +90,13 @@
    "empresa": "Broadcom Inc.",
    "hora": "time-after-hours",
    "previsao_lucro": "$3.45"
+  },
+  {
+   "dia": "2026-12-14",
+   "ticker": "ORCL",
+   "empresa": "Oracle Corporation",
+   "hora": "time-after-hours",
+   "previsao_lucro": "$1.56"
   }
  ],
  "hoje_alto_impacto": [],
