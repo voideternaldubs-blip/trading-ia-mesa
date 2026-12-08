@@ -1,21 +1,113 @@
 {
  "analises": {
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZQY29HdFBEUE5RemNhZTRqem82S19zQVNJUXVEeXQtMVFKRUV6QW9IYVVDbEtWdUo0WDBfQlZNbjFkV1JycTctZFo0QUppNXhCeWRLdWNBX1M3NWRsLVF5TGVmNmRXSnFUZFFiYzJFamR1dDNIMjIzQ091MFZHc0FHQ2lhVUJqSERnOVlSLVhVZw?oc=5": {
-   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZQY29HdFBEUE5RemNhZTRqem82S19zQVNJUXVEeXQtMVFKRUV6QW9IYVVDbEtWdUo0WDBfQlZNbjFkV1JycTctZFo0QUppNXhCeWRLdWNBX1M3NWRsLVF5TGVmNmRXSnFUZFFiYzJFamR1dDNIMjIzQ091MFZHc0FHQ2lhVUJqSERnOVlSLVhVZw?oc=5",
-   "resumo": "Elon Musk disse que a Tesla e a SpaceX não estão se unindo em uma empresa só. Ele avisou que também não dá garantia de que isso acontecerá um dia.",
-   "por_que_importa": "Falava-se que a união das duas empresas poderia criar uma companhia gigante. Negar isso tira um pouco do otimismo que sustenta o preço das ações da Tesla.",
+  "https://valor.globo.com/financas/noticia/2026/12/08/petrleo-sobe-com-novos-ataques-a-embarcaes-no-golfo-prsico-e-maior-importao-da-china.ghtml": {
+   "id": "https://valor.globo.com/financas/noticia/2026/12/08/petrleo-sobe-com-novos-ataques-a-embarcaes-no-golfo-prsico-e-maior-importao-da-china.ghtml",
+   "resumo": "O preço do petróleo subiu depois de três dias de queda. Dois motivos: ataques a navios no Golfo Pérsico (região que produz muito petróleo) e a China comprando mais petróleo do exterior.",
+   "por_que_importa": "Quando há risco de guerra perto de rotas de navios, o mercado teme falta de petróleo e paga mais caro. A China é o maior comprador do mundo, então quando ela compra mais, o preço também sobe.",
    "impactos": [
     {
-     "ativo": "TSLA",
+     "ativo": "PETRÓLEO",
+     "direcao": "alta",
+     "forca": 3,
+     "prazo": "dias"
+    },
+    {
+     "ativo": "OURO",
+     "direcao": "alta",
+     "forca": 2,
+     "prazo": "dias"
+    },
+    {
+     "ativo": "DÓLAR",
+     "direcao": "alta",
+     "forca": 1,
+     "prazo": "dias"
+    },
+    {
+     "ativo": "S&P500",
      "direcao": "baixa",
      "forca": 1,
      "prazo": "dias"
     }
    ],
+   "relevancia": 3,
+   "licao": "Tensão no Oriente Médio costuma empurrar o petróleo para cima, porque o mercado cobra um 'prêmio de risco': um extra pelo medo de faltar produto.",
+   "confianca": "alta",
+   "quando": "2026-12-08T12:13"
+  },
+  "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html": {
+   "id": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+   "resumo": "Falou-se em juntar a Tesla (carros) com a SpaceX (foguetes), mas essa ideia foi engavetada por enquanto. Sem isso, a Tesla precisa mostrar outros motivos para os investidores continuarem comprando suas ações.",
+   "por_que_importa": "A Tesla vale muito no mercado porque promete crescimento do futuro, não só por vender carros. Se esse crescimento esfria, muitos investidores podem vender as ações e o preço cai.",
+   "impactos": [
+    {
+     "ativo": "TSLA",
+     "direcao": "baixa",
+     "forca": 2,
+     "prazo": "semanas"
+    },
+    {
+     "ativo": "NASDAQ",
+     "direcao": "baixa",
+     "forca": 1,
+     "prazo": "dias"
+    }
+   ],
+   "relevancia": 2,
+   "licao": "Ações de empresas 'de promessa' dependem de boas notícias novas. Quando a história para de avançar, o preço sofre.",
+   "confianca": "média",
+   "quando": "2026-12-08T12:13"
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex": {
+   "id": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
+   "resumo": "Vídeo sobre um ex-dirigente venezuelano afastado do poder que tenta se reaproximar dos EUA atuando como nome ligado ao petróleo do governo Trump. A matéria não traz detalhes claros no resumo.",
+   "por_que_importa": "A Venezuela tem grandes reservas de petróleo, mas produz pouco por causa de sanções (restrições comerciais dos EUA). Se a relação melhorar, pode entrar mais petróleo no mercado e derrubar os preços.",
+   "impactos": [
+    {
+     "ativo": "PETRÓLEO",
+     "direcao": "baixa",
+     "forca": 1,
+     "prazo": "semanas"
+    }
+   ],
    "relevancia": 1,
-   "licao": "Ações de empresas famosas sobem só com expectativa. Quando a expectativa não se confirma, o preço cai.",
+   "licao": "Política e petróleo andam juntos: uma mudança de sanções em um país pode mudar a oferta mundial e, com isso, o preço que você paga na bomba.",
    "confianca": "baixa",
-   "quando": "2026-12-04T18:03"
+   "quando": "2026-12-08T12:13"
+  },
+  "https://www.infomoney.com.br/mercados/mills-mils3-passa-a-ser-controlada-pela-francesa-loxam/": {
+   "id": "https://www.infomoney.com.br/mercados/mills-mils3-passa-a-ser-controlada-pela-francesa-loxam/",
+   "resumo": "A francesa Loxam comprou o controle da Mills, empresa brasileira de aluguel de equipamentos. O preço fechado foi de R$ 16,63 por ação.",
+   "por_que_importa": "Quando uma empresa grande compra o controle de outra, costuma pagar um prêmio (um valor acima do preço normal da ação) para convencer os donos a vender. Isso valoriza as ações da empresa comprada.",
+   "impactos": [
+    {
+     "ativo": "MILS3",
+     "direcao": "alta",
+     "forca": 2,
+     "prazo": "dias"
+    }
+   ],
+   "relevancia": 1,
+   "licao": "Rumores ou anúncios de compra de empresas (M&A) movimentam ações de forma rápida: quem entende o processo consegue antecipar movimentos, mas também corre risco se o negócio não fechar.",
+   "confianca": "média",
+   "quando": "2026-12-08T12:13"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3dyQktwYWJIeFpxX01nbEM5M2prS3BMdG00X083dGRGZVhCbEx1c2pmQ3FpSVBOX2VLbW5fMFFmb2dpQTc1ZmdoeUVuVnp5WXVnZzIxTTBLdGVXODh4T25LSWhpSnZaMDM1R2NGUDhnU2lxTHhlT1Jxa191ZFRRZ21xRWhkRW9WRFNxMEZ1dw?oc=5": {
+   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3dyQktwYWJIeFpxX01nbEM5M2prS3BMdG00X083dGRGZVhCbEx1c2pmQ3FpSVBOX2VLbW5fMFFmb2dpQTc1ZmdoeUVuVnp5WXVnZzIxTTBLdGVXODh4T25LSWhpSnZaMDM1R2NGUDhnU2lxTHhlT1Jxa191ZFRRZ21xRWhkRW9WRFNxMEZ1dw?oc=5",
+   "resumo": "A OPEP+ completa dez anos agindo em conjunto no mercado de petróleo. OPEP+ é um grupo de países produtores que combinam juntos quanto petróleo vão produzir.",
+   "por_que_importa": "Ao controlar quanto petróleo entra no mercado, o grupo consegue segurar os preços quando estão baixos ou aliviar quando estão altos. É um dos maiores 'botões de controle' do preço do petróleo no mundo.",
+   "impactos": [
+    {
+     "ativo": "PETRÓLEO",
+     "direcao": "alta",
+     "forca": 1,
+     "prazo": "semanas"
+    }
+   ],
+   "relevancia": 2,
+   "licao": "Poucos players (grandes jogadores) dominam a oferta de uma mercadoria. Acompanhar o que a OPEP+ decide é essencial para quem investe em petróleo.",
+   "confianca": "baixa",
+   "quando": "2026-12-08T12:13"
   }
  },
  "briefing": null
