@@ -1,6 +1,15 @@
 {
- "gerado": "2026-12-08T14:18",
+ "gerado": "2026-12-08T15:02",
  "eventos": [
+  {
+   "quando": "2026-12-08T09:30",
+   "titulo": "Treasury Sec Bessent Speaks",
+   "nome": "Treasury Sec Bessent Speaks",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "impacto": "médio",
+   "previsto": "",
+   "anterior": ""
+  },
   {
    "quando": "2026-12-09T14:00",
    "titulo": "Federal Funds Rate",
