@@ -1,6 +1,14 @@
 {
- "gerado": "2026-12-07T12:13",
+ "gerado": "2026-12-08T08:00",
  "documentos": [
+  {
+   "ticker": "NVDA",
+   "form": "144",
+   "dia": "2026-12-07",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
   {
    "ticker": "NVDA",
    "form": "4",
@@ -10,12 +18,12 @@
    "descricao": "FORM 4"
   },
   {
-   "ticker": "AAPL",
-   "form": "4",
-   "dia": "2026-12-03",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/xslF345X06/form4.xml",
-   "descricao": "FORM 4"
+   "ticker": "TSLA",
+   "form": "144",
+   "dia": "2026-12-07",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726011959/xsl144X01/primary_doc.xml",
+   "descricao": ""
   },
   {
    "ticker": "TSLA",
@@ -34,6 +42,14 @@
    "descricao": "8-K"
   },
   {
+   "ticker": "META",
+   "form": "144",
+   "dia": "2026-12-07",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001292/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
    "ticker": "AMZN",
    "form": "8-K",
    "dia": "2026-12-04",
@@ -42,28 +58,12 @@
    "descricao": "FORM 8-K"
   },
   {
-   "ticker": "AMZN",
-   "form": "4",
-   "dia": "2026-12-03",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/xslF345X06/wk-form4_1796333012.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "PLTR",
-   "form": "4",
-   "dia": "2026-12-03",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000184024426000025/xslF345X06/wk-form4_1796346326.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "PLTR",
-   "form": "4",
-   "dia": "2026-12-03",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/xslF345X06/wk-form4_1796346242.xml",
-   "descricao": "FORM 4"
+   "ticker": "MSTR",
+   "form": "8-K",
+   "dia": "2026-12-07",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+   "descricao": "8-K"
   }
  ],
  "compras_de_diretores": []
