@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T12:14",
+ "gerado": "2026-12-08T22:01",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -42,6 +42,22 @@
    "descricao": "8-K"
   },
   {
+   "ticker": "AMD",
+   "form": "8-K",
+   "dia": "2026-12-08",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+   "descricao": "8-K"
+  },
+  {
+   "ticker": "META",
+   "form": "8-K",
+   "dia": "2026-12-08",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+   "descricao": "8-K"
+  },
+  {
    "ticker": "META",
    "form": "144",
    "dia": "2026-12-07",
@@ -56,6 +72,14 @@
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
    "link": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
    "descricao": "FORM 8-K"
+  },
+  {
+   "ticker": "MSTR",
+   "form": "144",
+   "dia": "2026-12-08",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008676/xsl144X01/primary_doc.xml",
+   "descricao": ""
   },
   {
    "ticker": "MSTR",
