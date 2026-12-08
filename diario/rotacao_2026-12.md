@@ -7,3 +7,9 @@
 ## 2026-12-03 19:00 | rotação de ações: 102.71 USD (+2.7%) | LABU, TSLL
 
 
+## 2026-12-08 19:14 | rotação de ações: 88.70 USD (-11.3%) | caixa
+- VENDE LABU 31.58 USD (alta de 20 dias -1.7%)
+- VENDE TSLL 23.91 USD (alta de 20 dias +0.0%)
+- ALPACA: LABU venda 31.54 USD
+- ALPACA: TSLL venda 23.88 USD
+
