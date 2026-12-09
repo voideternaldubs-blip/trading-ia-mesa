@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T23:24",
+ "gerado": "2026-12-09T00:09",
  "eventos": [
   {
    "quando": "2026-12-08T09:30",
@@ -108,6 +108,11 @@
    "previsao_lucro": "$1.56"
   }
  ],
- "hoje_alto_impacto": [],
- "aviso": "Sem evento de alto impacto hoje."
+ "hoje_alto_impacto": [
+  "Taxa de juros do Fed",
+  "Decisão de juros do Fed",
+  "Decisão de juros do Fed",
+  "Decisão de juros do Fed"
+ ],
+ "aviso": "Hoje tem Taxa de juros do Fed, Decisão de juros do Fed, Decisão de juros do Fed, Decisão de juros do Fed: dia de mercado nervoso."
 }
