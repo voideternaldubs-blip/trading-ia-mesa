@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T02:14",
+ "gerado": "2026-12-09T12:05",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -104,6 +104,14 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000253/xslF345X06/form4.xml",
    "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "TSLA",
+   "form": "4",
+   "dia": "2026-12-08",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/xslF345X06/tm2631517-1_4seq1.xml",
+   "descricao": "OWNERSHIP DOCUMENT"
   },
   {
    "ticker": "TSLA",
