@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-09T04:52",
- "segundos": 99,
+ "gerado": "2026-12-09T05:03",
+ "segundos": 101,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 3
+   "usados_hoje": 4
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 25
+   "usados_hoje": 27
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 14
+   "usados_hoje": 15
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 14
+   "usados_hoje": 15
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 47549.95,
+     "preco": 47550.52,
      "stop_pct": 4.93,
-     "alvo_pct": 14.79,
-     "var_24h_pct": -0.14,
+     "alvo_pct": 14.8,
+     "var_24h_pct": -0.13,
      "var_7d_pct": -21.0,
      "tendencia_4h": -1.0,
-     "chance_alvo_compra": 0.03,
-     "chance_stop_compra": 0.46,
-     "chance_alvo_venda": 0.02,
-     "chance_stop_venda": 0.45,
-     "valor_esperado_compra": 0.03,
-     "valor_esperado_venda": -0.0,
-     "financiamento_pct": 0.0083,
+     "chance_alvo_compra": 0.05,
+     "chance_stop_compra": 0.45,
+     "chance_alvo_venda": 0.04,
+     "chance_stop_venda": 0.41,
+     "valor_esperado_compra": 0.08,
+     "valor_esperado_venda": 0.14,
+     "financiamento_pct": 0.0072,
      "noticias": [
-      "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
-      "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
-      "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
-      "GameStop esvazia tesouro de bitcoin, vendendo 3.858 BTC a US$ 85.200 por moeda"
+      "Morgan Stanley vê o lado positivo do Bitcoin, mas a empresa que convocou o crash de 2022 discorda",
+      "Esta é uma fase de acumulação de Bitcoin? Estoque de baleias enquanto Bitcoin testa US$ 48.000",
+      "Arthur Hayes diz que AI Labs alimentou o pânico do Bitcoin para ganhar um resgate",
+      "Bitcoin se estabiliza em US$ 47 mil com foco no aumento da taxa do Fed; GameStop despeja todas as suas moedas"
      ],
      "medo_ganancia": 5.0,
      "historico_desta_moeda": [
@@ -93,27 +93,32 @@
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara no valor esperado",
+     "decisao": "VENDA",
+     "confianca": 4,
+     "motivo": "Tendência baixa e expectativa de lucro",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-09T04:50",
-     "ev_escolhido": 0
+     "quando": "2026-12-09T05:02",
+     "ev_escolhido": 0.14,
+     "comite": {
+      "aprova": true,
+      "motivo": "Tendência 4h negativa e valor esperado de venda maior",
+      "cerebro": "GPT-OSS 120B"
+     }
     },
     {
      "moeda": "ETH",
-     "preco": 1423.8,
+     "preco": 1422.99,
      "stop_pct": 4.85,
-     "alvo_pct": 14.54,
-     "var_24h_pct": -1.27,
-     "var_7d_pct": -15.12,
+     "alvo_pct": 14.55,
+     "var_24h_pct": -1.32,
+     "var_7d_pct": -15.17,
      "tendencia_4h": -1.0,
-     "chance_alvo_compra": 0.06,
-     "chance_stop_compra": 0.53,
-     "chance_alvo_venda": 0.04,
-     "chance_stop_venda": 0.48,
-     "valor_esperado_compra": -0.01,
-     "valor_esperado_venda": 0.01,
+     "chance_alvo_compra": 0.05,
+     "chance_stop_compra": 0.55,
+     "chance_alvo_venda": 0.05,
+     "chance_stop_venda": 0.52,
+     "valor_esperado_compra": -0.05,
+     "valor_esperado_venda": -0.08,
      "financiamento_pct": 0.01,
      "noticias": [
       "Previsão de preço da ETH: EF declara 'modo de guerra' pendente de segurança de IA pós-quântica para Ethereum",
@@ -149,27 +154,27 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 2,
-     "motivo": "Tendência de queda, mas o valor esperado é neutro e o histórico recente de vendas foi inconsistente.",
+     "confianca": 5,
+     "motivo": "Tendência de queda, mas o risco de stop é alto demais e o valor esperado é negativo para ambos os lados.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-09T04:50",
+     "quando": "2026-12-09T05:02",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 59.69,
-     "stop_pct": 4.73,
-     "alvo_pct": 14.19,
-     "var_24h_pct": 0.34,
-     "var_7d_pct": -18.02,
+     "preco": 59.51,
+     "stop_pct": 4.75,
+     "alvo_pct": 14.24,
+     "var_24h_pct": 0.03,
+     "var_7d_pct": -18.27,
      "tendencia_4h": -1.0,
-     "chance_alvo_compra": 0.07,
-     "chance_stop_compra": 0.55,
-     "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.57,
+     "chance_alvo_compra": 0.08,
+     "chance_stop_compra": 0.54,
+     "chance_alvo_venda": 0.07,
+     "chance_stop_venda": 0.58,
      "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": -0.0,
-     "financiamento_pct": 0.0015,
+     "valor_esperado_venda": -0.08,
+     "financiamento_pct": 0.001,
      "noticias": [
       "Solana está no caminho certo para ‘esmagar’ seus prazos de segurança pós-quântica, diz o CEO da Anza",
       "A plataforma de mercados de previsão baseada em Solana, Proto, levanta US$ 5 milhões para oferecer alavancagem de até 10x"
@@ -209,10 +214,10 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Trend negativa e histórico de perdas ao vender",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-09T04:52",
+     "quando": "2026-12-09T05:03",
      "ev_escolhido": 0
     }
    ]
@@ -220,7 +225,9 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": []
+   "ranking": [
+    "BTCUSDT"
+   ]
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -249,33 +256,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 1672.16,
-   "quando": "2026-12-02T05:26",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 798.19,
-   "quando": "2026-12-02T05:27",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 72.6,
-   "quando": "2026-12-02T05:26",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -27274,6 +27254,33 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 59.69,
    "quando": "2026-12-09T04:52",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "VENDA",
+   "confianca": 4,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 47550.52,
+   "quando": "2026-12-09T05:02",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1422.99,
+   "quando": "2026-12-09T05:02",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 59.51,
+   "quando": "2026-12-09T05:03",
    "resultado": null
   }
  ],
