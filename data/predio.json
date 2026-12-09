@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-09T14:42",
- "segundos": 99,
+ "gerado": "2026-12-09T14:53",
+ "segundos": 96,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 89
+   "usados_hoje": 91
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 42
+   "usados_hoje": 43
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 42
+   "usados_hoje": 43
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 50031.63,
-     "stop_pct": 4.94,
-     "alvo_pct": 14.82,
-     "var_24h_pct": 7.89,
-     "var_7d_pct": -16.21,
+     "preco": 50671.89,
+     "stop_pct": 5.03,
+     "alvo_pct": 15.08,
+     "var_24h_pct": 9.27,
+     "var_7d_pct": -15.13,
      "tendencia_4h": -1.0,
-     "chance_alvo_compra": 0.04,
-     "chance_stop_compra": 0.45,
-     "chance_alvo_venda": 0.04,
-     "chance_stop_venda": 0.49,
-     "valor_esperado_compra": 0.07,
-     "valor_esperado_venda": -0.06,
-     "financiamento_pct": -0.0101,
+     "chance_alvo_compra": 0.03,
+     "chance_stop_compra": 0.44,
+     "chance_alvo_venda": 0.03,
+     "chance_stop_venda": 0.43,
+     "valor_esperado_compra": -0.0,
+     "valor_esperado_venda": 0.07,
+     "financiamento_pct": -0.0164,
      "noticias": [
-      "Compradores de ETF Bitcoin retornam com US$ 632 milhões enquanto Bitcoin testa US$ 50 mil",
-      "Dinheiro institucional começa a retornar aos ETFs de Bitcoin – Conversa de mercado",
-      "Bitcoin sobe 4,3% e chega perto de US$ 50 mil no dia da decisão do Fed",
-      "Preço do Bitcoin flerta com US$ 50 mil antes da decisão do Fed"
+      "'Big Short' Michael Burry diz que o preço do bitcoin ainda é 'risível' após salto quântico para baixo",
+      "Rede de hambúrgueres de 92 anos distribui batatas fritas grátis para usuários de Bitcoin",
+      "Bitcoin volta para US$ 50.000, com Strategy, Coinbase e Robinhood liderando o mercado de ações",
+      "ETFs Bitcoin eliminam ganhos totais desde o início em meio à turbulência criptográfica"
      ],
      "medo_ganancia": 5.0,
      "historico_desta_moeda": [
@@ -94,27 +94,27 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara, melhor ficar fora",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-09T14:40",
+     "quando": "2026-12-09T14:52",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1496.26,
-     "stop_pct": 4.81,
-     "alvo_pct": 14.44,
-     "var_24h_pct": 5.98,
-     "var_7d_pct": -10.29,
+     "preco": 1523.65,
+     "stop_pct": 4.95,
+     "alvo_pct": 14.85,
+     "var_24h_pct": 7.92,
+     "var_7d_pct": -8.64,
      "tendencia_4h": -1.0,
-     "chance_alvo_compra": 0.05,
-     "chance_stop_compra": 0.55,
-     "chance_alvo_venda": 0.04,
-     "chance_stop_venda": 0.52,
-     "valor_esperado_compra": -0.1,
-     "valor_esperado_venda": -0.03,
-     "financiamento_pct": -0.0194,
+     "chance_alvo_compra": 0.07,
+     "chance_stop_compra": 0.49,
+     "chance_alvo_venda": 0.05,
+     "chance_stop_venda": 0.53,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": -0.02,
+     "financiamento_pct": -0.029,
      "noticias": [
       "Fundação Ethereum e Bitmine apoiam grupo de política de descentralização enquanto reguladores debatem DeFi",
       "Fundação Ethereum e Bitmine apoiam grupo político de DC enquanto temores quânticos colocam Ethereum em ‘modo de guerra’",
@@ -155,27 +155,27 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "Tendência de queda, mas o valor esperado negativo e o histórico recente de erros em vendas indicam falta de vantagem clara.",
+     "confianca": 2,
+     "motivo": "A tendência aponta para baixo, mas a chance de atingir o alvo é muito baixa e o histórico recente mostra que as vendas não estão gerando lucro consistente.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-09T14:40",
+     "quando": "2026-12-09T14:52",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 62.27,
-     "stop_pct": 4.86,
-     "alvo_pct": 14.59,
-     "var_24h_pct": 5.96,
-     "var_7d_pct": -13.81,
+     "preco": 63.1,
+     "stop_pct": 4.92,
+     "alvo_pct": 14.75,
+     "var_24h_pct": 7.37,
+     "var_7d_pct": -12.66,
      "tendencia_4h": -1.0,
-     "chance_alvo_compra": 0.06,
-     "chance_stop_compra": 0.58,
-     "chance_alvo_venda": 0.1,
-     "chance_stop_venda": 0.53,
-     "valor_esperado_compra": -0.09,
-     "valor_esperado_venda": 0.05,
-     "financiamento_pct": -0.0024,
+     "chance_alvo_compra": 0.1,
+     "chance_stop_compra": 0.52,
+     "chance_alvo_venda": 0.07,
+     "chance_stop_venda": 0.54,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": 0.04,
+     "financiamento_pct": -0.0052,
      "noticias": [
       "Apoiada individualmente pelas ações da Nasdaq, uma ação tokenizada de tecnologia habitacional de Las Vegas entra em operação em Solana",
       "Solana aponta para a adaptabilidade do Blockchain em meio a preocupações de segurança da criptografia"
@@ -216,9 +216,9 @@
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Não há vantagem clara, então melhor ficar fora.",
+     "motivo": "Sem vantagem clara diante do risco de stop maior que alvo",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-09T14:42",
+     "quando": "2026-12-09T14:53",
      "ev_escolhido": 0
     }
    ]
@@ -255,33 +255,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 1665.53,
-   "quando": "2026-12-02T14:17",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GLM 5.3",
-   "preco": 72.09,
-   "quando": "2026-12-02T14:18",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 801.27,
-   "quando": "2026-12-02T14:17",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "VENDA",
@@ -27280,6 +27253,33 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 62.27,
    "quando": "2026-12-09T14:42",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 50671.89,
+   "quando": "2026-12-09T14:52",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "Qwen 27B",
+   "preco": 1523.65,
+   "quando": "2026-12-09T14:52",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 63.1,
+   "quando": "2026-12-09T14:53",
    "resultado": null
   }
  ],
