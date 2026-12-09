@@ -13,3 +13,7 @@
 - ALPACA: LABU venda 31.54 USD
 - ALPACA: TSLL venda 23.88 USD
 
+## 2026-12-09 19:03 | rotação de ações: 88.67 USD (-11.3%) | LABU
+- COMPRA LABU 29.57 USD (alta de 20 dias +6.1%)
+- ALPACA: LABU compra 29.57 USD
+

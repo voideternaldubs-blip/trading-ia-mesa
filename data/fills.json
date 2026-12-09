@@ -1,6 +1,15 @@
 {
- "gerado": "2026-12-09T18:21",
+ "gerado": "2026-12-09T19:03",
  "execucoes": [
+  {
+   "quando": "2026-12-09T19:03",
+   "ativo": "LABU",
+   "lado": "compra",
+   "valor_usd": 29.56,
+   "preco": 250.928,
+   "preco_esperado": null,
+   "escorregao_pct": null
+  },
   {
    "quando": "2026-12-08T19:14",
    "ativo": "TSLL",
