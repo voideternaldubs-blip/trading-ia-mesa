@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T23:57",
+ "gerado": "2026-12-10T00:39",
  "eventos": [
   {
    "quando": "2026-12-08T09:30",
@@ -94,25 +94,25 @@
  ],
  "balancos": [
   {
-   "dia": "2026-12-09",
-   "ticker": "AVGO",
-   "empresa": "Broadcom Inc.",
-   "hora": "time-after-hours",
-   "previsao_lucro": "$3.45"
-  },
-  {
    "dia": "2026-12-14",
    "ticker": "ORCL",
    "empresa": "Oracle Corporation",
    "hora": "time-after-hours",
    "previsao_lucro": "$1.56"
+  },
+  {
+   "dia": "2026-12-17",
+   "ticker": "MU",
+   "empresa": "Micron Technology, Inc.",
+   "hora": "time-after-hours",
+   "previsao_lucro": "$37.95"
   }
  ],
  "hoje_alto_impacto": [
-  "Taxa de juros do Fed",
-  "Decisão de juros do Fed",
-  "Decisão de juros do Fed",
-  "Decisão de juros do Fed"
+  "Inflação ao consumidor (CPI)",
+  "Inflação ao consumidor (CPI)",
+  "Inflação ao consumidor (CPI)",
+  "Inflação ao consumidor (CPI)"
  ],
- "aviso": "Hoje tem Taxa de juros do Fed, Decisão de juros do Fed, Decisão de juros do Fed, Decisão de juros do Fed: dia de mercado nervoso."
+ "aviso": "Hoje tem Inflação ao consumidor (CPI), Inflação ao consumidor (CPI), Inflação ao consumidor (CPI), Inflação ao consumidor (CPI): dia de mercado nervoso."
 }
