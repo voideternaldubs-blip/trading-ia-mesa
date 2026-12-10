@@ -1,6 +1,30 @@
 {
- "gerado": "2026-12-09T14:10",
+ "gerado": "2026-12-10T02:03",
  "documentos": [
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-09",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "10-Q",
+   "dia": "2026-12-09",
+   "explica": "Balanço do trimestre: vendas, lucro, dívidas.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "descricao": "10-Q"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "8-K",
+   "dia": "2026-12-09",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "descricao": "8-K"
+  },
   {
    "ticker": "NVDA",
    "form": "144",
@@ -8,6 +32,14 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/xsl144X01/primary_doc.xml",
    "descricao": ""
+  },
+  {
+   "ticker": "MSFT",
+   "form": "8-K",
+   "dia": "2026-12-09",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+   "descricao": "8-K"
   },
   {
    "ticker": "MSFT",
@@ -139,6 +171,14 @@
   },
   {
    "ticker": "META",
+   "form": "4",
+   "dia": "2026-12-09",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/xslF345X06/ownership.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "META",
    "form": "8-K",
    "dia": "2026-12-08",
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
@@ -154,12 +194,28 @@
    "descricao": ""
   },
   {
+   "ticker": "AVGO",
+   "form": "8-K",
+   "dia": "2026-12-09",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "descricao": "8-K"
+  },
+  {
    "ticker": "ORCL",
    "form": "4",
    "dia": "2026-12-08",
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/xslF345X06/form4.xml",
    "descricao": "PRIMARY DOCUMENT"
+  },
+  {
+   "ticker": "MSTR",
+   "form": "4",
+   "dia": "2026-12-09",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/xslF345X06/ownership.xml",
+   "descricao": "4"
   },
   {
    "ticker": "MSTR",
