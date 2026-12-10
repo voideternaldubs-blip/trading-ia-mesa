@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-10T05:34",
- "segundos": 98,
+ "gerado": "2026-12-10T06:04",
+ "segundos": 78,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 29
+   "usados_hoje": 30
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 32
+   "usados_hoje": 34
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 39
+   "usados_hoje": 41
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 48612.49,
-     "stop_pct": 5.36,
-     "alvo_pct": 16.08,
-     "var_24h_pct": 0.71,
-     "var_7d_pct": -13.46,
+     "preco": 48822.03,
+     "stop_pct": 5.34,
+     "alvo_pct": 16.03,
+     "var_24h_pct": 1.15,
+     "var_7d_pct": -13.09,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.03,
      "chance_stop_compra": 0.43,
-     "chance_alvo_venda": 0.01,
-     "chance_stop_venda": 0.45,
-     "valor_esperado_compra": 0.07,
-     "valor_esperado_venda": -0.05,
+     "chance_alvo_venda": 0.02,
+     "chance_stop_venda": 0.46,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": -0.07,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Novo projeto de lei da Lummis impediria ETFs de bitcoin de abandonar moedas após um fork quântico",
+      "Bitcoin e criptografia ‘pertencem’ a seus usuários: Cynthia Lummis apresenta novo projeto de lei para proteger investidores em ETF i",
       "Perspectiva técnica do Bitcoin após recuperação de curta duração acima de US$ 50 mil",
-      "CryptoQuant diz que a atualização quântica do Bitcoin pode levar todo o ano de 2027 ou mais, 83 empresas de criptografia unem forças na segurança pós-quântica e muito mais",
-      "O senador cessante Lummis apresenta a lei HOLD que exige que ETFs spot mantenham ativos bifurcados por 180 dias",
-      "Texas perdeu metade de seu investimento de US$ 10 milhões em Bitcoin - Denton Record-Chronicle"
+      "CryptoQuant diz que a atualização quântica do Bitcoin pode levar todo o ano de 2027 ou mais, 83 empresas de criptografia unem forças na segurança pós-quântica e muito mais"
      ],
      "medo_ganancia": 5.0,
      "historico_desta_moeda": [
@@ -95,26 +95,26 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 1,
-     "motivo": "",
-     "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-10T05:34",
+     "motivo": "A tendência de queda é fraca e o valor esperado da venda é negativo, indicando risco sem vantagem clara.",
+     "cerebro": "Qwen 27B",
+     "quando": "2026-12-10T06:03",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1476.85,
-     "stop_pct": 5.37,
-     "alvo_pct": 16.11,
-     "var_24h_pct": 2.69,
-     "var_7d_pct": -6.39,
+     "preco": 1483.7,
+     "stop_pct": 5.35,
+     "alvo_pct": 16.04,
+     "var_24h_pct": 3.17,
+     "var_7d_pct": -5.96,
      "tendencia_4h": -1.0,
      "chance_alvo_compra": 0.05,
-     "chance_stop_compra": 0.51,
+     "chance_stop_compra": 0.5,
      "chance_alvo_venda": 0.03,
-     "chance_stop_venda": 0.48,
-     "valor_esperado_compra": 0.02,
-     "valor_esperado_venda": -0.07,
-     "financiamento_pct": 0.0061,
+     "chance_stop_venda": 0.44,
+     "valor_esperado_compra": 0.04,
+     "valor_esperado_venda": 0.05,
+     "financiamento_pct": 0.0073,
      "noticias": [
       "Ethereum Institutional estabelece presença importante em Abu Dhabi com seu primeiro escritório global, incorporando-se na ADGM",
       "Fundação Ethereum entra em 'modo de guerra' contra a ameaça quântica, visando atualização no início de 2027"
@@ -154,26 +154,26 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara, melhor ficar fora",
-     "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-10T05:34",
+     "confianca": 1,
+     "motivo": "",
+     "cerebro": "GLM 5.3",
+     "quando": "2026-12-10T06:04",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 60.82,
-     "stop_pct": 5.3,
-     "alvo_pct": 15.9,
-     "var_24h_pct": 0.83,
-     "var_7d_pct": -9.32,
+     "preco": 60.99,
+     "stop_pct": 5.28,
+     "alvo_pct": 15.85,
+     "var_24h_pct": 1.11,
+     "var_7d_pct": -9.07,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.06,
-     "chance_stop_compra": 0.5,
+     "chance_stop_compra": 0.52,
      "chance_alvo_venda": 0.03,
-     "chance_stop_venda": 0.54,
-     "valor_esperado_compra": -0.03,
-     "valor_esperado_venda": -0.12,
+     "chance_stop_venda": 0.53,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": -0.05,
      "financiamento_pct": 0.01,
      "noticias": [
       "Solana recruta Coinbase, Mastercard e Stripe para um esquadrão de defesa quântica de 60 membros"
@@ -213,26 +213,26 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "Trend negativa e histórico de perdas, não há vantagem",
+     "confianca": 3,
+     "motivo": "Sem vantagem clara e histórico negativo",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-10T05:33",
+     "quando": "2026-12-10T06:03",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 791.61,
-     "stop_pct": 8.79,
-     "alvo_pct": 26.38,
-     "var_24h_pct": 2.87,
-     "var_7d_pct": 9.84,
+     "preco": 792.4,
+     "stop_pct": 8.81,
+     "alvo_pct": 26.44,
+     "var_24h_pct": 2.97,
+     "var_7d_pct": 9.95,
      "tendencia_4h": -0.33,
-     "chance_alvo_compra": 0.14,
+     "chance_alvo_compra": 0.11,
      "chance_stop_compra": 0.51,
-     "chance_alvo_venda": 0.04,
-     "chance_stop_venda": 0.56,
-     "valor_esperado_compra": 0.19,
-     "valor_esperado_venda": -0.05,
+     "chance_alvo_venda": 0.02,
+     "chance_stop_venda": 0.57,
+     "valor_esperado_compra": 0.12,
+     "valor_esperado_venda": -0.12,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 5.0,
@@ -270,32 +270,31 @@
      ],
      "simbolo": "ZECUSDT",
      "decisao": "FORA",
-     "confianca": 2,
-     "motivo": "A tendência de queda é fraca e o valor esperado da venda é negativo, indicando risco alto sem vantagem clara.",
+     "confianca": 5,
+     "motivo": "Tendência neutra e valor esperado fraco, sem vantagem clara para operar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-10T05:33",
+     "quando": "2026-12-10T06:03",
      "ev_escolhido": 0
     },
     {
      "moeda": "XRP",
-     "preco": 0.8125,
-     "stop_pct": 4.62,
-     "alvo_pct": 13.86,
-     "var_24h_pct": 1.87,
-     "var_7d_pct": -9.67,
+     "preco": 0.8148,
+     "stop_pct": 4.61,
+     "alvo_pct": 13.82,
+     "var_24h_pct": 2.16,
+     "var_7d_pct": -9.42,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.09,
-     "chance_stop_compra": 0.52,
-     "chance_alvo_venda": 0.05,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.09,
-     "valor_esperado_venda": -0.14,
-     "financiamento_pct": 0.0083,
+     "chance_alvo_compra": 0.08,
+     "chance_stop_compra": 0.53,
+     "chance_alvo_venda": 0.08,
+     "chance_stop_venda": 0.55,
+     "valor_esperado_compra": 0.02,
+     "valor_esperado_venda": -0.01,
+     "financiamento_pct": 0.0084,
      "noticias": [
       "Preço XRP em 10 de dezembro de 2026 à 1h EST Mercado de previsão de criptografia",
       "Coinbase, Ripple e 81 outras empresas de criptografia se comprometem com a segurança pós-quântica em carta conjunta",
-      "Coinbase, Ripple e a16z entre 83 empresas de criptografia que prometem roteiros pós-quânticos",
-      "Coinbase, Ripple e 81 outras empresas de criptografia se comprometem com a segurança pós-quântica em carta conjunta"
+      "Coinbase, Ripple e a16z entre 83 empresas de criptografia que prometem roteiros pós-quânticos"
      ],
      "medo_ganancia": 5.0,
      "historico_desta_moeda": [
@@ -335,7 +334,7 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-10T05:34",
+     "quando": "2026-12-10T06:04",
      "ev_escolhido": 0
     }
    ]
@@ -372,51 +371,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 56359.18,
-   "quando": "2026-12-03T08:21",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 1583.45,
-   "quando": "2026-12-03T08:21",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 67.05,
-   "quando": "2026-12-03T08:22",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 726.93,
-   "quando": "2026-12-03T08:21",
-   "resultado": null
-  },
-  {
-   "simbolo": "NEARUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 3.146,
-   "quando": "2026-12-03T08:21",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -27415,6 +27369,51 @@
    "cerebro": "GLM 5.3",
    "preco": 0.8125,
    "quando": "2026-12-10T05:34",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "Qwen 27B",
+   "preco": 48822.03,
+   "quando": "2026-12-10T06:03",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1483.7,
+   "quando": "2026-12-10T06:04",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 60.99,
+   "quando": "2026-12-10T06:03",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 792.4,
+   "quando": "2026-12-10T06:03",
+   "resultado": null
+  },
+  {
+   "simbolo": "XRPUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 0.8148,
+   "quando": "2026-12-10T06:04",
    "resultado": null
   }
  ],
