@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T23:56",
+ "gerado": "2026-12-11T00:38",
  "eventos": [
   {
    "quando": "2026-12-08T09:30",
@@ -108,11 +108,6 @@
    "previsao_lucro": "$37.95"
   }
  ],
- "hoje_alto_impacto": [
-  "Inflação ao consumidor (CPI)",
-  "Inflação ao consumidor (CPI)",
-  "Inflação ao consumidor (CPI)",
-  "Inflação ao consumidor (CPI)"
- ],
- "aviso": "Hoje tem Inflação ao consumidor (CPI), Inflação ao consumidor (CPI), Inflação ao consumidor (CPI), Inflação ao consumidor (CPI): dia de mercado nervoso."
+ "hoje_alto_impacto": [],
+ "aviso": "Sem evento de alto impacto hoje."
 }
