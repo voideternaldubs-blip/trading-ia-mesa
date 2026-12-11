@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T16:12",
+ "gerado": "2026-12-11T22:00",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -219,6 +219,14 @@
   },
   {
    "ticker": "AMD",
+   "form": "144",
+   "dia": "2026-12-11",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/2488/000195004726012150/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AMD",
    "form": "8-K",
    "dia": "2026-12-08",
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
@@ -264,6 +272,14 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/xslF345X06/form4.xml",
    "descricao": "PRIMARY DOCUMENT"
+  },
+  {
+   "ticker": "MSTR",
+   "form": "144",
+   "dia": "2026-12-11",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008753/xsl144X01/primary_doc.xml",
+   "descricao": ""
   },
   {
    "ticker": "MSTR",

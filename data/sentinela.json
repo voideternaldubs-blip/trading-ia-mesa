@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-11T21:17",
+ "gerado": "2026-12-11T22:00",
  "tudo_ok": false,
  "checks": [
   {
    "agente": "ARANHA",
    "ok": true,
-   "ultima_vez": "2026-12-11T21:11",
-   "horas": 0.1,
+   "ultima_vez": "2026-12-11T21:58",
+   "horas": 0.0,
    "esperado": "a cada 3h",
    "o_que_faz": "coleta e explica notícias do mundo"
   },
@@ -14,7 +14,7 @@
    "agente": "TENDÊNCIA CRIPTO",
    "ok": true,
    "ultima_vez": "2026-12-11T16:10",
-   "horas": 5.1,
+   "horas": 5.8,
    "esperado": "a cada 6h",
    "o_que_faz": "robô de futuros cripto"
   },
@@ -22,26 +22,26 @@
    "agente": "AÇÕES",
    "ok": false,
    "ultima_vez": "2026-12-04T21:00",
-   "horas": 168.3,
+   "horas": 169.0,
    "esperado": "a cada 80h",
    "o_que_faz": "robô de ETFs + Alpaca (dias úteis)"
   },
   {
    "agente": "CALENDÁRIO",
    "ok": true,
-   "ultima_vez": "2026-12-11T21:17",
+   "ultima_vez": "2026-12-11T22:00",
    "horas": 0.0,
    "esperado": "a cada 3h",
    "o_que_faz": "agenda do Fed, inflação e balanços"
   },
   {
    "agente": "SEC",
-   "ok": false,
-   "ultima_vez": "2026-12-11T16:12",
-   "horas": 5.1,
+   "ok": true,
+   "ultima_vez": "2026-12-11T22:00",
+   "horas": 0.0,
    "esperado": "a cada 3h",
    "o_que_faz": "documentos oficiais e compras de diretores"
   }
  ],
- "resumo": "ATENÇÃO: AÇÕES, SEC atrasado(s)."
+ "resumo": "ATENÇÃO: AÇÕES atrasado(s)."
 }
