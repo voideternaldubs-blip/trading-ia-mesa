@@ -1,6 +1,54 @@
 {
- "gerado": "2026-12-10T16:09",
+ "gerado": "2026-12-11T02:02",
  "documentos": [
+  {
+   "ticker": "NVDA",
+   "form": "144",
+   "dia": "2026-12-10",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000195824426000786/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-10",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/xslF345X06/wk-form4_1796940724.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-10",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/xslF345X06/wk-form4_1796940679.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-10",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/xslF345X06/wk-form4_1796940636.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-10",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/xslF345X06/wk-form4_1796940574.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-10",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/xslF345X06/wk-form4_1796940517.xml",
+   "descricao": "FORM 4"
+  },
   {
    "ticker": "NVDA",
    "form": "4",
@@ -32,6 +80,14 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/xsl144X01/primary_doc.xml",
    "descricao": ""
+  },
+  {
+   "ticker": "AAPL",
+   "form": "4",
+   "dia": "2026-12-10",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/xslF345X06/form4.xml",
+   "descricao": "FORM 4"
   },
   {
    "ticker": "MSFT",
