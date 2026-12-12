@@ -1,6 +1,46 @@
 {
- "gerado": "2026-12-11T22:00",
+ "gerado": "2026-12-12T00:12",
  "documentos": [
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/xslF345X06/wk-form4_1797026742.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000012/xslF345X06/wk-form4_1797026626.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000014/xslF345X06/wk-form4_1797026567.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/xslF345X06/wk-form4_1797026527.xml",
+   "descricao": "FORM 4"
+  },
   {
    "ticker": "NVDA",
    "form": "144",
@@ -74,20 +114,100 @@
    "descricao": "8-K"
   },
   {
-   "ticker": "NVDA",
-   "form": "144",
-   "dia": "2026-12-07",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
    "ticker": "AAPL",
    "form": "4",
    "dia": "2026-12-10",
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/xslF345X06/form4.xml",
    "descricao": "FORM 4"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000286/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000285/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000284/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000283/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000282/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000281/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000280/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000279/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000278/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000277/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "MSFT",
+   "form": "4",
+   "dia": "2026-12-11",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000276/xslF345X06/form4.xml",
+   "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
   },
   {
    "ticker": "MSFT",
@@ -202,22 +322,6 @@
    "descricao": "OWNERSHIP DOCUMENT"
   },
   {
-   "ticker": "TSLA",
-   "form": "144",
-   "dia": "2026-12-07",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726011959/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "TSLA",
-   "form": "8-K",
-   "dia": "2026-12-07",
-   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
-   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-   "descricao": "8-K"
-  },
-  {
    "ticker": "AMD",
    "form": "144",
    "dia": "2026-12-11",
@@ -248,14 +352,6 @@
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
    "descricao": "8-K"
-  },
-  {
-   "ticker": "META",
-   "form": "144",
-   "dia": "2026-12-07",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001292/xsl144X01/primary_doc.xml",
-   "descricao": ""
   },
   {
    "ticker": "AVGO",
@@ -296,14 +392,6 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008676/xsl144X01/primary_doc.xml",
    "descricao": ""
-  },
-  {
-   "ticker": "MSTR",
-   "form": "8-K",
-   "dia": "2026-12-07",
-   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
-   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
-   "descricao": "8-K"
   }
  ],
  "compras_de_diretores": []
