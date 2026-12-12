@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-12T16:44",
- "segundos": 62,
+ "gerado": "2026-12-12T17:14",
+ "segundos": 67,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 55
+   "usados_hoje": 56
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 94
+   "usados_hoje": 96
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 54
+   "usados_hoje": 55
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 48109.84,
-     "stop_pct": 3.25,
-     "alvo_pct": 9.74,
-     "var_24h_pct": 3.13,
-     "var_7d_pct": 11.35,
+     "preco": 47855.76,
+     "stop_pct": 3.34,
+     "alvo_pct": 10.03,
+     "var_24h_pct": 2.59,
+     "var_7d_pct": 10.76,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.6,
-     "chance_alvo_venda": 0.14,
+     "chance_alvo_compra": 0.13,
+     "chance_stop_compra": 0.62,
+     "chance_alvo_venda": 0.12,
      "chance_stop_venda": 0.64,
-     "valor_esperado_compra": 0.13,
-     "valor_esperado_venda": -0.01,
-     "financiamento_pct": -0.0001,
+     "valor_esperado_compra": -0.01,
+     "valor_esperado_venda": -0.04,
+     "financiamento_pct": 0.0085,
      "noticias": [
-      "BOOM 🚀 $Bitcoin (BTC.CC)$ está de volta a $48.000! $Ethereum (ETH.CC)$ está se aproximando de US$ 1.500.",
-      "ETFs Spot Bitcoin dos EUA têm entradas líquidas de US$ 809 milhões",
-      "Coinbase define plano de armazenamento refrigerado de Bitcoin para 19 de janeiro de 2027",
-      "Previsão do preço do Bitcoin: o BTC pode subir para US$ 60 mil à medida que os fluxos de ETF se tornam positivos"
+      "O que acontece com o estoque de Bitcoin de US$ 52 bilhões de Satoshi Nakamoto? Existem 3 opções",
+      "🚨𝗝𝗨𝗦𝗧 𝗜𝗡: O CEO da Tether, Paolo Ardoino, diz que “o Bitcoin oferecerá suporte à criptografia pós-quântica em breve”.",
+      "Este minerador de mesa de US$ 45 transforma a mineração de Bitcoin em um bilhete de loteria",
+      "Por que um dia dura 72 horas para o novo ETF Bitcoin 3x"
      ],
      "medo_ganancia": 7.0,
      "historico_desta_moeda": [
@@ -95,29 +95,27 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "A tendência de queda contradiz a força de alta recente e o histórico de erros em vendas impede a entrada.",
+     "motivo": "A tendência aponta para baixo, mas a máquina do tempo mostra que o risco é maior que o ganho esperado, e o histórico recente de vendas erradas confirma que não há vantagem clara agora.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-12T16:43",
+     "quando": "2026-12-12T17:13",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1468.51,
-     "stop_pct": 3.44,
-     "alvo_pct": 10.31,
-     "var_24h_pct": 1.83,
-     "var_7d_pct": 11.86,
+     "preco": 1462.83,
+     "stop_pct": 3.51,
+     "alvo_pct": 10.53,
+     "var_24h_pct": 1.43,
+     "var_7d_pct": 11.42,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.66,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.64,
-     "valor_esperado_compra": -0.06,
-     "valor_esperado_venda": -0.03,
-     "financiamento_pct": 0.0057,
-     "noticias": [
-      "BOOM 🚀 $Bitcoin (BTC.CC)$ está de volta a $48.000! $Ethereum (ETH.CC)$ está se aproximando de US$ 1.500."
-     ],
+     "chance_alvo_compra": 0.13,
+     "chance_stop_compra": 0.67,
+     "chance_alvo_venda": 0.14,
+     "chance_stop_venda": 0.65,
+     "valor_esperado_compra": -0.07,
+     "valor_esperado_venda": -0.01,
+     "financiamento_pct": 0.007,
+     "noticias": [],
      "medo_ganancia": 7.0,
      "historico_desta_moeda": [
       {
@@ -153,26 +151,26 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "Nenhum lado tem vantagem: saldo esperado negativo dos dois lados e as vendas anteriores nesta moeda erraram seis vezes seguidas.",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-12T16:44",
+     "quando": "2026-12-12T17:14",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 57.91,
-     "stop_pct": 3.78,
-     "alvo_pct": 11.33,
-     "var_24h_pct": 3.1,
-     "var_7d_pct": 2.99,
+     "preco": 57.83,
+     "stop_pct": 3.81,
+     "alvo_pct": 11.44,
+     "var_24h_pct": 2.96,
+     "var_7d_pct": 2.85,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.16,
+     "chance_alvo_compra": 0.15,
      "chance_stop_compra": 0.66,
-     "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.6,
+     "chance_alvo_venda": 0.13,
+     "chance_stop_venda": 0.61,
      "valor_esperado_compra": -0.04,
-     "valor_esperado_venda": 0.1,
+     "valor_esperado_venda": 0.06,
      "financiamento_pct": 0.01,
      "noticias": [
       "‘gg no re’: Hacker obtém US$ 5,2 milhões do protocolo Solana Hylo em 12 segundos"
@@ -213,25 +211,25 @@
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Histórico mostra perdas ao vender, então não entra",
+     "motivo": "Histórico mostra perdas ao vender, então não há vantagem clara",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-12T16:43",
+     "quando": "2026-12-12T17:13",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 732.3,
-     "stop_pct": 6.78,
-     "alvo_pct": 20.34,
-     "var_24h_pct": 4.85,
-     "var_7d_pct": -11.16,
+     "preco": 730.94,
+     "stop_pct": 6.79,
+     "alvo_pct": 20.37,
+     "var_24h_pct": 4.66,
+     "var_7d_pct": -11.33,
      "tendencia_4h": -0.33,
-     "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.66,
-     "chance_alvo_venda": 0.08,
-     "chance_stop_venda": 0.62,
-     "valor_esperado_compra": -0.09,
-     "valor_esperado_venda": -0.09,
+     "chance_alvo_compra": 0.16,
+     "chance_stop_compra": 0.63,
+     "chance_alvo_venda": 0.1,
+     "chance_stop_venda": 0.64,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": -0.08,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 7.0,
@@ -269,10 +267,10 @@
      ],
      "simbolo": "ZECUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "A tendência é de queda, mas o valor esperado negativo indica que o risco não compensa a possível recompensa.",
+     "confianca": 2,
+     "motivo": "Tendência fraca e valor esperado da venda negativo, sem vantagem clara para entrar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-12T16:43",
+     "quando": "2026-12-12T17:13",
      "ev_escolhido": 0
     }
    ]
@@ -303,42 +301,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BNBUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 498.67,
-   "quando": "2026-12-04T15:58",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 51077.87,
-   "quando": "2026-12-04T16:28",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 1561.42,
-   "quando": "2026-12-04T16:28",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 64.37,
-   "quando": "2026-12-04T16:29",
-   "resultado": null
-  },
   {
    "simbolo": "ZECUSDT",
    "decisao": "FORA",
@@ -27337,6 +27299,42 @@
    "cerebro": "Qwen 27B",
    "preco": 732.3,
    "quando": "2026-12-12T16:43",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 47855.76,
+   "quando": "2026-12-12T17:13",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1462.83,
+   "quando": "2026-12-12T17:14",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 57.83,
+   "quando": "2026-12-12T17:13",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "Qwen 27B",
+   "preco": 730.94,
+   "quando": "2026-12-12T17:13",
    "resultado": null
   }
  ],
