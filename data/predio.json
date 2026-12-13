@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-13T20:53",
- "segundos": 16,
+ "gerado": "2026-12-13T21:23",
+ "segundos": 22,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 97
+   "usados_hoje": 98
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 58
+   "usados_hoje": 59
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 58
+   "usados_hoje": 59
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 47985.33,
+     "preco": 47994.02,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 0.76,
-     "var_7d_pct": 3.35,
+     "var_24h_pct": 0.77,
+     "var_7d_pct": 3.37,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.16,
-     "chance_stop_compra": 0.65,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.66,
-     "valor_esperado_compra": 0.0,
-     "valor_esperado_venda": -0.07,
+     "chance_alvo_compra": 0.17,
+     "chance_stop_compra": 0.62,
+     "chance_alvo_venda": 0.15,
+     "chance_stop_venda": 0.64,
+     "valor_esperado_compra": 0.08,
+     "valor_esperado_venda": 0.01,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Previsão: quanto poderiam valer US$ 2.000 em Bitcoin até 2030?",
+      "GameStop cai 17,6% depois de se desfazer silenciosamente de todos os seus Bitcoins e lançar uma venda massiva de ações",
       "Adam Back apóia proposta de atualização de segurança do Bitcoin para assinatura resistente a quantum",
-      "Por que Litecoin e Bitcoin Cash estão superando o Bitcoin esta semana",
-      "As transferências de carteira fria da Binance impulsionaram a maior parte do pico destruído de dias de moedas do Bitcoin em 6 de dezembro",
-      "Strategy gasta US$ 2,02 bilhões em recompras de STRC contra US$ 378,3 milhões em bitcoin no quarto trimestre"
+      "Por que Litecoin e Bitcoin Cash estão superando o Bitcoin esta semana"
      ],
      "medo_ganancia": 7.0,
      "historico_desta_moeda": [
@@ -95,25 +95,25 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "A tendência aponta queda, mas o histórico mostra que vender BTC tem sido um erro constante e o valor esperado é negativo.",
+     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vender essa moeda resultou em perdas consistentes, indicando que o movimento de alta está forte demais para apostar na queda agora.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-13T20:53",
+     "quando": "2026-12-13T21:23",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1478.58,
+     "preco": 1479.76,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.39,
-     "var_7d_pct": 3.26,
+     "var_24h_pct": 1.47,
+     "var_7d_pct": 3.34,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.19,
-     "chance_stop_compra": 0.67,
-     "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.7,
-     "valor_esperado_compra": 0.06,
-     "valor_esperado_venda": -0.09,
+     "chance_alvo_compra": 0.22,
+     "chance_stop_compra": 0.66,
+     "chance_alvo_venda": 0.15,
+     "chance_stop_venda": 0.73,
+     "valor_esperado_compra": 0.11,
+     "valor_esperado_venda": -0.15,
      "financiamento_pct": 0.01,
      "noticias": [
       "Vitalik Buterin diz que não venderá ETH, espera que Ethereum sobreviva a ataques cibernéticos de IA"
@@ -156,23 +156,23 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-13T20:53",
+     "quando": "2026-12-13T21:23",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 58.01,
+     "preco": 58.04,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.58,
-     "var_7d_pct": -5.21,
+     "var_24h_pct": 1.63,
+     "var_7d_pct": -5.16,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.19,
-     "chance_stop_compra": 0.7,
+     "chance_alvo_compra": 0.2,
+     "chance_stop_compra": 0.72,
      "chance_alvo_venda": 0.19,
-     "chance_stop_venda": 0.68,
-     "valor_esperado_compra": -0.03,
-     "valor_esperado_venda": 0.01,
+     "chance_stop_venda": 0.7,
+     "valor_esperado_compra": -0.05,
+     "valor_esperado_venda": -0.03,
      "financiamento_pct": 0.01,
      "noticias": [
       "Hylo oferece recompensa de 10% para recuperar fundos após exploração de Solana de US$ 9,86 milhões"
@@ -212,10 +212,10 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 2,
-     "motivo": "Sem vantagem clara, melhor ficar fora",
+     "confianca": 4,
+     "motivo": "Tendência negativa e expectativa próxima de zero, não há vantagem clara",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-13T20:53",
+     "quando": "2026-12-13T21:23",
      "ev_escolhido": 0
     }
    ]
@@ -246,33 +246,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BNBUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GLM 5.3",
-   "preco": 426.05,
-   "quando": "2026-12-05T03:06",
-   "resultado": null
-  },
-  {
-   "simbolo": "NEARUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 2.722,
-   "quando": "2026-12-05T03:06",
-   "resultado": null
-  },
-  {
-   "simbolo": "HYPEUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 58.01,
-   "quando": "2026-12-05T03:06",
-   "resultado": null
-  },
   {
    "simbolo": "DOGEUSDT",
    "decisao": "FORA",
@@ -27271,6 +27244,33 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 58.01,
    "quando": "2026-12-13T20:53",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 47994.02,
+   "quando": "2026-12-13T21:23",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1479.76,
+   "quando": "2026-12-13T21:23",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 58.04,
+   "quando": "2026-12-13T21:23",
    "resultado": null
   }
  ],
