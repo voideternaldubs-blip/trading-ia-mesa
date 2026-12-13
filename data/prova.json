@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T04:12",
+ "gerado": "2026-12-13T04:15",
  "fim": "2026-11-30",
  "dias_restantes": -13,
  "robos": [
@@ -17,9 +17,9 @@
   {
    "robo": "Foguete v2 (Binance demo)",
    "inicial": 100.0,
-   "atual": 70.61,
-   "retorno_pct": -29.39,
-   "operacoes": 1166,
+   "atual": 70.7,
+   "retorno_pct": -29.3,
+   "operacoes": 1171,
    "acerto_pct": 24.6,
    "ganho_medio": 0.39,
    "perda_media": -0.15,
@@ -28,8 +28,8 @@
   {
    "robo": "Tendência cripto",
    "inicial": 100.0,
-   "atual": 119.38,
-   "retorno_pct": 19.38,
+   "atual": 119.62,
+   "retorno_pct": 19.62,
    "operacoes": 0,
    "acerto_pct": null,
    "ganho_medio": null,
