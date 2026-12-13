@@ -1,95 +1,68 @@
 {
- "gerado": "2026-12-13T05:41",
+ "gerado": "2026-12-13T06:24",
  "eventos": [
   {
-   "quando": "2026-12-08T09:30",
-   "titulo": "Treasury Sec Bessent Speaks",
-   "nome": "Treasury Sec Bessent Speaks",
-   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
-   "impacto": "médio",
-   "previsto": "",
-   "anterior": ""
-  },
-  {
-   "quando": "2026-12-09T14:00",
-   "titulo": "Federal Funds Rate",
-   "nome": "Taxa de juros do Fed",
-   "explica": "A decisão de juros em si. Surpresa aqui move tudo.",
-   "impacto": "alto",
-   "previsto": "4.25%",
-   "anterior": "4.00%"
-  },
-  {
-   "quando": "2026-12-09T14:00",
-   "titulo": "FOMC Economic Projections",
-   "nome": "Decisão de juros do Fed",
-   "explica": "O Banco Central dos EUA decide os juros. É o evento que mais mexe com bolsa e cripto no mundo.",
-   "impacto": "alto",
-   "previsto": "",
-   "anterior": ""
-  },
-  {
-   "quando": "2026-12-09T14:00",
-   "titulo": "FOMC Statement",
-   "nome": "Decisão de juros do Fed",
-   "explica": "O Banco Central dos EUA decide os juros. É o evento que mais mexe com bolsa e cripto no mundo.",
-   "impacto": "alto",
-   "previsto": "",
-   "anterior": ""
-  },
-  {
-   "quando": "2026-12-09T14:30",
-   "titulo": "FOMC Press Conference",
-   "nome": "Decisão de juros do Fed",
-   "explica": "O Banco Central dos EUA decide os juros. É o evento que mais mexe com bolsa e cripto no mundo.",
-   "impacto": "alto",
-   "previsto": "",
-   "anterior": ""
-  },
-  {
-   "quando": "2026-12-10T08:30",
-   "titulo": "Core CPI m/m",
-   "nome": "Inflação ao consumidor (CPI)",
-   "explica": "Mede quanto os preços subiram. Inflação alta = juros altos por mais tempo = pressão nas ações.",
+   "quando": "2026-12-15T08:30",
+   "titulo": "Core PPI m/m",
+   "nome": "Inflação ao produtor (PPI)",
+   "explica": "Preços cobrados pelas fábricas. Costuma antecipar a inflação ao consumidor.",
    "impacto": "alto",
    "previsto": "0.2%",
    "anterior": "0.3%"
   },
   {
-   "quando": "2026-12-10T08:30",
-   "titulo": "Core CPI y/y",
-   "nome": "Inflação ao consumidor (CPI)",
-   "explica": "Mede quanto os preços subiram. Inflação alta = juros altos por mais tempo = pressão nas ações.",
+   "quando": "2026-12-15T08:30",
+   "titulo": "PPI m/m",
+   "nome": "Inflação ao produtor (PPI)",
+   "explica": "Preços cobrados pelas fábricas. Costuma antecipar a inflação ao consumidor.",
    "impacto": "alto",
-   "previsto": "2.9%",
-   "anterior": "2.6%"
+   "previsto": "-0.2%",
+   "anterior": "0.3%"
   },
   {
-   "quando": "2026-12-10T08:30",
-   "titulo": "CPI m/m",
-   "nome": "Inflação ao consumidor (CPI)",
-   "explica": "Mede quanto os preços subiram. Inflação alta = juros altos por mais tempo = pressão nas ações.",
+   "quando": "2026-12-16T08:30",
+   "titulo": "Core Retail Sales m/m",
+   "nome": "Vendas no varejo",
+   "explica": "Mostra se o consumidor americano está gastando.",
    "impacto": "alto",
    "previsto": "-0.1%",
-   "anterior": "0.4%"
+   "anterior": "0.6%"
   },
   {
-   "quando": "2026-12-10T08:30",
-   "titulo": "CPI y/y",
-   "nome": "Inflação ao consumidor (CPI)",
-   "explica": "Mede quanto os preços subiram. Inflação alta = juros altos por mais tempo = pressão nas ações.",
+   "quando": "2026-12-16T08:30",
+   "titulo": "Retail Sales m/m",
+   "nome": "Vendas no varejo",
+   "explica": "Mostra se o consumidor americano está gastando.",
    "impacto": "alto",
-   "previsto": "3.7%",
-   "anterior": "3.7%"
+   "previsto": "0.0%",
+   "anterior": "0.2%"
   },
   {
-   "quando": "2026-12-11T14:00",
-   "titulo": "FOMC Member Waller Speaks",
-   "nome": "Decisão de juros do Fed",
-   "explica": "O Banco Central dos EUA decide os juros. É o evento que mais mexe com bolsa e cripto no mundo.",
+   "quando": "2026-12-17T08:30",
+   "titulo": "Philly Fed Manufacturing Index",
+   "nome": "Philly Fed Manufacturing Index",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "impacto": "médio",
+   "previsto": "11.8",
+   "anterior": "6.3"
+  },
+  {
+   "quando": "2026-12-18T10:00",
+   "titulo": "Revised UoM Consumer Sentiment",
+   "nome": "Revised UoM Consumer Sentiment",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "impacto": "médio",
+   "previsto": "55.8",
+   "anterior": "55.7"
+  },
+  {
+   "quando": "2026-12-18T10:00",
+   "titulo": "Revised UoM Inflation Expectations",
+   "nome": "Revised UoM Inflation Expectations",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
    "impacto": "médio",
    "previsto": "",
-   "anterior": ""
+   "anterior": "3.5%"
   }
  ],
  "balancos": [
