@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-13T06:26",
- "segundos": 101,
+ "gerado": "2026-12-13T06:56",
+ "segundos": 100,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 6
+   "usados_hoje": 7
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 29
+   "usados_hoje": 31
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 18
+   "usados_hoje": 19
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 18
+   "usados_hoje": 19
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 48540.31,
-     "stop_pct": 3.04,
-     "alvo_pct": 9.13,
-     "var_24h_pct": 2.21,
-     "var_7d_pct": 10.29,
+     "preco": 48388.0,
+     "stop_pct": 3.05,
+     "alvo_pct": 9.16,
+     "var_24h_pct": 1.89,
+     "var_7d_pct": 9.94,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.17,
-     "chance_stop_compra": 0.67,
+     "chance_alvo_compra": 0.16,
+     "chance_stop_compra": 0.68,
      "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.67,
-     "valor_esperado_compra": -0.01,
+     "chance_stop_venda": 0.66,
+     "valor_esperado_compra": -0.06,
      "valor_esperado_venda": -0.09,
-     "financiamento_pct": -0.0077,
+     "financiamento_pct": -0.0078,
      "noticias": [
+      "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
       "Bitcoin é negociado acima de US$ 48 mil, enquanto migração de carteira de US$ 30 bilhões remodela ativos criptográficos",
       "Como um avanço da IA ​​na criptografia poderia ameaçar o Bitcoin e a segurança financeira global",
-      "Scaramucci vê a capitulação do Bitcoin chegando aos US$ 30.000",
-      "$Zcash (ZEC.CC)$ é um seguro contra $Bitcoin (BTC.CC)$"
+      "Scaramucci vê a capitulação do Bitcoin chegando aos US$ 30.000"
      ],
      "medo_ganancia": 7.0,
      "historico_desta_moeda": [
@@ -95,26 +95,26 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "A tendência aponta para baixo, mas o histórico recente mostra que vendas nessa moeda estão errando consistentemente, indicando reversão ou falta de vantagem clara.",
+     "motivo": "A tendência aponta queda, mas o histórico mostra que vender BTC tem gerado perdas consistentes e o valor esperado é negativo.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-13T06:25",
+     "quando": "2026-12-13T06:55",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1491.15,
-     "stop_pct": 3.04,
-     "alvo_pct": 9.13,
-     "var_24h_pct": 2.16,
-     "var_7d_pct": 6.36,
+     "preco": 1487.26,
+     "stop_pct": 3.05,
+     "alvo_pct": 9.15,
+     "var_24h_pct": 1.9,
+     "var_7d_pct": 6.09,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.69,
+     "chance_alvo_compra": 0.17,
+     "chance_stop_compra": 0.7,
      "chance_alvo_venda": 0.16,
-     "chance_stop_venda": 0.71,
-     "valor_esperado_compra": -0.1,
-     "valor_esperado_venda": -0.1,
-     "financiamento_pct": 0.0078,
+     "chance_stop_venda": 0.69,
+     "valor_esperado_compra": -0.04,
+     "valor_esperado_venda": -0.07,
+     "financiamento_pct": 0.0057,
      "noticias": [
       "Fundação Ethereum muda para “modo de guerra”, visando Hegotá Mainnet no primeiro trimestre de 2027"
      ],
@@ -152,38 +152,39 @@
       }
      ],
      "simbolo": "ETHUSDT",
-     "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "Sem vantagem clara, tendência negativa e valor esperado negativo",
+     "decisao": "VENDA",
+     "confianca": 3,
+     "motivo": "Tendência de queda indica venda, apesar do valor esperado negativo",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-13T06:26",
-     "ev_escolhido": 0
+     "quando": "2026-12-13T06:56",
+     "ev_escolhido": -0.07,
+     "comite": {
+      "aprova": false,
+      "motivo": "Valor esperado de venda negativo, não confirma o veredito",
+      "cerebro": "GPT-OSS 120B"
+     },
+     "vetado": true
     },
     {
      "moeda": "SOL",
-     "preco": 58.11,
+     "preco": 58.07,
      "stop_pct": 3.55,
      "alvo_pct": 10.64,
-     "var_24h_pct": 0.45,
-     "var_7d_pct": -1.99,
+     "var_24h_pct": 0.38,
+     "var_7d_pct": -2.06,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.17,
-     "chance_stop_compra": 0.65,
-     "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.6,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": 0.16,
+     "chance_alvo_compra": 0.18,
+     "chance_stop_compra": 0.64,
+     "chance_alvo_venda": 0.15,
+     "chance_stop_venda": 0.66,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": 0.01,
      "financiamento_pct": 0.01,
      "noticias": [
       "‘gg no re’: Hacker obtém US$ 5,2 milhões do protocolo Solana Hylo em 12 segundos"
      ],
      "medo_ganancia": 7.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "VENDA",
-       "resultado_24h_pct": -0.19
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
@@ -208,29 +209,27 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
        "resultado_24h_pct": -0.47
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "VENDA",
+       "resultado_24h_pct": -0.35
       }
      ],
      "simbolo": "SOLUSDT",
-     "decisao": "VENDA",
+     "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Tendência negativa e valor esperado positivo para venda",
+     "motivo": "Sem vantagem clara, melhor ficar fora",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-13T06:25",
-     "ev_escolhido": 0.16,
-     "comite": {
-      "aprova": true,
-      "motivo": "Tendência e valor esperado confirmam a venda",
-      "cerebro": "GPT-OSS 120B"
-     }
+     "quando": "2026-12-13T06:55",
+     "ev_escolhido": 0
     }
    ]
   },
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": [
-    "SOLUSDT"
-   ]
+   "ranking": []
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -240,10 +239,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 208,
+   "vereditos": 209,
    "acertos": 55,
-   "soma_pct": -597.65,
-   "acerto_pct": 26.4
+   "soma_pct": -598.0,
+   "acerto_pct": 26.3
   },
   "Qwen 27B": {
    "vereditos": 158,
@@ -253,33 +252,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "XRPUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 0.7703,
-   "quando": "2026-12-04T22:02",
-   "resultado": null
-  },
-  {
-   "simbolo": "BNBUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 472.68,
-   "quando": "2026-12-04T22:02",
-   "resultado": null
-  },
-  {
-   "simbolo": "NEARUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 3.175,
-   "quando": "2026-12-04T22:02",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -25217,7 +25189,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 57.87,
    "quando": "2026-12-12T06:40",
-   "resultado": null
+   "resultado": -0.35
   },
   {
    "simbolo": "ZECUSDT",
@@ -27279,11 +27251,38 @@
    "preco": 58.11,
    "quando": "2026-12-13T06:25",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 48388.0,
+   "quando": "2026-12-13T06:55",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 1487.26,
+   "quando": "2026-12-13T06:56",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 58.07,
+   "quando": "2026-12-13T06:55",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.267,
+   "GPT-OSS 20B": 0.265,
    "Qwen 27B": 0.5
   },
   "banidos": [
