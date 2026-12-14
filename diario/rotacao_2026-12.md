@@ -20,3 +20,7 @@
 ## 2026-12-11 19:02 | rotação de ações: 86.69 USD (-13.3%) | LABU
 
 
+## 2026-12-14 19:12 | rotação de ações: 86.19 USD (-13.8%) | caixa
+- VENDE LABU 27.11 USD (alta de 20 dias +0.0%)
+- ALPACA: LABU venda 27.08 USD
+

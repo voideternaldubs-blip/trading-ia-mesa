@@ -1,6 +1,15 @@
 {
- "gerado": "2026-12-14T18:30",
+ "gerado": "2026-12-14T19:12",
  "execucoes": [
+  {
+   "quando": "2026-12-14T19:12",
+   "ativo": "LABU",
+   "lado": "venda",
+   "valor_usd": 27.11,
+   "preco": 230.134,
+   "preco_esperado": null,
+   "escorregao_pct": null
+  },
   {
    "quando": "2026-12-09T19:03",
    "ativo": "LABU",
