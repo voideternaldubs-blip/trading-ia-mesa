@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T21:19",
+ "gerado": "2026-12-14T22:01",
  "eventos": [
   {
    "quando": "2026-12-15T08:30",
@@ -16,7 +16,7 @@
    "nome": "Inflação ao produtor (PPI)",
    "explica": "Preços cobrados pelas fábricas. Costuma antecipar a inflação ao consumidor.",
    "impacto": "alto",
-   "previsto": "-0.2%",
+   "previsto": "-0.1%",
    "anterior": "0.3%"
   },
   {
@@ -43,7 +43,7 @@
    "nome": "Philly Fed Manufacturing Index",
    "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
    "impacto": "médio",
-   "previsto": "11.8",
+   "previsto": "12.3",
    "anterior": "6.3"
   },
   {
