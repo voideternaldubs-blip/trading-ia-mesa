@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T23:26",
+ "gerado": "2026-12-15T00:12",
  "eventos": [
   {
    "quando": "2026-12-15T08:30",
@@ -67,13 +67,6 @@
  ],
  "balancos": [
   {
-   "dia": "2026-12-14",
-   "ticker": "ORCL",
-   "empresa": "Oracle Corporation",
-   "hora": "time-after-hours",
-   "previsao_lucro": "$1.56"
-  },
-  {
    "dia": "2026-12-17",
    "ticker": "MU",
    "empresa": "Micron Technology, Inc.",
@@ -81,6 +74,9 @@
    "previsao_lucro": "$38.01"
   }
  ],
- "hoje_alto_impacto": [],
- "aviso": "Sem evento de alto impacto hoje."
+ "hoje_alto_impacto": [
+  "Inflação ao produtor (PPI)",
+  "Inflação ao produtor (PPI)"
+ ],
+ "aviso": "Hoje tem Inflação ao produtor (PPI), Inflação ao produtor (PPI): dia de mercado nervoso."
 }

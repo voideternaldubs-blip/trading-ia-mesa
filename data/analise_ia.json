@@ -1,113 +1,107 @@
 {
  "analises": {
-  "https://valor.globo.com/financas/noticia/2026/12/08/petrleo-sobe-com-novos-ataques-a-embarcaes-no-golfo-prsico-e-maior-importao-da-china.ghtml": {
-   "id": "https://valor.globo.com/financas/noticia/2026/12/08/petrleo-sobe-com-novos-ataques-a-embarcaes-no-golfo-prsico-e-maior-importao-da-china.ghtml",
-   "resumo": "O preço do petróleo subiu depois de três dias de queda. Dois motivos: ataques a navios no Golfo Pérsico (região que produz muito petróleo) e a China comprando mais petróleo do exterior.",
-   "por_que_importa": "Quando há risco de guerra perto de rotas de navios, o mercado teme falta de petróleo e paga mais caro. A China é o maior comprador do mundo, então quando ela compra mais, o preço também sobe.",
+  "https://www.prnewswire.com/news-releases/socal-amazon-workers-walk-out-announce-teamsters-union-drive-at-redlands-warehouse-302966976.html": {
+   "id": "https://www.prnewswire.com/news-releases/socal-amazon-workers-walk-out-announce-teamsters-union-drive-at-redlands-warehouse-302966976.html",
+   "resumo": "Trabalhadores de três armazéns da Amazon na Califórnia pararam as atividades e anunciaram que querem formar sindicato com os Teamsters, um dos maiores sindicatos dos EUA. Eles fizeram um comício com centenas de pessoas em Redlands.",
+   "por_que_importa": "Se os trabalhadores conseguirem se sindicalizar, a Amazon pode ter que pagar salários maiores e dar mais benefícios, o que aumenta os custos da empresa. Paralisações também podem atrasar entregas e assustar investidores, mesmo que por pouco tempo.",
    "impactos": [
     {
-     "ativo": "PETRÓLEO",
-     "direcao": "alta",
-     "forca": 3,
+     "ativo": "AMZN",
+     "direcao": "baixa",
+     "forca": 1,
+     "prazo": "semanas"
+    }
+   ],
+   "relevancia": 1,
+   "licao": "Problemas com trabalhadores são um custo escondido: empresas muito grandes sentem pouco no começo, mas movimentos que se espalham podem pesar nos lucros.",
+   "confianca": "baixa",
+   "quando": "2026-12-15T00:11"
+  },
+  "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "id": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "resumo": "O Etherscan, site que as pessoas usam para ver transações da rede Ethereum, sofreu uma invasão em seus servidores. O problema está ligado a falhas de segurança em produtos da Microsoft, e a empresa ainda não sabe se dados de usuários foram roubados.",
+   "por_que_importa": "Se dados de usuários vazarem, a confiança nas ferramentas do mundo cripto diminui, e isso pode afastar gente de comprar Ethereum. Para a Microsoft, falhas de segurança repetidas mancham a reputação e podem custar contratos de grandes clientes.",
+   "impactos": [
+    {
+     "ativo": "ETH",
+     "direcao": "baixa",
+     "forca": 1,
      "prazo": "dias"
     },
     {
-     "ativo": "OURO",
+     "ativo": "MSFT",
+     "direcao": "baixa",
+     "forca": 1,
+     "prazo": "dias"
+    }
+   ],
+   "relevancia": 1,
+   "licao": "Segurança é confiança: uma falha em uma ferramenta famosa pode abalar um mercado inteiro, mesmo sem prejuízo direto grande.",
+   "confianca": "baixa",
+   "quando": "2026-12-15T00:11"
+  },
+  "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak": {
+   "id": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+   "resumo": "A empresa Bitmine comprou mais 7.578 ETH e agora tem 4,99% de todo o Ethereum que existe. Ela está a uma compra semanal de chegar a 5%, limite que seu líder, Tom Lee, prometeu respeitar e parar de comprar.",
+   "por_que_importa": "Bitmine é uma compradora gigante de Ethereum, e compras grandes ajudam a segurar o preço. Quando ela parar de comprar, o Ethereum perde um dos seus maiores compradores, o que pode tirar força da alta do preço.",
+   "impactos": [
+    {
+     "ativo": "ETH",
+     "direcao": "baixa",
+     "forca": 2,
+     "prazo": "semanas"
+    }
+   ],
+   "relevancia": 2,
+   "licao": "Grandes compradores movem preços: quando um 'baleia' institucional avisa que vai parar de comprar, o mercado começa a precificar isso antes de acontecer.",
+   "confianca": "média",
+   "quando": "2026-12-15T00:11"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXdtd2ZoNjU1Q3ROV1BVQmtFVXZtZ3ZlRklZbkYxMlBZMnd0S0xLRzI1dFBYMm1mVzdxTkV3S0FIV24wdFZCcVF6Y0oxdjNKa3ZNclA1QUI5ck1KVWF0RXljUWZaUHdEX1J3c0FxdUJoa0stYWRHYzgzeGFxVjNzQkVVVTQxUnJkMm9qQWNOMXNUaHRmNlRB?oc=5": {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXdtd2ZoNjU1Q3ROV1BVQmtFVXZtZ3ZlRklZbkYxMlBZMnd0S0xLRzI1dFBYMm1mVzdxTkV3S0FIV24wdFZCcVF6Y0oxdjNKa3ZNclA1QUI5ck1KVWF0RXljUWZaUHdEX1J3c0FxdUJoa0stYWRHYzgzeGFxVjNzQkVVVTQxUnJkMm9qQWNOMXNUaHRmNlRB?oc=5",
+   "resumo": "As ações da Tesla subiram depois de um grande anúncio sobre o FSD (o sistema de direção autônoma da Tesla) na China. O mercado recebeu a notícia com entusiasmo.",
+   "por_que_importa": "A China é o segundo maior mercado de carros do mundo, e vender direção autônoma lá abriria uma fonte enorme de dinheiro novo para a Tesla. Quando uma empresa mostra que pode crescer em um mercado grande, os investidores pagam mais pelas suas ações.",
+   "impactos": [
+    {
+     "ativo": "TSLA",
      "direcao": "alta",
      "forca": 2,
      "prazo": "dias"
+    },
+    {
+     "ativo": "NASDAQ",
+     "direcao": "alta",
+     "forca": 1,
+     "prazo": "dias"
+    }
+   ],
+   "relevancia": 2,
+   "licao": "Ações sobem com expectativa de crescimento: notícias sobre novos mercados grandes podem valer mais que os resultados de hoje.",
+   "confianca": "média",
+   "quando": "2026-12-15T00:11"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc19wYmRPem8zZ3pManFXeWhFUmJTUVhFVjVrVGx0SlNHZmxGcTFuOFVxOC0zNDU4b1d2aHVsbjBSaGJ6NGhKaW9SMzdLUXEwV2QwRWl1THp4YnE3ZDVyU2Y4YXhqSUQwVEl1clJGMHpoMTVXWEthbU1ZV20xUm1wWU14THdVa3dwdlNYVHN5akpRNGtKMHVJMFU4a2FsWEU?oc=5": {
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc19wYmRPem8zZ3pManFXeWhFUmJTUVhFVjVrVGx0SlNHZmxGcTFuOFVxOC0zNDU4b1d2aHVsbjBSaGJ6NGhKaW9SMzdLUXEwV2QwRWl1THp4YnE3ZDVyU2Y4YXhqSUQwVEl1clJGMHpoMTVXWEthbU1ZV20xUm1wWU14THdVa3dwdlNYVHN5akpRNGtKMHVJMFU4a2FsWEU?oc=5",
+   "resumo": "Analistas discutem até onde o preço do ouro pode cair, porque o banco central dos EUA (o Fed) está aumentando os juros. Juros mais altos deixam o ouro menos atraente.",
+   "por_que_importa": "O ouro não paga juros, então quando os juros sobem, aplicar dinheiro em títulos do governo fica mais vantajoso que segurar ouro. Isso tira dinheiro do ouro e costuma empurrar seu preço para baixo, enquanto fortalece o dólar.",
+   "impactos": [
+    {
+     "ativo": "OURO",
+     "direcao": "baixa",
+     "forca": 2,
+     "prazo": "semanas"
     },
     {
      "ativo": "DÓLAR",
      "direcao": "alta",
-     "forca": 1,
-     "prazo": "dias"
-    },
-    {
-     "ativo": "S&P500",
-     "direcao": "baixa",
-     "forca": 1,
-     "prazo": "dias"
-    }
-   ],
-   "relevancia": 3,
-   "licao": "Tensão no Oriente Médio costuma empurrar o petróleo para cima, porque o mercado cobra um 'prêmio de risco': um extra pelo medo de faltar produto.",
-   "confianca": "alta",
-   "quando": "2026-12-08T12:13"
-  },
-  "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html": {
-   "id": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-   "resumo": "Falou-se em juntar a Tesla (carros) com a SpaceX (foguetes), mas essa ideia foi engavetada por enquanto. Sem isso, a Tesla precisa mostrar outros motivos para os investidores continuarem comprando suas ações.",
-   "por_que_importa": "A Tesla vale muito no mercado porque promete crescimento do futuro, não só por vender carros. Se esse crescimento esfria, muitos investidores podem vender as ações e o preço cai.",
-   "impactos": [
-    {
-     "ativo": "TSLA",
-     "direcao": "baixa",
      "forca": 2,
-     "prazo": "semanas"
-    },
-    {
-     "ativo": "NASDAQ",
-     "direcao": "baixa",
-     "forca": 1,
-     "prazo": "dias"
-    }
-   ],
-   "relevancia": 2,
-   "licao": "Ações de empresas 'de promessa' dependem de boas notícias novas. Quando a história para de avançar, o preço sofre.",
-   "confianca": "média",
-   "quando": "2026-12-08T12:13"
-  },
-  "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex": {
-   "id": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
-   "resumo": "Vídeo sobre um ex-dirigente venezuelano afastado do poder que tenta se reaproximar dos EUA atuando como nome ligado ao petróleo do governo Trump. A matéria não traz detalhes claros no resumo.",
-   "por_que_importa": "A Venezuela tem grandes reservas de petróleo, mas produz pouco por causa de sanções (restrições comerciais dos EUA). Se a relação melhorar, pode entrar mais petróleo no mercado e derrubar os preços.",
-   "impactos": [
-    {
-     "ativo": "PETRÓLEO",
-     "direcao": "baixa",
-     "forca": 1,
-     "prazo": "semanas"
-    }
-   ],
-   "relevancia": 1,
-   "licao": "Política e petróleo andam juntos: uma mudança de sanções em um país pode mudar a oferta mundial e, com isso, o preço que você paga na bomba.",
-   "confianca": "baixa",
-   "quando": "2026-12-08T12:13"
-  },
-  "https://www.infomoney.com.br/mercados/mills-mils3-passa-a-ser-controlada-pela-francesa-loxam/": {
-   "id": "https://www.infomoney.com.br/mercados/mills-mils3-passa-a-ser-controlada-pela-francesa-loxam/",
-   "resumo": "A francesa Loxam comprou o controle da Mills, empresa brasileira de aluguel de equipamentos. O preço fechado foi de R$ 16,63 por ação.",
-   "por_que_importa": "Quando uma empresa grande compra o controle de outra, costuma pagar um prêmio (um valor acima do preço normal da ação) para convencer os donos a vender. Isso valoriza as ações da empresa comprada.",
-   "impactos": [
-    {
-     "ativo": "MILS3",
-     "direcao": "alta",
-     "forca": 2,
-     "prazo": "dias"
-    }
-   ],
-   "relevancia": 1,
-   "licao": "Rumores ou anúncios de compra de empresas (M&A) movimentam ações de forma rápida: quem entende o processo consegue antecipar movimentos, mas também corre risco se o negócio não fechar.",
-   "confianca": "média",
-   "quando": "2026-12-08T12:13"
-  },
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3dyQktwYWJIeFpxX01nbEM5M2prS3BMdG00X083dGRGZVhCbEx1c2pmQ3FpSVBOX2VLbW5fMFFmb2dpQTc1ZmdoeUVuVnp5WXVnZzIxTTBLdGVXODh4T25LSWhpSnZaMDM1R2NGUDhnU2lxTHhlT1Jxa191ZFRRZ21xRWhkRW9WRFNxMEZ1dw?oc=5": {
-   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3dyQktwYWJIeFpxX01nbEM5M2prS3BMdG00X083dGRGZVhCbEx1c2pmQ3FpSVBOX2VLbW5fMFFmb2dpQTc1ZmdoeUVuVnp5WXVnZzIxTTBLdGVXODh4T25LSWhpSnZaMDM1R2NGUDhnU2lxTHhlT1Jxa191ZFRRZ21xRWhkRW9WRFNxMEZ1dw?oc=5",
-   "resumo": "A OPEP+ completa dez anos agindo em conjunto no mercado de petróleo. OPEP+ é um grupo de países produtores que combinam juntos quanto petróleo vão produzir.",
-   "por_que_importa": "Ao controlar quanto petróleo entra no mercado, o grupo consegue segurar os preços quando estão baixos ou aliviar quando estão altos. É um dos maiores 'botões de controle' do preço do petróleo no mundo.",
-   "impactos": [
-    {
-     "ativo": "PETRÓLEO",
-     "direcao": "alta",
-     "forca": 1,
      "prazo": "semanas"
     }
    ],
    "relevancia": 2,
-   "licao": "Poucos players (grandes jogadores) dominam a oferta de uma mercadoria. Acompanhar o que a OPEP+ decide é essencial para quem investe em petróleo.",
-   "confianca": "baixa",
-   "quando": "2026-12-08T12:13"
+   "licao": "Juros são o 'custo de oportunidade' do ouro: quando é possível ganhar mais em aplicações seguras, ativos que não pagam nada tendem a perder força.",
+   "confianca": "média",
+   "quando": "2026-12-15T00:11"
   }
  },
  "briefing": null

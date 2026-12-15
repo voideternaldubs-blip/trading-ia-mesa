@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T22:02",
+ "gerado": "2026-12-15T00:12",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -47,62 +47,6 @@
    "dia": "2026-12-11",
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/xslF345X06/wk-form4_1797026527.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "NVDA",
-   "form": "144",
-   "dia": "2026-12-10",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000195824426000786/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "NVDA",
-   "form": "4",
-   "dia": "2026-12-10",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/xslF345X06/wk-form4_1796940724.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "NVDA",
-   "form": "4",
-   "dia": "2026-12-10",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/xslF345X06/wk-form4_1796940679.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "NVDA",
-   "form": "4",
-   "dia": "2026-12-10",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/xslF345X06/wk-form4_1796940636.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "NVDA",
-   "form": "4",
-   "dia": "2026-12-10",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/xslF345X06/wk-form4_1796940574.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "NVDA",
-   "form": "4",
-   "dia": "2026-12-10",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/xslF345X06/wk-form4_1796940517.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "AAPL",
-   "form": "4",
-   "dia": "2026-12-10",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/xslF345X06/form4.xml",
    "descricao": "FORM 4"
   },
   {
@@ -198,6 +142,14 @@
    "form": "144",
    "dia": "2026-12-14",
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726012246/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "TSLA",
+   "form": "144",
+   "dia": "2026-12-14",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726012209/xsl144X01/primary_doc.xml",
    "descricao": ""
   },
@@ -215,6 +167,22 @@
    "dia": "2026-12-14",
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001325/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-14",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000068/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-14",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000067/xsl144X01/primary_doc.xml",
    "descricao": ""
   },
   {
