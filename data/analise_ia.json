@@ -79,29 +79,6 @@
    "licao": "Ações sobem com expectativa de crescimento: notícias sobre novos mercados grandes podem valer mais que os resultados de hoje.",
    "confianca": "média",
    "quando": "2026-12-15T00:11"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc19wYmRPem8zZ3pManFXeWhFUmJTUVhFVjVrVGx0SlNHZmxGcTFuOFVxOC0zNDU4b1d2aHVsbjBSaGJ6NGhKaW9SMzdLUXEwV2QwRWl1THp4YnE3ZDVyU2Y4YXhqSUQwVEl1clJGMHpoMTVXWEthbU1ZV20xUm1wWU14THdVa3dwdlNYVHN5akpRNGtKMHVJMFU4a2FsWEU?oc=5": {
-   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc19wYmRPem8zZ3pManFXeWhFUmJTUVhFVjVrVGx0SlNHZmxGcTFuOFVxOC0zNDU4b1d2aHVsbjBSaGJ6NGhKaW9SMzdLUXEwV2QwRWl1THp4YnE3ZDVyU2Y4YXhqSUQwVEl1clJGMHpoMTVXWEthbU1ZV20xUm1wWU14THdVa3dwdlNYVHN5akpRNGtKMHVJMFU4a2FsWEU?oc=5",
-   "resumo": "Analistas discutem até onde o preço do ouro pode cair, porque o banco central dos EUA (o Fed) está aumentando os juros. Juros mais altos deixam o ouro menos atraente.",
-   "por_que_importa": "O ouro não paga juros, então quando os juros sobem, aplicar dinheiro em títulos do governo fica mais vantajoso que segurar ouro. Isso tira dinheiro do ouro e costuma empurrar seu preço para baixo, enquanto fortalece o dólar.",
-   "impactos": [
-    {
-     "ativo": "OURO",
-     "direcao": "baixa",
-     "forca": 2,
-     "prazo": "semanas"
-    },
-    {
-     "ativo": "DÓLAR",
-     "direcao": "alta",
-     "forca": 2,
-     "prazo": "semanas"
-    }
-   ],
-   "relevancia": 2,
-   "licao": "Juros são o 'custo de oportunidade' do ouro: quando é possível ganhar mais em aplicações seguras, ativos que não pagam nada tendem a perder força.",
-   "confianca": "média",
-   "quando": "2026-12-15T00:11"
   }
  },
  "briefing": null
