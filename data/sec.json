@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T00:12",
+ "gerado": "2026-12-15T10:06",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -167,6 +167,14 @@
    "dia": "2026-12-14",
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001325/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-14",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000070/xsl144X01/primary_doc.xml",
    "descricao": ""
   },
   {
