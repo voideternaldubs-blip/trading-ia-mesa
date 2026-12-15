@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T10:06",
+ "gerado": "2026-12-15T20:05",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -208,6 +208,14 @@
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
    "link": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
    "descricao": "8-K"
+  },
+  {
+   "ticker": "MSTR",
+   "form": "144",
+   "dia": "2026-12-15",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008826/xsl144X01/primary_doc.xml",
+   "descricao": ""
   },
   {
    "ticker": "MSTR",
