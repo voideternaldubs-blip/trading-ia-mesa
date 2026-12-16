@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T23:36",
+ "gerado": "2026-12-16T00:19",
  "eventos": [
   {
    "quando": "2026-12-15T08:30",
@@ -75,8 +75,8 @@
   }
  ],
  "hoje_alto_impacto": [
-  "Inflação ao produtor (PPI)",
-  "Inflação ao produtor (PPI)"
+  "Vendas no varejo",
+  "Vendas no varejo"
  ],
- "aviso": "Hoje tem Inflação ao produtor (PPI), Inflação ao produtor (PPI): dia de mercado nervoso."
+ "aviso": "Hoje tem Vendas no varejo, Vendas no varejo: dia de mercado nervoso."
 }
