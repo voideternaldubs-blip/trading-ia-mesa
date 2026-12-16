@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T22:44",
+ "gerado": "2026-12-16T14:01",
  "periodo_1h": "2025-01-01 até hoje",
  "periodo_5m": "últimos 120 dias",
  "moedas_1h": [
@@ -42,10 +42,10 @@
    "estrategia": "Strategy003",
    "tempo": "5m",
    "trades": 206,
-   "acerto_pct": 68.0,
-   "media_trade_pct": 0.211,
-   "fator_lucro": 1.76,
-   "retorno_medio_moeda_pct": 4.4
+   "acerto_pct": 67.0,
+   "media_trade_pct": 0.204,
+   "fator_lucro": 1.71,
+   "retorno_medio_moeda_pct": 4.2
   },
   {
    "estrategia": "ClucMay72018",
@@ -87,10 +87,10 @@
    "estrategia": "Strategy002",
    "tempo": "5m",
    "trades": 158,
-   "acerto_pct": 59.5,
-   "media_trade_pct": -0.242,
-   "fator_lucro": 0.66,
-   "retorno_medio_moeda_pct": -3.8
+   "acerto_pct": 60.1,
+   "media_trade_pct": -0.218,
+   "fator_lucro": 0.68,
+   "retorno_medio_moeda_pct": -3.5
   },
   {
    "estrategia": "MACDCrossoverWithTrend",
@@ -115,99 +115,99 @@
    "tempo": "1h",
    "trades": 2581,
    "acerto_pct": 25.4,
-   "media_trade_pct": -0.2,
-   "fator_lucro": 0.83,
+   "media_trade_pct": -0.199,
+   "fator_lucro": 0.84,
    "retorno_medio_moeda_pct": -23.3
   },
   {
    "estrategia": "Strategy005",
    "tempo": "5m",
    "trades": 307,
-   "acerto_pct": 76.5,
-   "media_trade_pct": -1.085,
-   "fator_lucro": 0.52,
-   "retorno_medio_moeda_pct": -30.1
+   "acerto_pct": 75.9,
+   "media_trade_pct": -1.13,
+   "fator_lucro": 0.5,
+   "retorno_medio_moeda_pct": -31.1
   },
   {
    "estrategia": "Quickie",
    "tempo": "5m",
-   "trades": 444,
-   "acerto_pct": 91.9,
-   "media_trade_pct": -0.651,
-   "fator_lucro": 0.59,
-   "retorno_medio_moeda_pct": -31.3
+   "trades": 439,
+   "acerto_pct": 91.8,
+   "media_trade_pct": -0.699,
+   "fator_lucro": 0.57,
+   "retorno_medio_moeda_pct": -32.6
   },
   {
    "estrategia": "MACDStrategy",
    "tempo": "5m",
-   "trades": 419,
-   "acerto_pct": 93.1,
-   "media_trade_pct": -0.77,
-   "fator_lucro": 0.54,
-   "retorno_medio_moeda_pct": -35.6
+   "trades": 410,
+   "acerto_pct": 92.7,
+   "media_trade_pct": -0.842,
+   "fator_lucro": 0.52,
+   "retorno_medio_moeda_pct": -37.1
   },
   {
    "estrategia": "Strategy001",
    "tempo": "5m",
-   "trades": 777,
-   "acerto_pct": 83.7,
-   "media_trade_pct": -0.58,
+   "trades": 779,
+   "acerto_pct": 83.6,
+   "media_trade_pct": -0.593,
    "fator_lucro": 0.58,
-   "retorno_medio_moeda_pct": -39.1
+   "retorno_medio_moeda_pct": -39.8
   },
   {
    "estrategia": "AdxSmas",
    "tempo": "1h",
    "trades": 4537,
-   "acerto_pct": 45.5,
-   "media_trade_pct": -0.212,
-   "fator_lucro": 0.88,
-   "retorno_medio_moeda_pct": -47.5
+   "acerto_pct": 45.4,
+   "media_trade_pct": -0.215,
+   "fator_lucro": 0.87,
+   "retorno_medio_moeda_pct": -47.9
   },
   {
    "estrategia": "BbandRsi",
    "tempo": "1h",
    "trades": 1386,
-   "acerto_pct": 61.3,
-   "media_trade_pct": -0.54,
-   "fator_lucro": 0.86,
-   "retorno_medio_moeda_pct": -47.5
+   "acerto_pct": 61.0,
+   "media_trade_pct": -0.556,
+   "fator_lucro": 0.85,
+   "retorno_medio_moeda_pct": -48.2
   },
   {
    "estrategia": "NOSSA tendência (Donchian, só compra)",
    "tempo": "1h",
    "trades": 816,
    "acerto_pct": 27.2,
-   "media_trade_pct": -1.857,
+   "media_trade_pct": -1.855,
    "fator_lucro": 0.62,
    "retorno_medio_moeda_pct": -55.2
   },
   {
    "estrategia": "Supertrend",
    "tempo": "1h",
-   "trades": 4138,
+   "trades": 4139,
    "acerto_pct": 51.0,
-   "media_trade_pct": -0.338,
+   "media_trade_pct": -0.337,
    "fator_lucro": 0.84,
-   "retorno_medio_moeda_pct": -58.5
+   "retorno_medio_moeda_pct": -58.4
   },
   {
    "estrategia": "ADXMomentum",
    "tempo": "1h",
-   "trades": 11290,
+   "trades": 11293,
    "acerto_pct": 82.4,
-   "media_trade_pct": -0.169,
+   "media_trade_pct": -0.171,
    "fator_lucro": 0.81,
-   "retorno_medio_moeda_pct": -64.1
+   "retorno_medio_moeda_pct": -64.5
   },
   {
    "estrategia": "Comprar e segurar",
    "tempo": "1h",
    "trades": 20,
    "acerto_pct": 5.0,
-   "media_trade_pct": -69.723,
+   "media_trade_pct": -70.088,
    "fator_lucro": 0.01,
-   "retorno_medio_moeda_pct": -69.7
+   "retorno_medio_moeda_pct": -70.1
   }
  ]
 }
