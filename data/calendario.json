@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T15:10",
+ "gerado": "2026-12-17T15:55",
  "eventos": [
   {
    "quando": "2026-12-15T08:30",
@@ -65,15 +65,7 @@
    "anterior": "3.5%"
   }
  ],
- "balancos": [
-  {
-   "dia": "2026-12-17",
-   "ticker": "MU",
-   "empresa": "Micron Technology, Inc.",
-   "hora": "time-after-hours",
-   "previsao_lucro": "$38.22"
-  }
- ],
+ "balancos": [],
  "hoje_alto_impacto": [],
  "aviso": "Sem evento de alto impacto hoje."
 }
