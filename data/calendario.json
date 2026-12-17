@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T23:48",
+ "gerado": "2026-12-17T00:31",
  "eventos": [
   {
    "quando": "2026-12-15T08:30",
@@ -74,9 +74,6 @@
    "previsao_lucro": "$38.22"
   }
  ],
- "hoje_alto_impacto": [
-  "Vendas no varejo",
-  "Vendas no varejo"
- ],
- "aviso": "Hoje tem Vendas no varejo, Vendas no varejo: dia de mercado nervoso."
+ "hoje_alto_impacto": [],
+ "aviso": "Sem evento de alto impacto hoje."
 }
