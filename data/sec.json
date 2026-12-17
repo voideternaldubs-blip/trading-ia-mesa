@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T18:13",
+ "gerado": "2026-12-17T22:01",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -64,6 +64,22 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726012209/xsl144X01/primary_doc.xml",
    "descricao": ""
+  },
+  {
+   "ticker": "AMD",
+   "form": "4",
+   "dia": "2026-12-17",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/xslF345X06/wk-form4_1797542491.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "AMD",
+   "form": "4",
+   "dia": "2026-12-17",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/xslF345X06/wk-form4_1797542349.xml",
+   "descricao": "FORM 4"
   },
   {
    "ticker": "AMD",
@@ -248,6 +264,14 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000067/xsl144X01/primary_doc.xml",
    "descricao": ""
+  },
+  {
+   "ticker": "MU",
+   "form": "8-K",
+   "dia": "2026-12-17",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+   "descricao": "8-K"
   },
   {
    "ticker": "MU",
