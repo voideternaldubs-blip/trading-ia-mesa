@@ -1,6 +1,14 @@
 {
- "gerado": "2026-12-16T18:08",
+ "gerado": "2026-12-17T04:09",
  "documentos": [
+  {
+   "ticker": "NVDA",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml",
+   "descricao": "FORM 4"
+  },
   {
    "ticker": "NVDA",
    "form": "144",
@@ -24,6 +32,14 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/xslF345X06/form4.xml",
    "descricao": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+  },
+  {
+   "ticker": "TSLA",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml",
+   "descricao": "OWNERSHIP DOCUMENT"
   },
   {
    "ticker": "TSLA",
@@ -83,11 +99,131 @@
   },
   {
    "ticker": "META",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/xslF345X06/ownership.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "META",
    "form": "144",
    "dia": "2026-12-14",
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001325/xsl144X01/primary_doc.xml",
    "descricao": ""
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500203/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500189/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500186/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500169/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500129/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500080/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499990/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499949/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "GOOGL",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499945/xslF345X06/ownership.xml",
+   "descricao": "4"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "10-K",
+   "dia": "2026-12-16",
+   "explica": "Balanço anual completo da empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+   "descricao": "10-K"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml",
+   "descricao": "OWNERSHIP DOCUMENT"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "4",
+   "dia": "2026-12-16",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml",
+   "descricao": "OWNERSHIP DOCUMENT"
   },
   {
    "ticker": "AVGO",
@@ -143,6 +279,14 @@
    "dia": "2026-12-15",
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1679788/000195458426000038/xslF345X06/form4-12152026_091228.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "MSTR",
+   "form": "144",
+   "dia": "2026-12-16",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008870/xsl144X01/primary_doc.xml",
    "descricao": ""
   },
   {
