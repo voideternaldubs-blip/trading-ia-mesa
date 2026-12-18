@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-18T03:09",
- "segundos": 254,
+ "gerado": "2026-12-18T03:23",
+ "segundos": 253,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 6
+   "usados_hoje": 7
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 27
+   "usados_hoje": 32
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 21
+   "usados_hoje": 25
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 13
+   "usados_hoje": 15
   }
  },
  "andares": {
@@ -40,24 +40,23 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 44680.56,
-     "stop_pct": 5.31,
-     "alvo_pct": 15.92,
-     "var_24h_pct": -0.95,
-     "var_7d_pct": -4.21,
+     "preco": 44509.59,
+     "stop_pct": 5.33,
+     "alvo_pct": 15.98,
+     "var_24h_pct": -1.32,
+     "var_7d_pct": -4.58,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.03,
-     "chance_stop_compra": 0.44,
+     "chance_alvo_compra": 0.02,
+     "chance_stop_compra": 0.43,
      "chance_alvo_venda": 0.02,
-     "chance_stop_venda": 0.48,
-     "valor_esperado_compra": -0.0,
-     "valor_esperado_venda": -0.04,
+     "chance_stop_venda": 0.47,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": -0.03,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Dados do cliente Ledger expostos novamente, desta vez por meio do fornecedor de avaliações do Bitcoin Wallet Maker",
-      "2 fraudados em US$ 18 mil no esquema de bitcoin de Westmoreland",
-      "Bitcoin, Ethereum, XRP e Dogecoin sobem mesmo enquanto o ‘medo extremo’ persiste: analista diz que o otimismo está ‘aumentando’",
-      "O preço do Bitcoin se recupera acima de US$ 46 mil, mas analistas alertam sobre outra potencial liquidação"
+      "MSTR, HOOD, ASST Stocks sobem enquanto Bitcoin recupera US$ 45.000: analista vê US$ 50 mil à vista, mas executivo da Coinbase alerta sobre mais riscos",
+      "O gerente de fundos de hedge, Mark Yusko, chama o Bitcoin de “zona de compra gritante”",
+      "Dados do cliente Ledger expostos novamente, desta vez por meio do fornecedor de avaliações do Bitcoin Wallet Maker"
      ],
      "medo_ganancia": 8.0,
      "historico_desta_moeda": [
@@ -94,31 +93,30 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 3,
+     "confianca": 5,
      "motivo": "Sem vantagem clara, melhor ficar fora",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-18T03:05",
+     "quando": "2026-12-18T03:19",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1427.09,
-     "stop_pct": 5.94,
-     "alvo_pct": 17.82,
-     "var_24h_pct": 2.14,
-     "var_7d_pct": -1.52,
+     "preco": 1421.18,
+     "stop_pct": 5.96,
+     "alvo_pct": 17.89,
+     "var_24h_pct": 1.71,
+     "var_7d_pct": -1.93,
      "tendencia_4h": -0.67,
      "chance_alvo_compra": 0.03,
-     "chance_stop_compra": 0.45,
-     "chance_alvo_venda": 0.03,
-     "chance_stop_venda": 0.46,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": -0.02,
+     "chance_stop_compra": 0.44,
+     "chance_alvo_venda": 0.02,
+     "chance_stop_venda": 0.41,
+     "valor_esperado_compra": -0.03,
+     "valor_esperado_venda": 0.04,
      "financiamento_pct": 0.01,
      "noticias": [
       "S&P classifica Ethereum de menor risco para empréstimos DeFi, à frente de Solana e Base",
-      "Ethereum obtém pontuação máxima no relatório de risco de blockchain da S&P Global, Base fica em último lugar",
-      "Bitcoin, Ethereum, XRP e Dogecoin sobem mesmo enquanto o ‘medo extremo’ persiste: analista diz que o otimismo está ‘aumentando’"
+      "Ethereum obtém pontuação máxima no relatório de risco de blockchain da S&P Global, Base fica em último lugar"
      ],
      "medo_ganancia": 8.0,
      "historico_desta_moeda": [
@@ -155,26 +153,26 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 2,
-     "motivo": "A tendência aponta para baixo, mas o valor esperado é quase nulo e o histórico recente de vendas foi ruim.",
+     "confianca": 4,
+     "motivo": "A tendência aponta para baixo, mas o valor esperado da venda é fraco e o histórico recente mostra que vender ETH tem gerado perdas.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-18T03:05",
+     "quando": "2026-12-18T03:19",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 55.54,
-     "stop_pct": 5.3,
-     "alvo_pct": 15.89,
-     "var_24h_pct": 0.13,
-     "var_7d_pct": -4.21,
+     "preco": 55.41,
+     "stop_pct": 5.31,
+     "alvo_pct": 15.93,
+     "var_24h_pct": -0.11,
+     "var_7d_pct": -4.43,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.08,
+     "chance_alvo_compra": 0.05,
      "chance_stop_compra": 0.51,
-     "chance_alvo_venda": 0.05,
-     "chance_stop_venda": 0.5,
-     "valor_esperado_compra": 0.1,
-     "valor_esperado_venda": 0.04,
+     "chance_alvo_venda": 0.04,
+     "chance_stop_venda": 0.51,
+     "valor_esperado_compra": 0.02,
+     "valor_esperado_venda": -0.01,
      "financiamento_pct": 0.01,
      "noticias": [
       "S&P classifica Ethereum de menor risco para empréstimos DeFi, à frente de Solana e Base"
@@ -214,32 +212,31 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "Tendência baixa e histórico de perdas, sem vantagem clara",
+     "confianca": 2,
+     "motivo": "tendência negativa, valor esperado quase zero e histórico de perdas nas vendas",
      "cerebro": "GPT-OSS 120B",
-     "quando": "2026-12-18T03:09",
+     "quando": "2026-12-18T03:23",
      "ev_escolhido": 0
     },
     {
      "moeda": "XRP",
-     "preco": 0.764,
-     "stop_pct": 4.61,
-     "alvo_pct": 13.82,
-     "var_24h_pct": 2.66,
-     "var_7d_pct": -2.06,
+     "preco": 0.7625,
+     "stop_pct": 4.62,
+     "alvo_pct": 13.85,
+     "var_24h_pct": 2.46,
+     "var_7d_pct": -2.26,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.08,
-     "chance_stop_compra": 0.55,
-     "chance_alvo_venda": 0.07,
-     "chance_stop_venda": 0.51,
+     "chance_alvo_compra": 0.09,
+     "chance_stop_compra": 0.57,
+     "chance_alvo_venda": 0.06,
+     "chance_stop_venda": 0.57,
      "valor_esperado_compra": -0.01,
-     "valor_esperado_venda": 0.07,
+     "valor_esperado_venda": -0.06,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Preço XRP em 17 de dezembro de 2026 às 23h EST Mercado de previsão de criptografia",
       "Preço XRP em 17 de dezembro de 2026 às 21h EST Mercado de previsão de criptografia",
-      "Preço XRP em 17 de dezembro de 2026 às 20h EST Mercado de previsão de criptografia",
-      "Bitcoin, Ethereum, XRP e Dogecoin sobem mesmo enquanto o ‘medo extremo’ persiste: analista diz que o otimismo está ‘aumentando’",
-      "Preço XRP em 17 de dezembro de 2026 às 15h EST Mercado de previsão de criptografia"
+      "Preço XRP em 17 de dezembro de 2026 às 20h EST Mercado de previsão de criptografia"
      ],
      "medo_ganancia": 8.0,
      "historico_desta_moeda": [
@@ -279,7 +276,7 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-18T03:05",
+     "quando": "2026-12-18T03:19",
      "ev_escolhido": 0
     }
    ]
@@ -322,42 +319,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 46532.09,
-   "quando": "2026-12-07T00:19",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 1432.51,
-   "quando": "2026-12-07T00:19",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 61.31,
-   "quando": "2026-12-07T00:21",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 4,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 814.2,
-   "quando": "2026-12-07T00:19",
-   "resultado": null
-  },
   {
    "simbolo": "XRPUSDT",
    "decisao": "FORA",
@@ -27356,6 +27317,42 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 0.764,
    "quando": "2026-12-18T03:05",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 44509.59,
+   "quando": "2026-12-18T03:19",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "Qwen 27B",
+   "preco": 1421.18,
+   "quando": "2026-12-18T03:19",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "GPT-OSS 120B",
+   "preco": 55.41,
+   "quando": "2026-12-18T03:23",
+   "resultado": null
+  },
+  {
+   "simbolo": "XRPUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 0.7625,
+   "quando": "2026-12-18T03:19",
    "resultado": null
   }
  ],
