@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T16:02",
+ "gerado": "2026-12-18T16:08",
  "fim": "2026-11-30",
  "dias_restantes": -18,
  "robos": [
@@ -17,10 +17,10 @@
   {
    "robo": "Foguete v2 (Binance demo)",
    "inicial": 100.0,
-   "atual": 67.8,
-   "retorno_pct": -32.2,
-   "operacoes": 1424,
-   "acerto_pct": 26.0,
+   "atual": 67.44,
+   "retorno_pct": -32.56,
+   "operacoes": 1428,
+   "acerto_pct": 25.9,
    "ganho_medio": 0.32,
    "perda_media": -0.13,
    "maior_queda_pct": -63.18
@@ -28,13 +28,13 @@
   {
    "robo": "Tendência cripto",
    "inicial": 100.0,
-   "atual": 122.42,
-   "retorno_pct": 22.42,
+   "atual": 117.66,
+   "retorno_pct": 17.66,
    "operacoes": 0,
    "acerto_pct": null,
    "ganho_medio": null,
    "perda_media": null,
-   "maior_queda_pct": -11.65
+   "maior_queda_pct": -12.41
   },
   {
    "robo": "Ações EUA (Alpaca)",

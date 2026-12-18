@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T10:05",
+ "gerado": "2026-12-18T16:08",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -328,6 +328,14 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012449/xsl144X01/primary_doc.xml",
    "descricao": ""
+  },
+  {
+   "ticker": "MU",
+   "form": "10-Q",
+   "dia": "2026-12-18",
+   "explica": "Balanço do trimestre: vendas, lucro, dívidas.",
+   "link": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+   "descricao": "10-Q"
   },
   {
    "ticker": "MU",
