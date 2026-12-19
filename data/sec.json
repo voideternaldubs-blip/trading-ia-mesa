@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T16:08",
+ "gerado": "2026-12-19T06:14",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -8,14 +8,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml",
    "descricao": "FORM 4"
-  },
-  {
-   "ticker": "NVDA",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001326/xsl144X01/primary_doc.xml",
-   "descricao": ""
   },
   {
    "ticker": "AAPL",
@@ -52,6 +44,14 @@
   {
    "ticker": "TSLA",
    "form": "4",
+   "dia": "2026-12-18",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml",
+   "descricao": "OWNERSHIP DOCUMENT"
+  },
+  {
+   "ticker": "TSLA",
+   "form": "4",
    "dia": "2026-12-16",
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml",
@@ -64,22 +64,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137459/xslF345X06/tm2631875-1_4seq1.xml",
    "descricao": "OWNERSHIP DOCUMENT"
-  },
-  {
-   "ticker": "TSLA",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726012246/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "TSLA",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726012209/xsl144X01/primary_doc.xml",
-   "descricao": ""
   },
   {
    "ticker": "AMD",
@@ -136,14 +120,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/xslF345X06/ownership.xml",
    "descricao": "FORM 4"
-  },
-  {
-   "ticker": "META",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001325/xsl144X01/primary_doc.xml",
-   "descricao": ""
   },
   {
    "ticker": "GOOGL",
@@ -290,30 +266,6 @@
    "descricao": "OWNERSHIP DOCUMENT"
   },
   {
-   "ticker": "AVGO",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000070/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "AVGO",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000068/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "AVGO",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000197372726000067/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
    "ticker": "PLTR",
    "form": "4",
    "dia": "2026-12-17",
@@ -346,28 +298,12 @@
    "descricao": "8-K"
   },
   {
-   "ticker": "MU",
-   "form": "144",
-   "dia": "2026-12-14",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/723125/000156823826000005/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
    "ticker": "ORCL",
    "form": "10-Q",
    "dia": "2026-12-15",
    "explica": "Balanço do trimestre: vendas, lucro, dívidas.",
    "link": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
    "descricao": "10-Q"
-  },
-  {
-   "ticker": "ORCL",
-   "form": "8-K",
-   "dia": "2026-12-14",
-   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
-   "link": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
-   "descricao": "8-K"
   },
   {
    "ticker": "COIN",
@@ -416,14 +352,6 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1050446/000195917326008826/xsl144X01/primary_doc.xml",
    "descricao": ""
-  },
-  {
-   "ticker": "MSTR",
-   "form": "8-K",
-   "dia": "2026-12-14",
-   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
-   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
-   "descricao": "8-K"
   }
  ],
  "compras_de_diretores": []
