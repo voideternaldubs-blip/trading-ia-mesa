@@ -1,68 +1,41 @@
 {
- "gerado": "2026-12-20T05:18",
+ "gerado": "2026-12-20T06:09",
  "eventos": [
   {
-   "quando": "2026-12-15T08:30",
-   "titulo": "Core PPI m/m",
-   "nome": "Inflação ao produtor (PPI)",
-   "explica": "Preços cobrados pelas fábricas. Costuma antecipar a inflação ao consumidor.",
+   "quando": "2026-12-22T10:00",
+   "titulo": "CB Consumer Confidence",
+   "nome": "CB Consumer Confidence",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "impacto": "médio",
+   "previsto": "101.6",
+   "anterior": "103.3"
+  },
+  {
+   "quando": "2026-12-23T08:30",
+   "titulo": "Core PCE Price Index m/m",
+   "nome": "Inflação PCE (a preferida do Fed)",
+   "explica": "O índice de inflação que o Fed mais olha para decidir os juros.",
    "impacto": "alto",
    "previsto": "0.2%",
    "anterior": "0.3%"
   },
   {
-   "quando": "2026-12-15T08:30",
-   "titulo": "PPI m/m",
-   "nome": "Inflação ao produtor (PPI)",
-   "explica": "Preços cobrados pelas fábricas. Costuma antecipar a inflação ao consumidor.",
+   "quando": "2026-12-23T08:30",
+   "titulo": "Final GDP q/q",
+   "nome": "PIB",
+   "explica": "O tamanho da economia. Crescimento fraco assusta; forte demais pode manter juros altos.",
    "impacto": "alto",
-   "previsto": "-0.1%",
-   "anterior": "0.3%"
+   "previsto": "4.3%",
+   "anterior": "4.3%"
   },
   {
-   "quando": "2026-12-16T08:30",
-   "titulo": "Core Retail Sales m/m",
-   "nome": "Vendas no varejo",
-   "explica": "Mostra se o consumidor americano está gastando.",
-   "impacto": "alto",
-   "previsto": "-0.1%",
-   "anterior": "0.6%"
-  },
-  {
-   "quando": "2026-12-16T08:30",
-   "titulo": "Retail Sales m/m",
-   "nome": "Vendas no varejo",
-   "explica": "Mostra se o consumidor americano está gastando.",
-   "impacto": "alto",
-   "previsto": "0.0%",
-   "anterior": "0.2%"
-  },
-  {
-   "quando": "2026-12-17T08:30",
-   "titulo": "Philly Fed Manufacturing Index",
-   "nome": "Philly Fed Manufacturing Index",
-   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "quando": "2026-12-23T08:30",
+   "titulo": "Final GDP Price Index q/q",
+   "nome": "PIB",
+   "explica": "O tamanho da economia. Crescimento fraco assusta; forte demais pode manter juros altos.",
    "impacto": "médio",
-   "previsto": "12.3",
-   "anterior": "6.3"
-  },
-  {
-   "quando": "2026-12-18T10:00",
-   "titulo": "Revised UoM Consumer Sentiment",
-   "nome": "Revised UoM Consumer Sentiment",
-   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
-   "impacto": "médio",
-   "previsto": "55.8",
-   "anterior": "55.7"
-  },
-  {
-   "quando": "2026-12-18T10:00",
-   "titulo": "Revised UoM Inflation Expectations",
-   "nome": "Revised UoM Inflation Expectations",
-   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
-   "impacto": "médio",
-   "previsto": "",
-   "anterior": "3.5%"
+   "previsto": "1.9%",
+   "anterior": "1.9%"
   }
  ],
  "balancos": [],
