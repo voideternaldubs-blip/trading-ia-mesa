@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-20T22:16",
+ "gerado": "2026-12-20T22:46",
  "segundos": 100,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 33
+   "usados_hoje": 34
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 133
+   "usados_hoje": 135
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 120
+   "usados_hoje": 121
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 78
+   "usados_hoje": 79
   }
  },
  "andares": {
@@ -40,20 +40,21 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 46430.75,
-     "stop_pct": 3.33,
-     "alvo_pct": 9.99,
-     "var_24h_pct": -1.37,
-     "var_7d_pct": -2.46,
+     "preco": 46114.55,
+     "stop_pct": 3.45,
+     "alvo_pct": 10.35,
+     "var_24h_pct": -2.04,
+     "var_7d_pct": -3.12,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.17,
-     "chance_stop_compra": 0.64,
-     "chance_alvo_venda": 0.15,
-     "chance_stop_venda": 0.62,
-     "valor_esperado_compra": 0.05,
-     "valor_esperado_venda": 0.05,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.59,
+     "chance_alvo_venda": 0.17,
+     "chance_stop_venda": 0.59,
+     "valor_esperado_compra": 0.08,
+     "valor_esperado_venda": 0.17,
      "financiamento_pct": 0.01,
      "noticias": [
+      "O que acontecerá com seus ativos em Bitcoin e XRP se uma bolsa falir?",
       "O que XRP, Ethereum e Solana poderiam valer se o Bitcoin duplicar em 2027?",
       "O Bitcoin teve um de seus piores anos desde 2022. Por que essas duas criptomoedas se mantiveram?",
       "Michael Saylor adverte que uma atualização pós-quântica \"em pânico\" pode colocar o Bitcoin em perigo"
@@ -92,31 +93,36 @@
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "FORA",
+     "decisao": "VENDA",
      "confianca": 3,
-     "motivo": "Sem vantagem clara e risco de stop alto",
+     "motivo": "Tendência negativa e valor esperado positivo",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-20T22:14",
-     "ev_escolhido": 0
+     "quando": "2026-12-20T22:44",
+     "ev_escolhido": 0.17,
+     "comite": {
+      "aprova": true,
+      "motivo": "Tendência 4h negativa e valor esperado de venda positivo",
+      "cerebro": "GPT-OSS 120B"
+     }
     },
     {
      "moeda": "ETH",
-     "preco": 1539.43,
-     "stop_pct": 4.42,
-     "alvo_pct": 13.25,
-     "var_24h_pct": -1.57,
-     "var_7d_pct": 4.73,
+     "preco": 1527.14,
+     "stop_pct": 4.55,
+     "alvo_pct": 13.64,
+     "var_24h_pct": -2.36,
+     "var_7d_pct": 3.9,
      "tendencia_4h": 0.0,
      "chance_alvo_compra": 0.1,
      "chance_stop_compra": 0.55,
-     "chance_alvo_venda": 0.08,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.1,
-     "valor_esperado_venda": -0.03,
+     "chance_alvo_venda": 0.05,
+     "chance_stop_venda": 0.59,
+     "valor_esperado_compra": 0.06,
+     "valor_esperado_venda": -0.08,
      "financiamento_pct": 0.01,
      "noticias": [
-      "O que XRP, Ethereum e Solana poderiam valer se o Bitcoin duplicar em 2027?",
-      "As carteiras Ethereum devem ser seguras em termos quânticos sem movimentação de fundos em 2027"
+      "As carteiras Ethereum devem ser seguras em termos quânticos sem movimentação de fundos em 2027",
+      "O que XRP, Ethereum e Solana poderiam valer se o Bitcoin duplicar em 2027?"
      ],
      "medo_ganancia": 13.0,
      "historico_desta_moeda": [
@@ -153,27 +159,27 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "Sem tendência definida e valor esperado fraco, não há vantagem clara para operar.",
+     "confianca": 5,
+     "motivo": "Tendência neutra e valor esperado fraco impedem entrada segura.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-20T22:14",
+     "quando": "2026-12-20T22:44",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 59.58,
-     "stop_pct": 4.19,
-     "alvo_pct": 12.58,
-     "var_24h_pct": -1.19,
-     "var_7d_pct": 3.67,
+     "preco": 58.81,
+     "stop_pct": 4.43,
+     "alvo_pct": 13.29,
+     "var_24h_pct": -2.47,
+     "var_7d_pct": 2.33,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.61,
+     "chance_alvo_compra": 0.09,
+     "chance_stop_compra": 0.57,
      "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.05,
-     "valor_esperado_venda": -0.0,
-     "financiamento_pct": 0.0054,
+     "chance_stop_venda": 0.61,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": -0.05,
+     "financiamento_pct": 0.0062,
      "noticias": [
       "O que XRP, Ethereum e Solana poderiam valer se o Bitcoin duplicar em 2027?"
      ],
@@ -212,10 +218,10 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara, melhor ficar fora.",
+     "confianca": 4,
+     "motivo": "Sem vantagem clara diante da tendência negativa e risco elevado",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-20T22:16",
+     "quando": "2026-12-20T22:46",
      "ev_escolhido": 0
     }
    ]
@@ -223,7 +229,9 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": []
+   "ranking": [
+    "BTCUSDT"
+   ]
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -233,10 +241,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 286,
+   "vereditos": 284,
    "acertos": 139,
-   "soma_pct": -127.91,
-   "acerto_pct": 48.6
+   "soma_pct": -112.79,
+   "acerto_pct": 48.9
   },
   "Qwen 27B": {
    "vereditos": 37,
@@ -258,33 +266,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "VENDA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 46608.11,
-   "quando": "2026-12-08T15:44",
-   "resultado": -8.49
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 4,
-   "cerebro": "Qwen 27B",
-   "preco": 1416.07,
-   "quando": "2026-12-08T15:44",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "VENDA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 58.8,
-   "quando": "2026-12-08T15:46",
-   "resultado": -6.63
-  },
   {
    "simbolo": "ZECUSDT",
    "decisao": "VENDA",
@@ -27284,11 +27265,38 @@
    "preco": 59.58,
    "quando": "2026-12-20T22:16",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 46114.55,
+   "quando": "2026-12-20T22:44",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1527.14,
+   "quando": "2026-12-20T22:44",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 58.81,
+   "quando": "2026-12-20T22:46",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.486,
+   "GPT-OSS 20B": 0.49,
    "Qwen 27B": 0.641,
    "GLM 5.3": 0.714,
    "GPT-OSS 120B": 0.174
