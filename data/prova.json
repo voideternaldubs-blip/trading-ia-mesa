@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T05:13",
+ "gerado": "2026-12-20T05:18",
  "fim": "2026-11-30",
  "dias_restantes": -20,
  "robos": [
@@ -19,7 +19,7 @@
    "inicial": 100.0,
    "atual": 66.22,
    "retorno_pct": -33.78,
-   "operacoes": 1481,
+   "operacoes": 1483,
    "acerto_pct": 26.3,
    "ganho_medio": 0.3,
    "perda_media": -0.13,
