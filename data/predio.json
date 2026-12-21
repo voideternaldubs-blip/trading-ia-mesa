@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-21T14:19",
- "segundos": 254,
+ "gerado": "2026-12-21T14:46",
+ "segundos": 100,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 30
+   "usados_hoje": 31
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 90
+   "usados_hoje": 92
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 81
+   "usados_hoje": 82
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 53
+   "usados_hoje": 54
   }
  },
  "andares": {
@@ -40,24 +40,23 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 45093.63,
-     "stop_pct": 3.37,
-     "alvo_pct": 10.1,
-     "var_24h_pct": -2.78,
-     "var_7d_pct": -4.06,
+     "preco": 44703.48,
+     "stop_pct": 3.46,
+     "alvo_pct": 10.38,
+     "var_24h_pct": -3.62,
+     "var_7d_pct": -4.89,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.19,
+     "chance_alvo_compra": 0.14,
      "chance_stop_compra": 0.62,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.6,
-     "valor_esperado_compra": 0.14,
-     "valor_esperado_venda": 0.05,
+     "chance_alvo_venda": 0.12,
+     "chance_stop_venda": 0.66,
+     "valor_esperado_compra": 0.06,
+     "valor_esperado_venda": -0.06,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Estratégia compra mais Bitcoin mesmo com a criptografia rumo à primeira perda anual consecutiva",
-      "Estratégia compra mais bitcoin enquanto Saylor se opõe a atualizações quânticas forçadas",
-      "O ciclo de 4 anos do Bitcoin está intacto – com uma captura de US$ 5 bilhões",
-      "Estratégia triplica compra de Bitcoin para 1.500 BTC enquanto vendas de ações arrecadam US$ 629,5 milhões"
+      "Anthony Scaramucci se recusa a vender Bitcoin: 'Estou afundando com o navio'",
+      "O preço do Bitcoin cai abaixo de US$ 45.000 com o fim do rali do fim de semana",
+      "Estratégia (MSTR) compra 1.500 Bitcoin por US$ 45.551, triplicando a compra da semana passada"
      ],
      "medo_ganancia": 14.0,
      "historico_desta_moeda": [
@@ -93,35 +92,31 @@
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "VENDA",
-     "confianca": 3,
-     "motivo": "Tendência de queda indica venda",
+     "decisao": "FORA",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-21T14:14",
-     "ev_escolhido": 0.05,
-     "comite": {
-      "aprova": false,
-      "motivo": "Valor esperado de venda menor que compra",
-      "cerebro": "GPT-OSS 120B"
-     },
-     "vetado": true
+     "quando": "2026-12-21T14:44",
+     "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1487.28,
-     "stop_pct": 4.28,
-     "alvo_pct": 12.84,
-     "var_24h_pct": -3.04,
-     "var_7d_pct": 1.94,
+     "preco": 1472.53,
+     "stop_pct": 4.42,
+     "alvo_pct": 13.26,
+     "var_24h_pct": -4.0,
+     "var_7d_pct": 0.93,
      "tendencia_4h": 0.0,
-     "chance_alvo_compra": 0.1,
-     "chance_stop_compra": 0.54,
-     "chance_alvo_venda": 0.1,
-     "chance_stop_venda": 0.56,
-     "valor_esperado_compra": 0.07,
-     "valor_esperado_venda": 0.06,
-     "financiamento_pct": 0.0093,
+     "chance_alvo_compra": 0.09,
+     "chance_stop_compra": 0.57,
+     "chance_alvo_venda": 0.08,
+     "chance_stop_venda": 0.59,
+     "valor_esperado_compra": -0.0,
+     "valor_esperado_venda": 0.01,
+     "financiamento_pct": 0.01,
      "noticias": [
+      "Bitmine de Tom Lee atinge 5% da meta de fornecimento de Ethereum após 17 meses de compras incansáveis",
+      "Bitmine de Tom Lee atinge 5% do fornecimento de Ethereum com a última compra de ETH",
       "Ethereum OG movimenta US$ 152 milhões em ETH após seis anos de inatividade"
      ],
      "medo_ganancia": 14.0,
@@ -159,26 +154,26 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "Sem tendência clara e valor esperado baixo, não há vantagem para operar.",
+     "confianca": 5,
+     "motivo": "Tendência neutra e valor esperado nulo indicam falta de vantagem clara para operar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-21T14:14",
+     "quando": "2026-12-21T14:44",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 57.7,
-     "stop_pct": 3.94,
-     "alvo_pct": 11.81,
-     "var_24h_pct": -3.83,
-     "var_7d_pct": 0.14,
+     "preco": 57.39,
+     "stop_pct": 4.01,
+     "alvo_pct": 12.02,
+     "var_24h_pct": -4.35,
+     "var_7d_pct": -0.4,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.61,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.03,
-     "valor_esperado_venda": 0.08,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.62,
+     "chance_alvo_venda": 0.12,
+     "chance_stop_venda": 0.59,
+     "valor_esperado_compra": 0.05,
+     "valor_esperado_venda": 0.04,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 14.0,
@@ -217,24 +212,23 @@
      "simbolo": "SOLUSDT",
      "decisao": "VENDA",
      "confianca": 3,
-     "motivo": "tendência de baixa e histórico de vendas bem-sucedidas",
-     "cerebro": "GPT-OSS 120B",
-     "quando": "2026-12-21T14:19",
-     "ev_escolhido": 0.08,
+     "motivo": "Tendência de queda e histórico positivo ao vender",
+     "cerebro": "GPT-OSS 20B",
+     "quando": "2026-12-21T14:46",
+     "ev_escolhido": 0.04,
      "comite": {
-      "aprova": true,
-      "motivo": "tendência baixa e valor esperado de venda maior",
+      "aprova": false,
+      "motivo": "Tendência negativa, mas valor esperado de venda inferior ao de compra",
       "cerebro": "GPT-OSS 120B"
-     }
+     },
+     "vetado": true
     }
    ]
   },
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": [
-    "SOLUSDT"
-   ]
+   "ranking": []
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -269,33 +263,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 1408.61,
-   "quando": "2026-12-09T03:26",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 58.99,
-   "quando": "2026-12-09T03:28",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 47077.84,
-   "quando": "2026-12-09T03:38",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "VENDA",
@@ -27294,6 +27261,33 @@
    "cerebro": "GPT-OSS 120B",
    "preco": 57.7,
    "quando": "2026-12-21T14:19",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 44703.48,
+   "quando": "2026-12-21T14:44",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1472.53,
+   "quando": "2026-12-21T14:44",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 57.39,
+   "quando": "2026-12-21T14:46",
    "resultado": null
   }
  ],
