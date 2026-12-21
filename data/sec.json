@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T18:08",
+ "gerado": "2026-12-21T22:01",
  "documentos": [
   {
    "ticker": "AAPL",
@@ -42,6 +42,14 @@
    "descricao": "FORM 4"
   },
   {
+   "ticker": "META",
+   "form": "144",
+   "dia": "2026-12-21",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001352/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
    "ticker": "GOOGL",
    "form": "4",
    "dia": "2026-12-17",
@@ -56,6 +64,30 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/xslF345X06/ownership.xml",
    "descricao": "4"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-21",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000192109426001356/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-21",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000192109426001355/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-21",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000195917326008952/xsl144X01/primary_doc.xml",
+   "descricao": ""
   },
   {
    "ticker": "AVGO",
