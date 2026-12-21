@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-21T06:38",
- "segundos": 101,
+ "gerado": "2026-12-21T07:08",
+ "segundos": 99,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 7
+   "usados_hoje": 8
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 35
+   "usados_hoje": 37
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 30
+   "usados_hoje": 32
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 22
+   "usados_hoje": 23
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 45984.78,
-     "stop_pct": 3.47,
-     "alvo_pct": 10.41,
-     "var_24h_pct": -1.23,
-     "var_7d_pct": -2.86,
+     "preco": 45841.03,
+     "stop_pct": 3.48,
+     "alvo_pct": 10.44,
+     "var_24h_pct": -1.54,
+     "var_7d_pct": -3.16,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.63,
+     "chance_alvo_compra": 0.14,
+     "chance_stop_compra": 0.6,
      "chance_alvo_venda": 0.13,
      "chance_stop_venda": 0.64,
-     "valor_esperado_compra": -0.04,
+     "valor_esperado_compra": 0.07,
      "valor_esperado_venda": -0.04,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Jake Paul, YouTuber que virou boxeador, vende bitcoin por US$ 82 mil em meio a temores de queda de criptografia",
-      "Jake Paul, YouTuber que virou boxeador, vende bitcoin por US$ 82 mil em meio a temores de queda de criptografia (BTC-USD)",
-      "3 grandes eventos que podem movimentar o preço do Bitcoin nesta semana de Natal",
-      "US$ 9,8 bilhões em opções de Bitcoin expiram na sexta-feira Deribit, com 98% precisando de uma alta"
+      "Ethereum pode continuar vencendo o Bitcoin, afirma Van De Poppe – UNI é seu comércio “direto”",
+      "Adam Back acredita que Satoshi Nakamoto movimentará seus 1,1 milhão de Bitcoins",
+      "Ethereum pode continuar vencendo o Bitcoin, afirma Van De Poppe – UNI é seu comércio “direto”",
+      "Satoshi movimentará Bitcoin de US$ 50 bilhões antes dos ataques quânticos?"
      ],
      "medo_ganancia": 14.0,
      "historico_desta_moeda": [
@@ -93,29 +93,38 @@
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "O valor esperado é negativo e o histórico recente mostra que as vendas não estão funcionando para esta moeda.",
-     "cerebro": "Qwen 27B",
-     "quando": "2026-12-21T06:38",
-     "ev_escolhido": 0
+     "decisao": "VENDA",
+     "confianca": 3,
+     "motivo": "Tendência de queda e histórico positivo de venda",
+     "cerebro": "GPT-OSS 20B",
+     "quando": "2026-12-21T07:07",
+     "ev_escolhido": -0.04,
+     "comite": {
+      "aprova": false,
+      "motivo": "Tendência indica venda, mas valor esperado de venda negativo",
+      "cerebro": "GPT-OSS 120B"
+     },
+     "vetado": true
     },
     {
      "moeda": "ETH",
-     "preco": 1524.02,
-     "stop_pct": 4.51,
-     "alvo_pct": 13.53,
-     "var_24h_pct": -1.74,
-     "var_7d_pct": 2.53,
+     "preco": 1517.77,
+     "stop_pct": 4.53,
+     "alvo_pct": 13.59,
+     "var_24h_pct": -2.14,
+     "var_7d_pct": 2.11,
      "tendencia_4h": 0.0,
-     "chance_alvo_compra": 0.09,
-     "chance_stop_compra": 0.55,
-     "chance_alvo_venda": 0.08,
-     "chance_stop_venda": 0.55,
-     "valor_esperado_compra": 0.04,
-     "valor_esperado_venda": 0.02,
-     "financiamento_pct": 0.0079,
-     "noticias": [],
+     "chance_alvo_compra": 0.11,
+     "chance_stop_compra": 0.53,
+     "chance_alvo_venda": 0.07,
+     "chance_stop_venda": 0.58,
+     "valor_esperado_compra": 0.11,
+     "valor_esperado_venda": -0.05,
+     "financiamento_pct": 0.0059,
+     "noticias": [
+      "Ethereum pode continuar vencendo o Bitcoin, afirma Van De Poppe – UNI é seu comércio “direto”",
+      "Ethereum pode continuar vencendo o Bitcoin, afirma Van De Poppe – UNI é seu comércio “direto”"
+     ],
      "medo_ganancia": 14.0,
      "historico_desta_moeda": [
       {
@@ -152,26 +161,26 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "Sem tendência definida e valor esperado baixo, não há vantagem clara para operar.",
+     "motivo": "Tendência neutra e valor esperado fraco impedem entrada segura.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-21T06:37",
+     "quando": "2026-12-21T07:07",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 59.4,
-     "stop_pct": 4.11,
-     "alvo_pct": 12.34,
-     "var_24h_pct": -0.52,
-     "var_7d_pct": 2.71,
+     "preco": 59.2,
+     "stop_pct": 4.13,
+     "alvo_pct": 12.39,
+     "var_24h_pct": -0.85,
+     "var_7d_pct": 2.37,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.11,
-     "chance_stop_compra": 0.62,
-     "chance_alvo_venda": 0.11,
+     "chance_alvo_compra": 0.13,
+     "chance_stop_compra": 0.6,
+     "chance_alvo_venda": 0.08,
      "chance_stop_venda": 0.6,
-     "valor_esperado_compra": -0.05,
-     "valor_esperado_venda": 0.02,
-     "financiamento_pct": 0.0092,
+     "valor_esperado_compra": 0.03,
+     "valor_esperado_venda": -0.05,
+     "financiamento_pct": 0.0097,
      "noticias": [],
      "medo_ganancia": 14.0,
      "historico_desta_moeda": [
@@ -208,10 +217,10 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Tendência negativa, risco alto e retorno esperado baixo",
-     "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-21T06:38",
+     "confianca": 2,
+     "motivo": "A tendência aponta para baixo, mas o valor esperado da venda é negativo e o histórico recente de vendas foi inconsistente, indicando falta de vantagem clara.",
+     "cerebro": "Qwen 27B",
+     "quando": "2026-12-21T07:08",
      "ev_escolhido": 0
     }
    ]
@@ -254,33 +263,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GLM 5.3",
-   "preco": 60.0,
-   "quando": "2026-12-08T21:20",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 765.39,
-   "quando": "2026-12-08T21:20",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 47490.14,
-   "quando": "2026-12-08T21:50",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "FORA",
@@ -27279,6 +27261,33 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 59.4,
    "quando": "2026-12-21T06:38",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 45841.03,
+   "quando": "2026-12-21T07:07",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1517.77,
+   "quando": "2026-12-21T07:07",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "Qwen 27B",
+   "preco": 59.2,
+   "quando": "2026-12-21T07:08",
    "resultado": null
   }
  ],
