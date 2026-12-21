@@ -3632,7 +3632,7 @@
   "em": "2026-12-21T00:28"
  },
  "ultima_4h": 1797854400000,
- "ultimo_minuto": 1797862260000,
+ "ultimo_minuto": 1797865020000,
  "hist": [
   {
    "quando": "2026-11-26T03:14",
@@ -15831,6 +15831,12 @@
    "valor": 66.62,
    "foguete": 16.62,
    "exposicao": 21.43
+  },
+  {
+   "quando": "2026-12-21T14:57",
+   "valor": 66.65,
+   "foguete": 16.65,
+   "exposicao": 21.4
   }
  ],
  "filtros": {
