@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T08:08",
+ "gerado": "2026-12-21T14:14",
  "documentos": [
   {
    "ticker": "AAPL",
@@ -103,6 +103,14 @@
    "dia": "2026-12-17",
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
    "link": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+   "descricao": "8-K"
+  },
+  {
+   "ticker": "MSTR",
+   "form": "8-K",
+   "dia": "2026-12-21",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
    "descricao": "8-K"
   },
   {
