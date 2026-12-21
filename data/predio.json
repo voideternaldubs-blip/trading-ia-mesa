@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-21T15:32",
- "segundos": 100,
+ "gerado": "2026-12-21T15:50",
+ "segundos": 254,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 33
+   "usados_hoje": 35
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 96
+   "usados_hoje": 101
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 85
+   "usados_hoje": 90
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 56
+   "usados_hoje": 59
   }
  },
  "andares": {
@@ -40,24 +40,23 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 44979.04,
-     "stop_pct": 3.44,
-     "alvo_pct": 10.32,
-     "var_24h_pct": -3.03,
-     "var_7d_pct": -4.3,
+     "preco": 45184.11,
+     "stop_pct": 3.43,
+     "alvo_pct": 10.28,
+     "var_24h_pct": -2.58,
+     "var_7d_pct": -3.87,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
+     "chance_alvo_compra": 0.14,
      "chance_stop_compra": 0.63,
-     "chance_alvo_venda": 0.14,
-     "chance_stop_venda": 0.61,
-     "valor_esperado_compra": -0.03,
-     "valor_esperado_venda": 0.08,
+     "chance_alvo_venda": 0.12,
+     "chance_stop_venda": 0.62,
+     "valor_esperado_compra": -0.01,
+     "valor_esperado_venda": -0.03,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Coinbase afirma que 92% de suas participações em Bitcoin agora são resistentes quânticas",
       "Estratégia continua comprando Bitcoin até o final do ano",
-      "Preço do Bitcoin (BTC) hoje | Citações e notícias",
-      "Bitcoin craterou quase 50% em 2026. Aqui estão os principais ventos contrários que ele enfrenta em 2027",
-      "AI Rally eleva o dólar, enquanto o Bitcoin forma um triângulo de baixa em US$ 45 mil"
+      "Preço do Bitcoin (BTC) hoje | Citações e notícias"
      ],
      "medo_ganancia": 14.0,
      "historico_desta_moeda": [
@@ -93,33 +92,28 @@
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "VENDA",
-     "confianca": 3,
-     "motivo": "Tendência negativa e expectativa positiva de lucro, mas risco moderado",
-     "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-21T15:30",
-     "ev_escolhido": 0.08,
-     "comite": {
-      "aprova": true,
-      "motivo": "Tendência 4h negativa e valor esperado de venda positivo, confirma a decisão",
-      "cerebro": "GPT-OSS 120B"
-     }
+     "decisao": "FORA",
+     "confianca": 2,
+     "motivo": "Tendência de baixa e valor esperado negativo, sem vantagem clara",
+     "cerebro": "GPT-OSS 120B",
+     "quando": "2026-12-21T15:50",
+     "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1475.62,
-     "stop_pct": 4.41,
-     "alvo_pct": 13.23,
-     "var_24h_pct": -3.8,
-     "var_7d_pct": 1.14,
+     "preco": 1479.79,
+     "stop_pct": 4.4,
+     "alvo_pct": 13.19,
+     "var_24h_pct": -3.53,
+     "var_7d_pct": 1.43,
      "tendencia_4h": 0.0,
-     "chance_alvo_compra": 0.08,
-     "chance_stop_compra": 0.6,
-     "chance_alvo_venda": 0.09,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": -0.1,
-     "valor_esperado_venda": -0.02,
-     "financiamento_pct": 0.0097,
+     "chance_alvo_compra": 0.11,
+     "chance_stop_compra": 0.56,
+     "chance_alvo_venda": 0.07,
+     "chance_stop_venda": 0.6,
+     "valor_esperado_compra": 0.1,
+     "valor_esperado_venda": -0.1,
+     "financiamento_pct": 0.01,
      "noticias": [
       "Bitmine de Tom Lee atinge 5% da meta de fornecimento de Ethereum após 17 meses de compras incansáveis",
       "Bitmine de Tom Lee atinge 5% do fornecimento de Ethereum com a última compra de ETH",
@@ -161,25 +155,25 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "Sem tendência definida e valor esperado negativo, o risco não compensa a entrada.",
+     "motivo": "Sem tendência definida e valor esperado neutro, não há vantagem clara para operar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-21T15:30",
+     "quando": "2026-12-21T15:46",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 57.55,
-     "stop_pct": 4.0,
-     "alvo_pct": 11.99,
-     "var_24h_pct": -4.08,
-     "var_7d_pct": -0.12,
+     "preco": 57.71,
+     "stop_pct": 3.99,
+     "alvo_pct": 11.96,
+     "var_24h_pct": -3.82,
+     "var_7d_pct": 0.16,
      "tendencia_4h": -0.67,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.63,
-     "chance_alvo_venda": 0.11,
-     "chance_stop_venda": 0.63,
-     "valor_esperado_compra": -0.04,
-     "valor_esperado_venda": -0.03,
+     "chance_alvo_compra": 0.12,
+     "chance_stop_compra": 0.64,
+     "chance_alvo_venda": 0.13,
+     "chance_stop_venda": 0.62,
+     "valor_esperado_compra": -0.02,
+     "valor_esperado_venda": -0.01,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 14.0,
@@ -218,13 +212,13 @@
      "simbolo": "SOLUSDT",
      "decisao": "VENDA",
      "confianca": 3,
-     "motivo": "Tendência negativa indica venda",
+     "motivo": "Tendência negativa indica queda, então vender",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-21T15:32",
-     "ev_escolhido": -0.03,
+     "quando": "2026-12-21T15:48",
+     "ev_escolhido": -0.01,
      "comite": {
       "aprova": true,
-      "motivo": "Tendência e valor esperado negativos confirmam a venda",
+      "motivo": "Tendência negativa e valor esperado de venda superior ao de compra apoiam a venda",
       "cerebro": "GPT-OSS 120B"
      }
     }
@@ -234,7 +228,6 @@
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
    "ranking": [
-    "BTCUSDT",
     "SOLUSDT"
    ]
   },
@@ -271,33 +264,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 1418.56,
-   "quando": "2026-12-09T04:20",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 59.52,
-   "quando": "2026-12-09T04:22",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 47549.95,
-   "quando": "2026-12-09T04:50",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "FORA",
@@ -27296,6 +27262,33 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 57.55,
    "quando": "2026-12-21T15:32",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "GPT-OSS 120B",
+   "preco": 45184.11,
+   "quando": "2026-12-21T15:50",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1479.79,
+   "quando": "2026-12-21T15:46",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "VENDA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 57.71,
+   "quando": "2026-12-21T15:48",
    "resultado": null
   }
  ],
