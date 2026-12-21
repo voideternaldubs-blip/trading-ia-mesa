@@ -1,11 +1,11 @@
 {
- "gerado": "2026-12-21T17:16",
+ "gerado": "2026-12-21T18:08",
  "tudo_ok": false,
  "checks": [
   {
    "agente": "ARANHA",
    "ok": true,
-   "ultima_vez": "2026-12-21T17:13",
+   "ultima_vez": "2026-12-21T18:00",
    "horas": 0.1,
    "esperado": "a cada 3h",
    "o_que_faz": "coleta e explica notícias do mundo"
@@ -14,7 +14,7 @@
    "agente": "TENDÊNCIA CRIPTO",
    "ok": false,
    "ultima_vez": "2026-12-21T08:05",
-   "horas": 9.2,
+   "horas": 10.1,
    "esperado": "a cada 6h",
    "o_que_faz": "robô de futuros cripto"
   },
@@ -22,26 +22,26 @@
    "agente": "AÇÕES",
    "ok": false,
    "ultima_vez": "2026-12-15T21:00",
-   "horas": 140.3,
+   "horas": 141.1,
    "esperado": "a cada 80h",
    "o_que_faz": "robô de ETFs + Alpaca (dias úteis)"
   },
   {
    "agente": "CALENDÁRIO",
    "ok": true,
-   "ultima_vez": "2026-12-21T17:16",
+   "ultima_vez": "2026-12-21T18:07",
    "horas": 0.0,
    "esperado": "a cada 3h",
    "o_que_faz": "agenda do Fed, inflação e balanços"
   },
   {
    "agente": "SEC",
-   "ok": false,
-   "ultima_vez": "2026-12-21T14:14",
-   "horas": 3.0,
+   "ok": true,
+   "ultima_vez": "2026-12-21T18:08",
+   "horas": 0.0,
    "esperado": "a cada 3h",
    "o_que_faz": "documentos oficiais e compras de diretores"
   }
  ],
- "resumo": "ATENÇÃO: TENDÊNCIA CRIPTO, AÇÕES, SEC atrasado(s)."
+ "resumo": "ATENÇÃO: TENDÊNCIA CRIPTO, AÇÕES atrasado(s)."
 }
