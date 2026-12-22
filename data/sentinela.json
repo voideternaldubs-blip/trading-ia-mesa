@@ -1,11 +1,11 @@
 {
- "gerado": "2026-12-22T11:43",
+ "gerado": "2026-12-22T12:29",
  "tudo_ok": false,
  "checks": [
   {
    "agente": "ARANHA",
    "ok": true,
-   "ultima_vez": "2026-12-22T11:40",
+   "ultima_vez": "2026-12-22T12:26",
    "horas": 0.1,
    "esperado": "a cada 3h",
    "o_que_faz": "coleta e explica notícias do mundo"
@@ -14,7 +14,7 @@
    "agente": "TENDÊNCIA CRIPTO",
    "ok": false,
    "ultima_vez": "2026-12-22T04:02",
-   "horas": 7.7,
+   "horas": 8.5,
    "esperado": "a cada 6h",
    "o_que_faz": "robô de futuros cripto"
   },
@@ -22,14 +22,14 @@
    "agente": "AÇÕES",
    "ok": false,
    "ultima_vez": "2026-12-15T21:00",
-   "horas": 158.7,
+   "horas": 159.5,
    "esperado": "a cada 80h",
    "o_que_faz": "robô de ETFs + Alpaca (dias úteis)"
   },
   {
    "agente": "CALENDÁRIO",
    "ok": true,
-   "ultima_vez": "2026-12-22T11:43",
+   "ultima_vez": "2026-12-22T12:29",
    "horas": 0.0,
    "esperado": "a cada 3h",
    "o_que_faz": "agenda do Fed, inflação e balanços"
@@ -38,7 +38,7 @@
    "agente": "SEC",
    "ok": true,
    "ultima_vez": "2026-12-22T10:11",
-   "horas": 1.5,
+   "horas": 2.3,
    "esperado": "a cada 3h",
    "o_que_faz": "documentos oficiais e compras de diretores"
   }
