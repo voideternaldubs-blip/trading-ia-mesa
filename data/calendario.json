@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T23:56",
+ "gerado": "2026-12-23T00:42",
  "eventos": [
   {
    "quando": "2026-12-22T10:00",
@@ -39,6 +39,9 @@
   }
  ],
  "balancos": [],
- "hoje_alto_impacto": [],
- "aviso": "Sem evento de alto impacto hoje."
+ "hoje_alto_impacto": [
+  "Inflação PCE (a preferida do Fed)",
+  "PIB"
+ ],
+ "aviso": "Hoje tem Inflação PCE (a preferida do Fed), PIB: dia de mercado nervoso."
 }
