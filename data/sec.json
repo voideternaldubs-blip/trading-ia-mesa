@@ -1,6 +1,14 @@
 {
- "gerado": "2026-12-23T20:05",
+ "gerado": "2026-12-24T02:12",
  "documentos": [
+  {
+   "ticker": "AAPL",
+   "form": "4",
+   "dia": "2026-12-23",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml",
+   "descricao": "FORM 4"
+  },
   {
    "ticker": "AAPL",
    "form": "144",
@@ -11,10 +19,66 @@
   },
   {
    "ticker": "META",
+   "form": "4",
+   "dia": "2026-12-23",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/xslF345X06/ownership.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "META",
    "form": "144",
    "dia": "2026-12-21",
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001352/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AVGO",
+   "form": "4",
+   "dia": "2026-12-23",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/xslF345X06/wk-form4_1798070586.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "4",
+   "dia": "2026-12-23",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/xslF345X06/wk-form4_1798068837.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "4",
+   "dia": "2026-12-23",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000160842526000004/xslF345X06/wk-form4_1798068457.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "4",
+   "dia": "2026-12-23",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000100/xslF345X06/wk-form4_1798068148.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-23",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000192109426001368/xsl144X01/primary_doc.xml",
+   "descricao": ""
+  },
+  {
+   "ticker": "AVGO",
+   "form": "144",
+   "dia": "2026-12-23",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000192109426001367/xsl144X01/primary_doc.xml",
    "descricao": ""
   },
   {
@@ -48,6 +112,14 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml",
    "descricao": "FORM 4"
+  },
+  {
+   "ticker": "MU",
+   "form": "4",
+   "dia": "2026-12-23",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/xslF345X06/primarydocument.xml",
+   "descricao": "PRIMARY DOCUMENT"
   },
   {
    "ticker": "MSTR",
