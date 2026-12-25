@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T16:03",
+ "gerado": "2026-12-25T16:10",
  "fim": "2026-11-30",
  "dias_restantes": -25,
  "robos": [
@@ -28,8 +28,8 @@
   {
    "robo": "Tendência cripto",
    "inicial": 100.0,
-   "atual": 105.88,
-   "retorno_pct": 5.88,
+   "atual": 106.11,
+   "retorno_pct": 6.11,
    "operacoes": 0,
    "acerto_pct": null,
    "ganho_medio": null,
