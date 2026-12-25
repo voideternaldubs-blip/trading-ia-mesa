@@ -32,3 +32,6 @@
 - COMPRA TSLL 28.38 USD (alta de 20 dias +3.3%)
 - VENDE LABU 27.71 USD (alta de 20 dias -0.6%)
 
+## 2026-12-25 19:13 | rotação de ações: 85.08 USD (-14.9%) | TSLL
+
+
