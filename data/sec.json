@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T20:01",
+ "gerado": "2026-12-26T02:13",
  "documentos": [
   {
    "ticker": "AAPL",
@@ -24,14 +24,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/xslF345X06/ownership.xml",
    "descricao": "FORM 4"
-  },
-  {
-   "ticker": "META",
-   "form": "144",
-   "dia": "2026-12-21",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001352/xsl144X01/primary_doc.xml",
-   "descricao": ""
   },
   {
    "ticker": "AVGO",
@@ -82,38 +74,6 @@
    "descricao": ""
   },
   {
-   "ticker": "AVGO",
-   "form": "144",
-   "dia": "2026-12-21",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000192109426001356/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "AVGO",
-   "form": "144",
-   "dia": "2026-12-21",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000192109426001355/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "AVGO",
-   "form": "144",
-   "dia": "2026-12-21",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000195917326008952/xsl144X01/primary_doc.xml",
-   "descricao": ""
-  },
-  {
-   "ticker": "PLTR",
-   "form": "4",
-   "dia": "2026-12-21",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml",
-   "descricao": "FORM 4"
-  },
-  {
    "ticker": "MU",
    "form": "4",
    "dia": "2026-12-23",
@@ -144,14 +104,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506818/xslF345X06/ownership.xml",
    "descricao": "4"
-  },
-  {
-   "ticker": "MSTR",
-   "form": "8-K",
-   "dia": "2026-12-21",
-   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
-   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
-   "descricao": "8-K"
   }
  ],
  "compras_de_diretores": []
