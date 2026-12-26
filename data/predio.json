@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-26T19:20",
- "segundos": 100,
+ "gerado": "2026-12-26T19:37",
+ "segundos": 66,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 166
+   "usados_hoje": 167
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 141
+   "usados_hoje": 142
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 87
+   "usados_hoje": 88
   }
  },
  "andares": {
@@ -40,19 +40,19 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49484.07,
+     "preco": 49460.23,
      "stop_pct": 3.9,
      "alvo_pct": 11.71,
-     "var_24h_pct": 0.04,
-     "var_7d_pct": 5.45,
+     "var_24h_pct": -0.0,
+     "var_7d_pct": 5.4,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.1,
-     "chance_stop_compra": 0.64,
-     "chance_alvo_venda": 0.11,
-     "chance_stop_venda": 0.6,
-     "valor_esperado_compra": -0.09,
-     "valor_esperado_venda": 0.0,
-     "financiamento_pct": 0.0029,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.6,
+     "chance_alvo_venda": 0.1,
+     "chance_stop_venda": 0.56,
+     "valor_esperado_compra": 0.06,
+     "valor_esperado_venda": 0.08,
+     "financiamento_pct": 0.0027,
      "noticias": [
       "Bitcoin Bull Michael Saylor diz que as pessoas falham não por causa de más ideias, mas porque perseguem as “boas” em vez de fazer isso",
       "A reputação do 'Santa Rally' do Bitcoin é principalmente um mito, conclui uma revisão de 11 anos",
@@ -95,26 +95,26 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Trend positivo, mas valor esperado negativo, então não entra",
+     "motivo": "Sem sinal de tendência forte",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-26T19:19",
+     "quando": "2026-12-26T19:36",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1580.41,
+     "preco": 1579.81,
      "stop_pct": 4.03,
      "alvo_pct": 12.1,
-     "var_24h_pct": 0.21,
-     "var_7d_pct": 2.36,
+     "var_24h_pct": 0.18,
+     "var_7d_pct": 2.32,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.6,
-     "chance_alvo_venda": 0.12,
-     "chance_stop_venda": 0.56,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": 0.11,
-     "financiamento_pct": 0.0085,
+     "chance_alvo_compra": 0.13,
+     "chance_stop_compra": 0.62,
+     "chance_alvo_venda": 0.11,
+     "chance_stop_venda": 0.61,
+     "valor_esperado_compra": -0.03,
+     "valor_esperado_venda": -0.0,
+     "financiamento_pct": 0.0073,
      "noticias": [
       "Operadora Lido Launchnodes sairá dos validadores Ethereum após violação de segurança"
      ],
@@ -154,26 +154,26 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "A tendência está neutra e o valor esperado da venda é baixo demais para justificar o risco.",
+     "motivo": "A tendência é fraca e o valor esperado é negativo, sem vantagem clara para operar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-26T19:19",
+     "quando": "2026-12-26T19:36",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 60.24,
+     "preco": 60.23,
      "stop_pct": 3.83,
      "alvo_pct": 11.5,
-     "var_24h_pct": -1.26,
-     "var_7d_pct": 0.6,
+     "var_24h_pct": -1.28,
+     "var_7d_pct": 0.58,
      "tendencia_4h": -0.33,
      "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.65,
-     "chance_alvo_venda": 0.13,
+     "chance_stop_compra": 0.68,
+     "chance_alvo_venda": 0.14,
      "chance_stop_venda": 0.61,
-     "valor_esperado_compra": -0.05,
-     "valor_esperado_venda": 0.04,
-     "financiamento_pct": -0.0012,
+     "valor_esperado_compra": -0.1,
+     "valor_esperado_venda": 0.08,
+     "financiamento_pct": -0.0015,
      "noticias": [],
      "medo_ganancia": 15.0,
      "historico_desta_moeda": [
@@ -209,26 +209,19 @@
       }
      ],
      "simbolo": "SOLUSDT",
-     "decisao": "VENDA",
-     "confianca": 3,
-     "motivo": "Tendência negativa indica venda",
-     "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-26T19:20",
-     "ev_escolhido": 0.04,
-     "comite": {
-      "aprova": true,
-      "motivo": "Tendência e valor esperado confirmam venda",
-      "cerebro": "GPT-OSS 120B"
-     }
+     "decisao": "FORA",
+     "confianca": 1,
+     "motivo": "",
+     "cerebro": "GLM 5.3",
+     "quando": "2026-12-26T19:37",
+     "ev_escolhido": 0
     }
    ]
   },
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": [
-    "SOLUSDT"
-   ]
+   "ranking": []
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -263,33 +256,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 4,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 1472.92,
-   "quando": "2026-12-14T04:05",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 57.73,
-   "quando": "2026-12-14T04:03",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 47203.66,
-   "quando": "2026-12-14T04:33",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "FORA",
@@ -27288,6 +27254,33 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 60.24,
    "quando": "2026-12-26T19:20",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 49460.23,
+   "quando": "2026-12-26T19:36",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1579.81,
+   "quando": "2026-12-26T19:36",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 60.23,
+   "quando": "2026-12-26T19:37",
    "resultado": null
   }
  ],
