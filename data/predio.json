@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-27T20:09",
- "segundos": 49,
+ "gerado": "2026-12-27T20:40",
+ "segundos": 79,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 52
+   "usados_hoje": 53
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 24
+   "usados_hoje": 25
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 50077.51,
+     "preco": 50200.81,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.48,
-     "var_7d_pct": 7.83,
+     "var_24h_pct": 1.73,
+     "var_7d_pct": 8.09,
      "tendencia_4h": 0.33,
      "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.71,
-     "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.66,
-     "valor_esperado_compra": -0.06,
-     "valor_esperado_venda": 0.0,
-     "financiamento_pct": 0.0091,
+     "chance_stop_compra": 0.69,
+     "chance_alvo_venda": 0.16,
+     "chance_stop_venda": 0.72,
+     "valor_esperado_compra": -0.0,
+     "valor_esperado_venda": -0.12,
+     "financiamento_pct": 0.0089,
      "noticias": [
-      "Analistas de mercado observam a força do Bitcoin nos anos pós-eleitorais",
-      "A fila de Bitcoin supera 176.000 transações, mas a estimativa de taxa de prioridade é de apenas 18 centavos",
-      "Dívida nacional dos EUA se aproxima de US$ 41 trilhões e empréstimos chegam a US$ 8 bilhões por dia",
-      "ETFs de Bitcoin recuperam US$ 282 milhões na véspera de Natal enquanto o fundo da Zcash leva a coroa"
+      "5 Altcoins que poderiam proporcionar ganhos significativos apesar do domínio do Bitcoin no mercado",
+      "Bitcoin salta 7% em uma hora para US$ 50.127, relata o analista Maartunn",
+      "Nove grandes altcoins se recuperaram durante a semana de Natal, mas o Bitcoin venceu sete delas",
+      "Analistas de mercado observam a força do Bitcoin nos anos pós-eleitorais"
      ],
      "medo_ganancia": 16.0,
      "historico_desta_moeda": [
@@ -94,26 +94,26 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "A tendência é neutra e o valor esperado da compra é negativo, indicando falta de vantagem estatística clara.",
+     "confianca": 5,
+     "motivo": "Tendência neutra e valor esperado negativo indicam falta de vantagem clara.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-27T20:09",
+     "quando": "2026-12-27T20:39",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1605.07,
+     "preco": 1606.52,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.62,
-     "var_7d_pct": 4.12,
+     "var_24h_pct": 1.71,
+     "var_7d_pct": 4.21,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.23,
-     "chance_stop_compra": 0.68,
-     "chance_alvo_venda": 0.14,
-     "chance_stop_venda": 0.73,
-     "valor_esperado_compra": 0.1,
-     "valor_esperado_venda": -0.17,
+     "chance_alvo_compra": 0.22,
+     "chance_stop_compra": 0.69,
+     "chance_alvo_venda": 0.21,
+     "chance_stop_venda": 0.69,
+     "valor_esperado_compra": 0.06,
+     "valor_esperado_venda": 0.06,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 16.0,
@@ -151,10 +151,10 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "confianca": 4,
+     "motivo": "Valor esperado perto de zero nos dois lados e chance de stop muito maior que de alvo, sem tendência forte o bastante para entrar.",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-27T20:09",
+     "quando": "2026-12-27T20:40",
      "ev_escolhido": 0
     }
    ]
@@ -197,24 +197,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 57.03,
-   "quando": "2026-12-14T19:12",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 686.74,
-   "quando": "2026-12-14T19:12",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -27213,6 +27195,24 @@
    "cerebro": "GLM 5.3",
    "preco": 1605.07,
    "quando": "2026-12-27T20:09",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 50200.81,
+   "quando": "2026-12-27T20:39",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GLM 5.3",
+   "preco": 1606.52,
+   "quando": "2026-12-27T20:40",
    "resultado": null
   }
  ],
