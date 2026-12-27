@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-27T17:32",
- "segundos": 70,
+ "gerado": "2026-12-27T17:48",
+ "segundos": 30,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 45
+   "usados_hoje": 46
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 17
+   "usados_hoje": 18
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49908.86,
+     "preco": 49964.55,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 0.82,
-     "var_7d_pct": 6.48,
+     "var_24h_pct": 0.93,
+     "var_7d_pct": 6.6,
      "tendencia_4h": 0.33,
      "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.69,
-     "chance_alvo_venda": 0.14,
-     "chance_stop_venda": 0.73,
-     "valor_esperado_compra": -0.02,
-     "valor_esperado_venda": -0.18,
+     "chance_stop_compra": 0.66,
+     "chance_alvo_venda": 0.18,
+     "chance_stop_venda": 0.67,
+     "valor_esperado_compra": 0.05,
+     "valor_esperado_venda": 0.0,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Ex-executivo da Mercedes vê Bitcoin de US$ 200.000 e XRP de US$ 3 em recuperação criptográfica de seis meses",
       "De US$ 10 mil a US$ 1,33 milhão: as previsões mais loucas de preço do Bitcoin para 2026",
       "$Bitcoin (BTC.CC)$ Esteja pronto para isso amanhã.. enorme penhasco agora!",
-      "Reserva Estratégica de Bitcoin dos EUA provoca choque no mercado",
-      "O mercado em baixa mais longo da história do Bitcoin."
+      "Reserva Estratégica de Bitcoin dos EUA provoca choque no mercado"
      ],
      "medo_ganancia": 16.0,
      "historico_desta_moeda": [
@@ -95,25 +95,25 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "Tendência neutra e valor esperado negativo para ambos os lados, sem vantagem clara.",
+     "motivo": "A tendência é neutra e o valor esperado é baixo, sem vantagem clara para entrar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-27T17:31",
+     "quando": "2026-12-27T17:47",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1597.56,
+     "preco": 1598.61,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.04,
-     "var_7d_pct": 2.72,
+     "var_24h_pct": 1.11,
+     "var_7d_pct": 2.79,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.21,
-     "chance_stop_compra": 0.71,
-     "chance_alvo_venda": 0.2,
-     "chance_stop_venda": 0.68,
-     "valor_esperado_compra": -0.0,
-     "valor_esperado_venda": 0.06,
+     "chance_alvo_compra": 0.18,
+     "chance_stop_compra": 0.72,
+     "chance_alvo_venda": 0.18,
+     "chance_stop_venda": 0.69,
+     "valor_esperado_compra": -0.07,
+     "valor_esperado_venda": 0.0,
      "financiamento_pct": 0.01,
      "noticias": [
       "Bitmine acabou de comprar Ethereum. É por isso que não estou comprando Bitmine."
@@ -153,10 +153,10 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "confianca": 3,
+     "motivo": "Sem vantagem clara: valor esperado perto de zero nos dois lados e chance de parada acima de 70% em qualquer direção.",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-27T17:32",
+     "quando": "2026-12-27T17:48",
      "ev_escolhido": 0
     }
    ]
@@ -199,24 +199,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 46553.81,
-   "quando": "2026-12-14T18:18",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 1439.64,
-   "quando": "2026-12-14T18:19",
-   "resultado": null
-  },
   {
    "simbolo": "SOLUSDT",
    "decisao": "FORA",
@@ -27215,6 +27197,24 @@
    "cerebro": "GLM 5.3",
    "preco": 1597.56,
    "quando": "2026-12-27T17:32",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 49964.55,
+   "quando": "2026-12-27T17:47",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GLM 5.3",
+   "preco": 1598.61,
+   "quando": "2026-12-27T17:48",
    "resultado": null
   }
  ],
