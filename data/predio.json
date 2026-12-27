@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-27T09:42",
+ "gerado": "2026-12-27T10:12",
  "segundos": 10,
  "cerebros": {
   "GPT-OSS 120B": {
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 26
+   "usados_hoje": 27
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 26
+   "usados_hoje": 27
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49772.77,
+     "preco": 49640.72,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 0.99,
-     "var_7d_pct": 7.03,
+     "var_24h_pct": 0.73,
+     "var_7d_pct": 6.74,
      "tendencia_4h": 0.33,
      "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.68,
-     "chance_alvo_venda": 0.18,
-     "chance_stop_venda": 0.65,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": 0.06,
-     "financiamento_pct": 0.0002,
+     "chance_stop_compra": 0.65,
+     "chance_alvo_venda": 0.15,
+     "chance_stop_venda": 0.7,
+     "valor_esperado_compra": 0.05,
+     "valor_esperado_venda": -0.09,
+     "financiamento_pct": 0.0023,
      "noticias": [
+      "Votação Starknet L1 atinge 91% de apoio para pagamento de mineradores de Bitcoin em STRK",
+      "Bitcoin se mantém perto de US$ 50.000 enquanto PIEVERSE salta 13%",
       "Mercado baixista do Bitcoin dura 425 dias, o mais longo já registrado",
-      "A base de custo on-chain do Bitcoin atinge o mínimo de US$ 49.528 em 363 dias, apesar da recuperação de preços",
-      "As moedas de privacidade tiveram seu momento em 2026, quando o Bitcoin afundou – mas será que todo o setor venceu?",
-      "Relação preço/lucro da Bitcoin Treasury Corporation – TRADEGATE:D2R"
+      "A base de custo on-chain do Bitcoin atinge o mínimo de US$ 49.528 em 363 dias, apesar da recuperação de preços"
      ],
      "medo_ganancia": 16.0,
      "historico_desta_moeda": [
@@ -94,27 +94,27 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara, melhor ficar fora.",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-27T09:42",
+     "quando": "2026-12-27T10:12",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1597.09,
-     "stop_pct": 3.07,
-     "alvo_pct": 9.22,
-     "var_24h_pct": 1.46,
-     "var_7d_pct": 2.88,
+     "preco": 1591.15,
+     "stop_pct": 3.08,
+     "alvo_pct": 9.25,
+     "var_24h_pct": 1.09,
+     "var_7d_pct": 2.5,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.19,
-     "chance_stop_compra": 0.7,
+     "chance_alvo_compra": 0.21,
+     "chance_stop_compra": 0.69,
      "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.71,
-     "valor_esperado_compra": -0.04,
-     "valor_esperado_venda": -0.08,
-     "financiamento_pct": 0.0078,
+     "chance_stop_venda": 0.7,
+     "valor_esperado_compra": 0.05,
+     "valor_esperado_venda": -0.04,
+     "financiamento_pct": 0.0098,
      "noticias": [
       "Bitmine acabou de comprar Ethereum. É por isso que não estou comprando Bitmine."
      ],
@@ -153,10 +153,10 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 5,
-     "motivo": "Tendência neutra e valor esperado negativo para ambos os lados, sem vantagem clara.",
+     "confianca": 2,
+     "motivo": "Tendência neutra e valor esperado fraco não justificam o risco.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-27T09:42",
+     "quando": "2026-12-27T10:12",
      "ev_escolhido": 0
     }
    ]
@@ -174,10 +174,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 319,
+   "vereditos": 320,
    "acertos": 144,
-   "soma_pct": -239.39,
-   "acerto_pct": 45.1
+   "soma_pct": -240.18,
+   "acerto_pct": 45.0
   },
   "Qwen 27B": {
    "vereditos": 30,
@@ -199,24 +199,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 46778.73,
-   "quando": "2026-12-14T14:46",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 1456.55,
-   "quando": "2026-12-14T14:46",
-   "resultado": null
-  },
   {
    "simbolo": "SOLUSDT",
    "decisao": "FORA",
@@ -25802,7 +25784,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 59.83,
    "quando": "2026-12-26T09:54",
-   "resultado": null
+   "resultado": -0.79
   },
   {
    "simbolo": "BTCUSDT",
@@ -27216,11 +27198,29 @@
    "preco": 1597.09,
    "quando": "2026-12-27T09:42",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 49640.72,
+   "quando": "2026-12-27T10:12",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 2,
+   "cerebro": "Qwen 27B",
+   "preco": 1591.15,
+   "quando": "2026-12-27T10:12",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.452,
+   "GPT-OSS 20B": 0.45,
    "Qwen 27B": 0.562,
    "GPT-OSS 120B": 0.225,
    "GLM 5.3": 0.333
