@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-27T19:04",
- "segundos": 52,
+ "gerado": "2026-12-27T19:21",
+ "segundos": 54,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 49
+   "usados_hoje": 50
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 21
+   "usados_hoje": 22
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 50180.36,
+     "preco": 50153.3,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.37,
-     "var_7d_pct": 7.06,
+     "var_24h_pct": 1.31,
+     "var_7d_pct": 7.0,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.17,
-     "chance_stop_compra": 0.71,
-     "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.65,
-     "valor_esperado_compra": -0.08,
-     "valor_esperado_venda": 0.04,
-     "financiamento_pct": 0.0057,
+     "chance_alvo_compra": 0.21,
+     "chance_stop_compra": 0.68,
+     "chance_alvo_venda": 0.16,
+     "chance_stop_venda": 0.68,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": -0.06,
+     "financiamento_pct": 0.0053,
      "noticias": [
+      "A fila de Bitcoin supera 176.000 transações, mas a estimativa de taxa de prioridade é de apenas 18 centavos",
+      "Dívida nacional dos EUA se aproxima de US$ 41 trilhões e empréstimos chegam a US$ 8 bilhões por dia",
       "ETFs de Bitcoin recuperam US$ 282 milhões na véspera de Natal enquanto o fundo da Zcash leva a coroa",
-      "ETFs de Bitcoin recuperam US$ 282 milhões na véspera de Natal enquanto o fundo da Zcash leva a coroa",
-      "O preço do Bitcoin enfrenta uma sequência histórica de perdas de 2 anos em meio a temores de segurança quântica, pivôs de IA de mineradores BTC e saídas de tesouraria corporativa",
-      "Os juros curtos do ETF Bitcoin da BlackRock atingem o máximo histórico de 79,4 milhões de ações"
+      "ETFs de Bitcoin recuperam US$ 282 milhões na véspera de Natal enquanto o fundo da Zcash leva a coroa"
      ],
      "medo_ganancia": 16.0,
      "historico_desta_moeda": [
@@ -95,29 +95,27 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 4,
-     "motivo": "A tendência é neutra e o valor esperado da compra é negativo, além do histórico recente de perdas em compras.",
+     "motivo": "Tendência neutra e valor esperado fraco indicam falta de vantagem clara para operar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-27T19:03",
+     "quando": "2026-12-27T19:21",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1608.74,
+     "preco": 1607.94,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.75,
-     "var_7d_pct": 3.44,
+     "var_24h_pct": 1.7,
+     "var_7d_pct": 3.39,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.2,
-     "chance_stop_compra": 0.71,
-     "chance_alvo_venda": 0.21,
-     "chance_stop_venda": 0.65,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": 0.14,
+     "chance_alvo_compra": 0.21,
+     "chance_stop_compra": 0.69,
+     "chance_alvo_venda": 0.19,
+     "chance_stop_venda": 0.67,
+     "valor_esperado_compra": 0.03,
+     "valor_esperado_venda": 0.03,
      "financiamento_pct": 0.01,
-     "noticias": [
-      "Bitmine acabou de comprar Ethereum. É por isso que não estou comprando Bitmine."
-     ],
+     "noticias": [],
      "medo_ganancia": 16.0,
      "historico_desta_moeda": [
       {
@@ -156,7 +154,7 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-27T19:04",
+     "quando": "2026-12-27T19:21",
      "ev_escolhido": 0
     }
    ]
@@ -174,10 +172,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 321,
+   "vereditos": 322,
    "acertos": 143,
-   "soma_pct": -249.4,
-   "acerto_pct": 44.5
+   "soma_pct": -250.84,
+   "acerto_pct": 44.4
   },
   "Qwen 27B": {
    "vereditos": 29,
@@ -199,24 +197,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 46730.42,
-   "quando": "2026-12-14T19:00",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GLM 5.3",
-   "preco": 1447.25,
-   "quando": "2026-12-14T19:01",
-   "resultado": null
-  },
   {
    "simbolo": "SOLUSDT",
    "decisao": "FORA",
@@ -26036,7 +26016,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 60.24,
    "quando": "2026-12-26T19:20",
-   "resultado": null
+   "resultado": -1.44
   },
   {
    "simbolo": "BTCUSDT",
@@ -27216,11 +27196,29 @@
    "preco": 1608.74,
    "quando": "2026-12-27T19:04",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "Qwen 27B",
+   "preco": 50153.3,
+   "quando": "2026-12-27T19:21",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1607.94,
+   "quando": "2026-12-27T19:21",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.446,
+   "GPT-OSS 20B": 0.444,
    "Qwen 27B": 0.548,
    "GPT-OSS 120B": 0.22,
    "GLM 5.3": 0.333
