@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-27T17:48",
- "segundos": 30,
+ "gerado": "2026-12-27T18:18",
+ "segundos": 56,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 46
+   "usados_hoje": 47
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 18
+   "usados_hoje": 19
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49964.55,
+     "preco": 50286.06,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 0.93,
-     "var_7d_pct": 6.6,
+     "var_24h_pct": 1.58,
+     "var_7d_pct": 7.28,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.66,
+     "chance_alvo_compra": 0.21,
+     "chance_stop_compra": 0.64,
      "chance_alvo_venda": 0.18,
-     "chance_stop_venda": 0.67,
-     "valor_esperado_compra": 0.05,
-     "valor_esperado_venda": 0.0,
-     "financiamento_pct": 0.01,
+     "chance_stop_venda": 0.66,
+     "valor_esperado_compra": 0.13,
+     "valor_esperado_venda": 0.06,
+     "financiamento_pct": 0.0062,
      "noticias": [
-      "Ex-executivo da Mercedes vê Bitcoin de US$ 200.000 e XRP de US$ 3 em recuperação criptográfica de seis meses",
-      "De US$ 10 mil a US$ 1,33 milhão: as previsões mais loucas de preço do Bitcoin para 2026",
-      "$Bitcoin (BTC.CC)$ Esteja pronto para isso amanhã.. enorme penhasco agora!",
-      "Reserva Estratégica de Bitcoin dos EUA provoca choque no mercado"
+      "A recuperação do Bitcoin desaparece à medida que a inflação nos EUA atinge 3,4%, Robinhood define a meta de defesa quântica para 2027 e muito mais – recapitulação semanal",
+      "O maior cluster curto próximo do Bitcoin ficou em US$ 50.625, acima de US$ 50.000",
+      "Venice Token: Por que essa criptografia aumentou 2.215% em 2026 com a queda do Bitcoin",
+      "Ex-executivo da Mercedes vê Bitcoin de US$ 200.000 e XRP de US$ 3 em recuperação criptográfica de seis meses"
      ],
      "medo_ganancia": 16.0,
      "historico_desta_moeda": [
@@ -94,27 +94,27 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 5,
-     "motivo": "A tendência é neutra e o valor esperado é baixo, sem vantagem clara para entrar.",
+     "confianca": 4,
+     "motivo": "A tendência de alta é fraca e o histórico recente mostra que compras nesta moeda têm dado prejuízo.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-27T17:47",
+     "quando": "2026-12-27T18:17",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1598.61,
+     "preco": 1610.86,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.11,
-     "var_7d_pct": 2.79,
+     "var_24h_pct": 1.88,
+     "var_7d_pct": 3.58,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.72,
-     "chance_alvo_venda": 0.18,
-     "chance_stop_venda": 0.69,
-     "valor_esperado_compra": -0.07,
-     "valor_esperado_venda": 0.0,
-     "financiamento_pct": 0.01,
+     "chance_alvo_compra": 0.22,
+     "chance_stop_compra": 0.66,
+     "chance_alvo_venda": 0.2,
+     "chance_stop_venda": 0.7,
+     "valor_esperado_compra": 0.13,
+     "valor_esperado_venda": -0.03,
+     "financiamento_pct": 0.0095,
      "noticias": [
       "Bitmine acabou de comprar Ethereum. É por isso que não estou comprando Bitmine."
      ],
@@ -153,10 +153,10 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara: valor esperado perto de zero nos dois lados e chance de parada acima de 70% em qualquer direção.",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-27T17:48",
+     "quando": "2026-12-27T18:18",
      "ev_escolhido": 0
     }
    ]
@@ -199,24 +199,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 56.72,
-   "quando": "2026-12-14T18:18",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 687.45,
-   "quando": "2026-12-14T18:18",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -27215,6 +27197,24 @@
    "cerebro": "GLM 5.3",
    "preco": 1598.61,
    "quando": "2026-12-27T17:48",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "Qwen 27B",
+   "preco": 50286.06,
+   "quando": "2026-12-27T18:17",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1610.86,
+   "quando": "2026-12-27T18:18",
    "resultado": null
   }
  ],
