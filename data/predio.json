@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-27T01:56",
- "segundos": 10,
+ "gerado": "2026-12-27T02:26",
+ "segundos": 11,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 1
+   "usados_hoje": 2
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 6
+   "usados_hoje": 7
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 6
+   "usados_hoje": 7
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -40,18 +40,18 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49271.46,
-     "stop_pct": 3.17,
-     "alvo_pct": 9.51,
-     "var_24h_pct": 0.5,
-     "var_7d_pct": 5.95,
+     "preco": 49224.33,
+     "stop_pct": 3.18,
+     "alvo_pct": 9.53,
+     "var_24h_pct": 0.41,
+     "var_7d_pct": 5.85,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.2,
+     "chance_alvo_compra": 0.21,
      "chance_stop_compra": 0.65,
-     "chance_alvo_venda": 0.14,
-     "chance_stop_venda": 0.69,
-     "valor_esperado_compra": 0.1,
-     "valor_esperado_venda": -0.12,
+     "chance_alvo_venda": 0.15,
+     "chance_stop_venda": 0.68,
+     "valor_esperado_compra": 0.12,
+     "valor_esperado_venda": -0.07,
      "financiamento_pct": 0.01,
      "noticias": [
       "Oferta do ano de 2026: aquisição BVNK de US$ 1,8 bilhão da Mastercard leva a coroa",
@@ -93,28 +93,33 @@
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "decisao": "COMPRA",
+     "confianca": 2,
+     "motivo": "Tendência positiva e valor esperado positivo, mas risco alto de stop",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-27T01:56",
-     "ev_escolhido": 0
+     "quando": "2026-12-27T02:26",
+     "ev_escolhido": 0.12,
+     "comite": {
+      "aprova": true,
+      "motivo": "Tendência e valor esperado positivos confirmam a compra",
+      "cerebro": "GPT-OSS 120B"
+     }
     },
     {
      "moeda": "ETH",
-     "preco": 1580.48,
-     "stop_pct": 3.28,
-     "alvo_pct": 9.85,
-     "var_24h_pct": 1.12,
-     "var_7d_pct": 2.1,
+     "preco": 1578.24,
+     "stop_pct": 3.3,
+     "alvo_pct": 9.91,
+     "var_24h_pct": 0.98,
+     "var_7d_pct": 1.96,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.68,
-     "chance_alvo_venda": 0.18,
-     "chance_stop_venda": 0.68,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": -0.02,
-     "financiamento_pct": 0.01,
+     "chance_alvo_compra": 0.17,
+     "chance_stop_compra": 0.69,
+     "chance_alvo_venda": 0.14,
+     "chance_stop_venda": 0.7,
+     "valor_esperado_compra": -0.04,
+     "valor_esperado_venda": -0.11,
+     "financiamento_pct": 0.0084,
      "noticias": [
       "Bitmine acabou de comprar Ethereum. É por isso que não estou comprando Bitmine."
      ],
@@ -153,10 +158,10 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 2,
-     "motivo": "A tendência é neutra e o valor esperado é praticamente zero, sem vantagem clara para operar.",
+     "confianca": 5,
+     "motivo": "A tendência é neutra e o valor esperado é negativo para ambos os lados, sem vantagem clara.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-27T01:56",
+     "quando": "2026-12-27T02:26",
      "ev_escolhido": 0
     }
    ]
@@ -164,7 +169,9 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": []
+   "ranking": [
+    "BTCUSDT"
+   ]
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -199,24 +206,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 57.23,
-   "quando": "2026-12-14T09:41",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 46857.44,
-   "quando": "2026-12-14T09:53",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "FORA",
@@ -27215,6 +27204,24 @@
    "cerebro": "Qwen 27B",
    "preco": 1580.48,
    "quando": "2026-12-27T01:56",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "COMPRA",
+   "confianca": 2,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 49224.33,
+   "quando": "2026-12-27T02:26",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1578.24,
+   "quando": "2026-12-27T02:26",
    "resultado": null
   }
  ],
