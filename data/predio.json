@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-27T09:25",
- "segundos": 9,
+ "gerado": "2026-12-27T09:42",
+ "segundos": 10,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 25
+   "usados_hoje": 26
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 25
+   "usados_hoje": 26
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49871.8,
+     "preco": 49772.77,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 1.2,
-     "var_7d_pct": 7.24,
+     "var_24h_pct": 0.99,
+     "var_7d_pct": 7.03,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.21,
+     "chance_alvo_compra": 0.18,
      "chance_stop_compra": 0.68,
-     "chance_alvo_venda": 0.19,
-     "chance_stop_venda": 0.69,
-     "valor_esperado_compra": 0.04,
-     "valor_esperado_venda": 0.0,
-     "financiamento_pct": -0.0004,
+     "chance_alvo_venda": 0.18,
+     "chance_stop_venda": 0.65,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": 0.06,
+     "financiamento_pct": 0.0002,
      "noticias": [
+      "Mercado baixista do Bitcoin dura 425 dias, o mais longo já registrado",
+      "A base de custo on-chain do Bitcoin atinge o mínimo de US$ 49.528 em 363 dias, apesar da recuperação de preços",
       "As moedas de privacidade tiveram seu momento em 2026, quando o Bitcoin afundou – mas será que todo o setor venceu?",
-      "A atividade spot de Bitcoin da Binance atinge o nível mais fraco em relação aos futuros desde outubro de 2025",
-      "Previsão do preço do Bitcoin para 2027 | Seis previsões comparadas",
-      "Bitcoin preso abaixo de US$ 50.000 com apostas na taxa do Fed e recuperação de fim de ano com limite de liquidez reduzido"
+      "Relação preço/lucro da Bitcoin Treasury Corporation – TRADEGATE:D2R"
      ],
      "medo_ganancia": 16.0,
      "historico_desta_moeda": [
@@ -93,33 +93,28 @@
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "COMPRA",
+     "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Tendência indica leve alta, mas risco moderado",
+     "motivo": "Sem vantagem clara, melhor ficar fora.",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-27T09:25",
-     "ev_escolhido": 0.04,
-     "comite": {
-      "aprova": true,
-      "motivo": "Tendência 4h e valor esperado positivos confirmam a compra",
-      "cerebro": "GPT-OSS 120B"
-     }
+     "quando": "2026-12-27T09:42",
+     "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1600.49,
-     "stop_pct": 3.06,
-     "alvo_pct": 9.18,
-     "var_24h_pct": 1.68,
-     "var_7d_pct": 3.1,
+     "preco": 1597.09,
+     "stop_pct": 3.07,
+     "alvo_pct": 9.22,
+     "var_24h_pct": 1.46,
+     "var_7d_pct": 2.88,
      "tendencia_4h": 0.67,
      "chance_alvo_compra": 0.19,
-     "chance_stop_compra": 0.67,
+     "chance_stop_compra": 0.7,
      "chance_alvo_venda": 0.17,
      "chance_stop_venda": 0.71,
-     "valor_esperado_compra": 0.09,
-     "valor_esperado_venda": -0.06,
-     "financiamento_pct": 0.0054,
+     "valor_esperado_compra": -0.04,
+     "valor_esperado_venda": -0.08,
+     "financiamento_pct": 0.0078,
      "noticias": [
       "Bitmine acabou de comprar Ethereum. É por isso que não estou comprando Bitmine."
      ],
@@ -158,10 +153,10 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "A tendência está neutra e o valor esperado da venda é negativo, sem vantagem clara para operar.",
+     "confianca": 5,
+     "motivo": "Tendência neutra e valor esperado negativo para ambos os lados, sem vantagem clara.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-27T09:25",
+     "quando": "2026-12-27T09:42",
      "ev_escolhido": 0
     }
    ]
@@ -169,9 +164,7 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": [
-    "BTCUSDT"
-   ]
+   "ranking": []
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -206,24 +199,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 1455.77,
-   "quando": "2026-12-14T14:16",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 57.65,
-   "quando": "2026-12-14T14:16",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -27222,6 +27197,24 @@
    "cerebro": "Qwen 27B",
    "preco": 1600.49,
    "quando": "2026-12-27T09:25",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 49772.77,
+   "quando": "2026-12-27T09:42",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1597.09,
+   "quando": "2026-12-27T09:42",
    "resultado": null
   }
  ],
