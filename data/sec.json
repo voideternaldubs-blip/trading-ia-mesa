@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26T22:01",
+ "gerado": "2026-12-27T04:14",
  "documentos": [
   {
    "ticker": "AAPL",
@@ -8,14 +8,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml",
    "descricao": "FORM 4"
-  },
-  {
-   "ticker": "AAPL",
-   "form": "144",
-   "dia": "2026-12-22",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/320193/000195004726012600/xsl144X01/primary_doc.xml",
-   "descricao": ""
   },
   {
    "ticker": "META",
@@ -80,30 +72,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/xslF345X06/primarydocument.xml",
    "descricao": "PRIMARY DOCUMENT"
-  },
-  {
-   "ticker": "MSTR",
-   "form": "4",
-   "dia": "2026-12-22",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506821/xslF345X06/ownership.xml",
-   "descricao": "4"
-  },
-  {
-   "ticker": "MSTR",
-   "form": "4",
-   "dia": "2026-12-22",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506825/xslF345X06/ownership.xml",
-   "descricao": "4"
-  },
-  {
-   "ticker": "MSTR",
-   "form": "4",
-   "dia": "2026-12-22",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506818/xslF345X06/ownership.xml",
-   "descricao": "4"
   }
  ],
  "compras_de_diretores": []
