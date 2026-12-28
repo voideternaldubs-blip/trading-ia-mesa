@@ -1,5 +1,14 @@
 {
- "gerado": "2026-12-28T00:02",
- "documentos": [],
+ "gerado": "2026-12-28T20:12",
+ "documentos": [
+  {
+   "ticker": "MSTR",
+   "form": "8-K",
+   "dia": "2026-12-28",
+   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+   "descricao": "8-K"
+  }
+ ],
  "compras_de_diretores": []
 }
