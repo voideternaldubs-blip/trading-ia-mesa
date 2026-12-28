@@ -1,6 +1,15 @@
 {
- "gerado": "2026-12-28T13:09",
+ "gerado": "2026-12-28T13:56",
  "eventos": [
+  {
+   "quando": "2026-12-28T09:30",
+   "titulo": "President Trump Speaks",
+   "nome": "President Trump Speaks",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "impacto": "médio",
+   "previsto": "",
+   "anterior": ""
+  },
   {
    "quando": "2026-12-30T14:00",
    "titulo": "FOMC Meeting Minutes",
