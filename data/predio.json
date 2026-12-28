@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-28T00:33",
- "segundos": 30,
+ "gerado": "2026-12-28T00:50",
+ "segundos": 50,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 2
+   "usados_hoje": 3
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 2
+   "usados_hoje": 3
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49109.52,
+     "preco": 49087.2,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": -0.38,
-     "var_7d_pct": 7.74,
+     "var_24h_pct": -0.43,
+     "var_7d_pct": 7.69,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.66,
+     "chance_alvo_compra": 0.17,
+     "chance_stop_compra": 0.71,
      "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.68,
-     "valor_esperado_compra": 0.04,
-     "valor_esperado_venda": -0.02,
+     "chance_stop_venda": 0.7,
+     "valor_esperado_compra": -0.09,
+     "valor_esperado_venda": -0.05,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade",
-      "El Salvador Lures Bitcoin Investors with Residency",
-      "2026's Biggest Crypto Winners and Losers: Only 7 Billion-Dollar Coins Made Money",
-      "What Would Happen to Bitcoin if the U.S. Entered a Recession?"
+      "$Bitcoin (BTC.CC)$ quanto mais negocio, mais perco. voltarei ao trabalho amanhã no McDonalds",
+      "Principais notícias semanais sobre criptografia: Ripple se junta à BlackRock e Barclays na Irlanda e China para expandir a repressão à mineração de Bitcoin, XRP Ledger Foundation anuncia grande atualização quântica",
+      "El Salvador atrai investidores Bitcoin com residência",
+      "Os maiores vencedores e perdedores da criptografia de 2026: apenas moedas de 7 bilhões de dólares geraram dinheiro"
      ],
      "medo_ganancia": 13.0,
      "historico_desta_moeda": [
@@ -94,26 +94,26 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 5,
-     "motivo": "A tendência está neutra e o valor esperado é baixo, sem vantagem clara para operar.",
+     "confianca": 4,
+     "motivo": "A tendência está neutra e o valor esperado é negativo para ambos os lados, indicando falta de vantagem clara.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-28T00:32",
+     "quando": "2026-12-28T00:49",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1574.33,
+     "preco": 1573.62,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": -0.34,
-     "var_7d_pct": 4.63,
+     "var_24h_pct": -0.39,
+     "var_7d_pct": 4.58,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.21,
-     "chance_stop_compra": 0.7,
-     "chance_alvo_venda": 0.2,
-     "chance_stop_venda": 0.69,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": 0.04,
+     "chance_alvo_compra": 0.23,
+     "chance_stop_compra": 0.69,
+     "chance_alvo_venda": 0.19,
+     "chance_stop_venda": 0.71,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": -0.03,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 13.0,
@@ -151,10 +151,10 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem vantagem clara: tendência fraca e valor esperado perto de zero nos dois lados, melhor ficar de fora.",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-28T00:33",
+     "quando": "2026-12-28T00:50",
      "ev_escolhido": 0
     }
    ]
@@ -197,24 +197,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 46433.15,
-   "quando": "2026-12-14T21:20",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 1423.7,
-   "quando": "2026-12-14T21:20",
-   "resultado": null
-  },
   {
    "simbolo": "SOLUSDT",
    "decisao": "FORA",
@@ -27213,6 +27195,24 @@
    "cerebro": "GLM 5.3",
    "preco": 1574.33,
    "quando": "2026-12-28T00:33",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "Qwen 27B",
+   "preco": 49087.2,
+   "quando": "2026-12-28T00:49",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1573.62,
+   "quando": "2026-12-28T00:50",
    "resultado": null
   }
  ],
