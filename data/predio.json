@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-29T09:43",
- "segundos": 45,
+ "gerado": "2026-12-29T10:13",
+ "segundos": 67,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 27
+   "usados_hoje": 28
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 25
+   "usados_hoje": 26
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 48693.37,
-     "stop_pct": 3.09,
-     "alvo_pct": 9.28,
-     "var_24h_pct": 1.12,
-     "var_7d_pct": 7.54,
+     "preco": 48617.69,
+     "stop_pct": 3.1,
+     "alvo_pct": 9.3,
+     "var_24h_pct": 0.97,
+     "var_7d_pct": 7.38,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.66,
+     "chance_alvo_compra": 0.2,
+     "chance_stop_compra": 0.64,
      "chance_alvo_venda": 0.17,
-     "chance_stop_venda": 0.66,
-     "valor_esperado_compra": 0.02,
-     "valor_esperado_venda": 0.01,
+     "chance_stop_venda": 0.68,
+     "valor_esperado_compra": 0.14,
+     "valor_esperado_venda": -0.02,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Venice Token atinge recorde de US$ 37 na Coinbase com queda do Bitcoin",
-      "Estratégia aumenta Bitcoin líquido por ação em 77 sats sem comprar nenhum BTC",
-      "O veterano trader de opções Tom Sosnoff chama o Bitcoin Rally de uma “jogada contrária” para 2027 e define uma meta “inventada” para o final do ano",
-      "O veterano trader de opções Tom Sosnoff chama o Bitcoin Rally de uma “jogada contrária” para 2027 e define uma meta “inventada” para o final do ano"
+      "O rascunho daria às carteiras Bitcoin um formato de assinatura compartilhada para endereços resistentes ao quantum",
+      "$ 100.000 em Bitcoin Fund GBTC custa $ 1.250 extras por ano. Sair agora pode ser isento de impostos",
+      "Cazaquistão começa a enviar Bitcoin extraído para sua reserva estatal de criptografia",
+      "Cazaquistão lança projeto estratégico de mineração de Bitcoin para aumentar a reserva nacional de criptografia"
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
@@ -95,25 +95,25 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "Tendência neutra e histórico de perdas em compras indicam falta de vantagem clara.",
+     "motivo": "A tendência é neutra e o histórico recente mostra que compras nessa moeda têm gerado perdas consistentes.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-29T09:42",
+     "quando": "2026-12-29T10:12",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1559.27,
+     "preco": 1557.58,
      "stop_pct": 3.47,
-     "alvo_pct": 10.4,
-     "var_24h_pct": 1.98,
-     "var_7d_pct": 6.24,
+     "alvo_pct": 10.41,
+     "var_24h_pct": 1.87,
+     "var_7d_pct": 6.13,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.17,
-     "chance_stop_compra": 0.68,
-     "chance_alvo_venda": 0.18,
+     "chance_alvo_compra": 0.19,
+     "chance_stop_compra": 0.67,
+     "chance_alvo_venda": 0.2,
      "chance_stop_venda": 0.62,
-     "valor_esperado_compra": -0.03,
-     "valor_esperado_venda": 0.11,
+     "valor_esperado_compra": 0.03,
+     "valor_esperado_venda": 0.18,
      "financiamento_pct": 0.01,
      "noticias": [
       "Aave aprova até US$ 63 milhões para liquidar dívidas de exploração de Kelp na Ethereum",
@@ -121,11 +121,6 @@
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "COMPRA",
-       "resultado_24h_pct": 1.23
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
@@ -150,6 +145,11 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
        "resultado_24h_pct": 1.49
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "COMPRA",
+       "resultado_24h_pct": 1.3
       }
      ],
      "simbolo": "ETHUSDT",
@@ -157,7 +157,7 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-29T09:43",
+     "quando": "2026-12-29T10:13",
      "ev_escolhido": 0
     }
    ]
@@ -177,7 +177,7 @@
   "GPT-OSS 20B": {
    "vereditos": 294,
    "acertos": 110,
-   "soma_pct": -339.48,
+   "soma_pct": -341.13,
    "acerto_pct": 37.4
   },
   "GPT-OSS 120B": {
@@ -200,24 +200,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "XRPUSDT",
-   "decisao": "VENDA",
-   "confianca": 2,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 0.7449,
-   "quando": "2026-12-15T17:17",
-   "resultado": 2.95
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 45105.11,
-   "quando": "2026-12-15T17:46",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "FORA",
@@ -25578,7 +25560,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 1537.63,
    "quando": "2026-12-28T09:57",
-   "resultado": null
+   "resultado": 1.3
   },
   {
    "simbolo": "SOLUSDT",
@@ -27216,6 +27198,24 @@
    "cerebro": "GLM 5.3",
    "preco": 1559.27,
    "quando": "2026-12-29T09:43",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 48617.69,
+   "quando": "2026-12-29T10:12",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1557.58,
+   "quando": "2026-12-29T10:13",
    "resultado": null
   }
  ],
