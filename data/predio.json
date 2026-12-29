@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-29T09:27",
- "segundos": 57,
+ "gerado": "2026-12-29T09:43",
+ "segundos": 45,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 26
+   "usados_hoje": 27
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 24
+   "usados_hoje": 25
   }
  },
  "andares": {
@@ -40,18 +40,18 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 48756.27,
+     "preco": 48693.37,
      "stop_pct": 3.09,
-     "alvo_pct": 9.27,
-     "var_24h_pct": 1.25,
-     "var_7d_pct": 7.68,
+     "alvo_pct": 9.28,
+     "var_24h_pct": 1.12,
+     "var_7d_pct": 7.54,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.21,
-     "chance_stop_compra": 0.64,
-     "chance_alvo_venda": 0.16,
-     "chance_stop_venda": 0.68,
-     "valor_esperado_compra": 0.13,
-     "valor_esperado_venda": -0.04,
+     "chance_alvo_compra": 0.18,
+     "chance_stop_compra": 0.66,
+     "chance_alvo_venda": 0.17,
+     "chance_stop_venda": 0.66,
+     "valor_esperado_compra": 0.02,
+     "valor_esperado_venda": 0.01,
      "financiamento_pct": 0.01,
      "noticias": [
       "Venice Token atinge recorde de US$ 37 na Coinbase com queda do Bitcoin",
@@ -97,23 +97,23 @@
      "confianca": 5,
      "motivo": "Tendência neutra e histórico de perdas em compras indicam falta de vantagem clara.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-29T09:26",
+     "quando": "2026-12-29T09:42",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1561.11,
-     "stop_pct": 3.46,
-     "alvo_pct": 10.39,
-     "var_24h_pct": 2.1,
-     "var_7d_pct": 6.37,
+     "preco": 1559.27,
+     "stop_pct": 3.47,
+     "alvo_pct": 10.4,
+     "var_24h_pct": 1.98,
+     "var_7d_pct": 6.24,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.2,
-     "chance_stop_compra": 0.63,
-     "chance_alvo_venda": 0.15,
-     "chance_stop_venda": 0.67,
-     "valor_esperado_compra": 0.13,
-     "valor_esperado_venda": -0.04,
+     "chance_alvo_compra": 0.17,
+     "chance_stop_compra": 0.68,
+     "chance_alvo_venda": 0.18,
+     "chance_stop_venda": 0.62,
+     "valor_esperado_compra": -0.03,
+     "valor_esperado_venda": 0.11,
      "financiamento_pct": 0.01,
      "noticias": [
       "Aave aprova até US$ 63 milhões para liquidar dívidas de exploração de Kelp na Ethereum",
@@ -121,11 +121,6 @@
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "COMPRA",
-       "resultado_24h_pct": 1.73
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
@@ -150,6 +145,11 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
        "resultado_24h_pct": 1.77
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "COMPRA",
+       "resultado_24h_pct": 1.49
       }
      ],
      "simbolo": "ETHUSDT",
@@ -157,7 +157,7 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-29T09:27",
+     "quando": "2026-12-29T09:43",
      "ev_escolhido": 0
     }
    ]
@@ -177,7 +177,7 @@
   "GPT-OSS 20B": {
    "vereditos": 294,
    "acertos": 110,
-   "soma_pct": -337.71,
+   "soma_pct": -339.48,
    "acerto_pct": 37.4
   },
   "GPT-OSS 120B": {
@@ -200,24 +200,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "VENDA",
-   "confianca": 4,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 55.54,
-   "quando": "2026-12-15T17:16",
-   "resultado": 3.26
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 606.4,
-   "quando": "2026-12-15T17:16",
-   "resultado": null
-  },
   {
    "simbolo": "XRPUSDT",
    "decisao": "VENDA",
@@ -25569,7 +25551,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 1536.31,
    "quando": "2026-12-28T09:39",
-   "resultado": null
+   "resultado": 1.49
   },
   {
    "simbolo": "SOLUSDT",
@@ -27216,6 +27198,24 @@
    "cerebro": "GLM 5.3",
    "preco": 1561.11,
    "quando": "2026-12-29T09:27",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 48693.37,
+   "quando": "2026-12-29T09:42",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1559.27,
+   "quando": "2026-12-29T09:43",
    "resultado": null
   }
  ],
