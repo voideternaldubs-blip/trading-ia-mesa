@@ -1,6 +1,15 @@
 {
- "gerado": "2026-12-29T19:20",
+ "gerado": "2026-12-29T20:08",
  "execucoes": [
+  {
+   "quando": "2026-12-29T20:05",
+   "ativo": "UPRO",
+   "lado": "venda",
+   "valor_usd": 32.32,
+   "preco": 124.584,
+   "preco_esperado": null,
+   "escorregao_pct": null
+  },
   {
    "quando": "2026-12-28T20:09",
    "ativo": "UPRO",
