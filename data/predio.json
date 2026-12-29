@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-29T10:31",
- "segundos": 80,
+ "gerado": "2026-12-29T11:01",
+ "segundos": 33,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -15,7 +15,7 @@
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 29
+   "usados_hoje": 30
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 27
+   "usados_hoje": 28
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 48569.82,
-     "stop_pct": 3.1,
-     "alvo_pct": 9.31,
-     "var_24h_pct": 0.87,
-     "var_7d_pct": 7.27,
+     "preco": 48290.06,
+     "stop_pct": 3.14,
+     "alvo_pct": 9.41,
+     "var_24h_pct": 0.29,
+     "var_7d_pct": 6.65,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.65,
-     "chance_alvo_venda": 0.15,
-     "chance_stop_venda": 0.67,
-     "valor_esperado_compra": 0.06,
-     "valor_esperado_venda": -0.01,
+     "chance_alvo_compra": 0.16,
+     "chance_stop_compra": 0.66,
+     "chance_alvo_venda": 0.16,
+     "chance_stop_venda": 0.68,
+     "valor_esperado_compra": -0.01,
+     "valor_esperado_venda": -0.03,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Notícias sobre Bitcoin hoje: os ursos estão de olho em US$ 35.000 enquanto os touros precisam de um grande movimento",
-      "Erros na previsão de preços do Bitcoin para 2026 – Veja como seus maiores touros erraram",
-      "Bitcoin supera 1 milhão de transações diárias pela primeira vez",
-      "Os maiores touros do Bitcoin em 2026 estavam muito errados – é aqui que suas apostas estão agora"
+      "Grayscale Bitcoin Mini Trust: Crypto Winter é para acumular (atualização de classificação)",
+      "O que um conflito prolongado dos EUA com Cuba poderia significar para o Bitcoin em 2027",
+      "O Cazaquistão começa a canalizar Bitcoin extraído internamente para sua reserva nacional de criptografia",
+      "Notícias sobre Bitcoin hoje: os ursos estão de olho em US$ 35.000 enquanto os touros precisam de um grande movimento"
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
@@ -95,25 +95,25 @@
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "Tendência neutra e histórico de perdas consistentes em compras indicam falta de vantagem clara.",
+     "motivo": "Tendência neutra e valor esperado negativo indicam falta de vantagem clara para operar.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-29T10:30",
+     "quando": "2026-12-29T11:00",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1557.64,
-     "stop_pct": 3.47,
-     "alvo_pct": 10.41,
-     "var_24h_pct": 1.88,
-     "var_7d_pct": 6.13,
+     "preco": 1547.51,
+     "stop_pct": 3.49,
+     "alvo_pct": 10.48,
+     "var_24h_pct": 1.21,
+     "var_7d_pct": 5.44,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.67,
-     "chance_alvo_venda": 0.16,
-     "chance_stop_venda": 0.65,
-     "valor_esperado_compra": 0.02,
-     "valor_esperado_venda": 0.02,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.69,
+     "chance_alvo_venda": 0.18,
+     "chance_stop_venda": 0.62,
+     "valor_esperado_compra": -0.05,
+     "valor_esperado_venda": 0.14,
      "financiamento_pct": 0.01,
      "noticias": [
       "Aave aprova até US$ 63 milhões para liquidar dívidas de exploração de Kelp na Ethereum",
@@ -121,11 +121,6 @@
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "COMPRA",
-       "resultado_24h_pct": 1.17
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
@@ -150,6 +145,11 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
        "resultado_24h_pct": 1.3
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "COMPRA",
+       "resultado_24h_pct": 0.97
       }
      ],
      "simbolo": "ETHUSDT",
@@ -157,7 +157,7 @@
      "confianca": 1,
      "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-29T10:31",
+     "quando": "2026-12-29T11:01",
      "ev_escolhido": 0
     }
    ]
@@ -177,7 +177,7 @@
   "GPT-OSS 20B": {
    "vereditos": 293,
    "acertos": 109,
-   "soma_pct": -345.36,
+   "soma_pct": -348.4,
    "acerto_pct": 37.2
   },
   "GPT-OSS 120B": {
@@ -200,24 +200,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 4,
-   "cerebro": "Qwen 27B",
-   "preco": 610.05,
-   "quando": "2026-12-15T17:46",
-   "resultado": null
-  },
-  {
-   "simbolo": "XRPUSDT",
-   "decisao": "VENDA",
-   "confianca": 2,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 0.7475,
-   "quando": "2026-12-15T17:47",
-   "resultado": 4.01
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -25596,7 +25578,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 1532.73,
    "quando": "2026-12-28T10:44",
-   "resultado": null
+   "resultado": 0.97
   },
   {
    "simbolo": "SOLUSDT",
@@ -27216,6 +27198,24 @@
    "cerebro": "GLM 5.3",
    "preco": 1557.64,
    "quando": "2026-12-29T10:31",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 48290.06,
+   "quando": "2026-12-29T11:00",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1547.51,
+   "quando": "2026-12-29T11:01",
    "resultado": null
   }
  ],
