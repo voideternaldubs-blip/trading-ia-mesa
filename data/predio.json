@@ -1,21 +1,21 @@
 {
- "gerado": "2026-12-30T12:41",
- "segundos": 65,
+ "gerado": "2026-12-30T13:00",
+ "segundos": 85,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
    "limite_dia": 900,
-   "usados_hoje": 23
+   "usados_hoje": 24
   },
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 56
+   "usados_hoje": 57
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 32
+   "usados_hoje": 33
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 32
+   "usados_hoje": 33
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 48695.08,
+     "preco": 48692.57,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
-     "var_24h_pct": 0.87,
+     "var_24h_pct": 0.86,
      "var_7d_pct": 4.32,
      "tendencia_4h": 0.33,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.68,
-     "chance_alvo_venda": 0.16,
-     "chance_stop_venda": 0.71,
-     "valor_esperado_compra": -0.0,
-     "valor_esperado_venda": -0.1,
+     "chance_alvo_compra": 0.19,
+     "chance_stop_compra": 0.69,
+     "chance_alvo_venda": 0.19,
+     "chance_stop_venda": 0.66,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": 0.06,
      "financiamento_pct": 0.01,
      "noticias": [
-      "O Cazaquistão está usando a mineração de Bitcoin para construir sua reserva nacional de criptografia",
-      "Hashdex mantém aposta no Bitcoin, mas ainda não o vê como porto seguro",
-      "Executivo da Coinbase vincula outro US$ 1 bilhão em Bitcoin a Satoshi Nakamoto",
-      "Bitcoin entra em 2027 enfrentando duas grandes ameaças tecnológicas – especialistas em segurança cibernética explicam por que uma delas é Alr"
+      "Benjamin Cowen está comprando Bitcoin novamente, olhos para Ethereum em seguida",
+      "O caminho do Bitcoin de volta aos US$ 64.000 em 2027 começa com um teste de US$ 54.500",
+      "Bitcoin entra em 2027 enfrentando duas grandes ameaças tecnológicas – especialistas em segurança cibernética explicam por que uma delas já está aqui",
+      "Executivo da Coinbase vincula outro US$ 1 bilhão em Bitcoin a Satoshi Nakamoto"
      ],
      "medo_ganancia": 10.0,
      "historico_desta_moeda": [
@@ -97,34 +97,30 @@
      "confianca": 5,
      "motivo": "Tendência neutra e histórico de perdas consistentes em compras indicam falta de vantagem clara.",
      "cerebro": "Qwen 27B",
-     "quando": "2026-12-30T12:40",
+     "quando": "2026-12-30T12:59",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1578.71,
+     "preco": 1578.77,
      "stop_pct": 3.0,
      "alvo_pct": 9.0,
      "var_24h_pct": 2.21,
-     "var_7d_pct": 5.17,
+     "var_7d_pct": 5.18,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.2,
+     "chance_alvo_compra": 0.22,
      "chance_stop_compra": 0.71,
-     "chance_alvo_venda": 0.2,
-     "chance_stop_venda": 0.69,
-     "valor_esperado_compra": -0.04,
-     "valor_esperado_venda": -0.0,
+     "chance_alvo_venda": 0.19,
+     "chance_stop_venda": 0.67,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": 0.08,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Benjamin Cowen está comprando Bitcoin novamente, olhos para Ethereum em seguida",
       "Suspeito de hacker vende US$ 7,9 milhões no TAO da Bittensor para Ethereum, diz Lookonchain"
      ],
      "medo_ganancia": 10.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "VENDA",
-       "resultado_24h_pct": 0.04
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
@@ -149,30 +145,35 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
        "resultado_24h_pct": 1.77
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "COMPRA",
+       "resultado_24h_pct": 1.91
       }
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Balanço sem vantagem nos dois lados, tendência fraca e notícia de venda pesada; melhor ficar de fora",
+     "motivo": "Tendência positiva fraca e valor esperado próximo de zero na compra, sem vantagem clara em nenhum dos lados",
      "cerebro": "GLM 5.3",
-     "quando": "2026-12-30T12:41",
+     "quando": "2026-12-30T13:00",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 952.0,
-     "stop_pct": 6.59,
-     "alvo_pct": 19.78,
-     "var_24h_pct": 12.03,
-     "var_7d_pct": 37.27,
+     "preco": 954.8,
+     "stop_pct": 6.63,
+     "alvo_pct": 19.88,
+     "var_24h_pct": 12.36,
+     "var_7d_pct": 37.68,
      "tendencia_4h": 0.67,
      "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.66,
-     "chance_alvo_venda": 0.11,
-     "chance_stop_venda": 0.66,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": -0.07,
+     "chance_stop_compra": 0.67,
+     "chance_alvo_venda": 0.13,
+     "chance_stop_venda": 0.63,
+     "valor_esperado_compra": -0.02,
+     "valor_esperado_venda": 0.07,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 10.0,
@@ -209,12 +210,18 @@
       }
      ],
      "simbolo": "ZECUSDT",
-     "decisao": "FORA",
-     "confianca": 2,
-     "motivo": "Sem vantagem clara, melhor ficar fora",
+     "decisao": "COMPRA",
+     "confianca": 3,
+     "motivo": "Tendência indica alta, mas retorno esperado baixo",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2026-12-30T12:40",
-     "ev_escolhido": 0
+     "quando": "2026-12-30T12:58",
+     "ev_escolhido": -0.02,
+     "comite": {
+      "aprova": false,
+      "motivo": "Tendência positiva, mas valor esperado de compra negativo",
+      "cerebro": "GPT-OSS 120B"
+     },
+     "vetado": true
     }
    ]
   },
@@ -231,10 +238,10 @@
  },
  "placar": {
   "GPT-OSS 20B": {
-   "vereditos": 288,
-   "acertos": 99,
-   "soma_pct": -413.53,
-   "acerto_pct": 34.4
+   "vereditos": 289,
+   "acertos": 100,
+   "soma_pct": -411.62,
+   "acerto_pct": 34.6
   },
   "GPT-OSS 120B": {
    "vereditos": 39,
@@ -256,33 +263,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 1384.41,
-   "quando": "2026-12-16T08:53",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 55.61,
-   "quando": "2026-12-16T08:53",
-   "resultado": null
-  },
-  {
-   "simbolo": "ZECUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GLM 5.3",
-   "preco": 614.65,
-   "quando": "2026-12-16T08:53",
-   "resultado": null
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -25706,7 +25686,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 1549.18,
    "quando": "2026-12-29T12:42",
-   "resultado": null
+   "resultado": 1.91
   },
   {
    "simbolo": "BTCUSDT",
@@ -27282,11 +27262,38 @@
    "preco": 952.0,
    "quando": "2026-12-30T12:40",
    "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 48692.57,
+   "quando": "2026-12-30T12:59",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GLM 5.3",
+   "preco": 1578.77,
+   "quando": "2026-12-30T13:00",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "COMPRA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 954.8,
+   "quando": "2026-12-30T12:58",
+   "resultado": null
   }
  ],
  "aprendizado": {
   "pesos": {
-   "GPT-OSS 20B": 0.345,
+   "GPT-OSS 20B": 0.347,
    "GPT-OSS 120B": 0.22,
    "Qwen 27B": 0.375,
    "GLM 5.3": 0.333
