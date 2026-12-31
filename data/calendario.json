@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T23:22",
+ "gerado": "2026-12-31T00:14",
  "eventos": [
   {
    "quando": "2026-12-28T09:30",
@@ -21,8 +21,6 @@
   }
  ],
  "balancos": [],
- "hoje_alto_impacto": [
-  "Decisão de juros do Fed"
- ],
- "aviso": "Hoje tem Decisão de juros do Fed: dia de mercado nervoso."
+ "hoje_alto_impacto": [],
+ "aviso": "Sem evento de alto impacto hoje."
 }

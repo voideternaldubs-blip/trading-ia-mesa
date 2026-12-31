@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T20:10",
+ "gerado": "2026-12-31T00:15",
  "documentos": [
   {
    "ticker": "NVDA",
@@ -15,6 +15,22 @@
    "dia": "2026-12-28",
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "AAPL",
+   "form": "4",
+   "dia": "2026-12-30",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/xslF345X06/form4.xml",
+   "descricao": "FORM 4"
+  },
+  {
+   "ticker": "META",
+   "form": "4",
+   "dia": "2026-12-30",
+   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/xslF345X06/ownership.xml",
    "descricao": "FORM 4"
   },
   {
@@ -80,6 +96,14 @@
    "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
    "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
    "descricao": "8-K"
+  },
+  {
+   "ticker": "PLTR",
+   "form": "144",
+   "dia": "2026-12-30",
+   "explica": "Aviso de que alguém de dentro pretende vender ações.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012740/xsl144X01/primary_doc.xml",
+   "descricao": ""
   },
   {
    "ticker": "MU",
