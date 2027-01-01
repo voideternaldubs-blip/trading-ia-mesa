@@ -1,6 +1,6 @@
 {
- "gerado": "2027-01-01T19:00",
- "segundos": 13,
+ "gerado": "2027-01-01T19:30",
+ "segundos": 59,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 155
+   "usados_hoje": 156
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 136
+   "usados_hoje": 137
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 82
+   "usados_hoje": 83
   }
  },
  "andares": {
@@ -40,32 +40,27 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 49026.07,
-     "stop_pct": 3.46,
-     "alvo_pct": 10.39,
-     "var_24h_pct": -0.64,
-     "var_7d_pct": -0.88,
+     "preco": 49112.21,
+     "stop_pct": 3.47,
+     "alvo_pct": 10.41,
+     "var_24h_pct": -0.47,
+     "var_7d_pct": -0.71,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.18,
-     "chance_stop_compra": 0.58,
-     "chance_alvo_venda": 0.11,
+     "chance_alvo_compra": 0.17,
+     "chance_stop_compra": 0.63,
+     "chance_alvo_venda": 0.14,
      "chance_stop_venda": 0.65,
-     "valor_esperado_compra": 0.16,
-     "valor_esperado_venda": -0.09,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": 0.02,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Satoshi-era Bitcoin miner moves $714 million, including coins tied to a Craig Wright rebuttal",
+      "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K",
       "Bitcoin começa 2027 abaixo de US$ 50 mil com ETFs registrando saídas anuais recordes de US$ 7,29 bilhões",
-      "$Bitcoin (BTC.CC)$ fechou seu segundo ano consecutivo no vermelho. 2027 será o ano em que o Bitcoin retornará?",
-      "As opções de Bitcoin avaliam um movimento quase igual na semana após empregos nos EUA e dados de CPI",
-      "As carteiras da era Satoshi continuam acordando. Aqui está quem movimentou seu Bitcoin em 2026"
+      "$Bitcoin (BTC.CC)$ fechou seu segundo ano consecutivo no vermelho. 2027 será o ano em que o Bitcoin retornará?"
      ],
      "medo_ganancia": 19.0,
      "historico_desta_moeda": [
-      {
-       "cerebro": "GPT-OSS 20B",
-       "disse": "COMPRA",
-       "resultado_24h_pct": -1.39
-      },
       {
        "cerebro": "GPT-OSS 20B",
        "disse": "VENDA",
@@ -90,36 +85,36 @@
        "cerebro": "GPT-OSS 20B",
        "disse": "COMPRA",
        "resultado_24h_pct": -2.6
+      },
+      {
+       "cerebro": "GPT-OSS 20B",
+       "disse": "COMPRA",
+       "resultado_24h_pct": -0.05
       }
      ],
      "simbolo": "BTCUSDT",
-     "decisao": "COMPRA",
+     "decisao": "FORA",
      "confianca": 3,
-     "motivo": "Tendência alta, expectativa positiva, risco moderado",
+     "motivo": "Trend bullish, mas histórico mostra perdas nas compras",
      "cerebro": "GPT-OSS 20B",
-     "quando": "2027-01-01T18:59",
-     "ev_escolhido": 0.16,
-     "comite": {
-      "aprova": true,
-      "motivo": "Tendência 4h e valor esperado positivos confirmam a compra",
-      "cerebro": "GPT-OSS 120B"
-     }
+     "quando": "2027-01-01T19:29",
+     "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1615.04,
-     "stop_pct": 3.74,
-     "alvo_pct": 11.21,
-     "var_24h_pct": 1.44,
-     "var_7d_pct": 2.41,
+     "preco": 1612.57,
+     "stop_pct": 3.76,
+     "alvo_pct": 11.28,
+     "var_24h_pct": 1.29,
+     "var_7d_pct": 2.25,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.16,
-     "chance_stop_compra": 0.64,
-     "chance_alvo_venda": 0.15,
-     "chance_stop_venda": 0.64,
-     "valor_esperado_compra": 0.06,
-     "valor_esperado_venda": 0.01,
-     "financiamento_pct": 0.0089,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.67,
+     "chance_alvo_venda": 0.11,
+     "chance_stop_venda": 0.63,
+     "valor_esperado_compra": -0.05,
+     "valor_esperado_venda": -0.04,
+     "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 19.0,
      "historico_desta_moeda": [
@@ -157,25 +152,25 @@
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
      "confianca": 5,
-     "motivo": "Tendência neutra e histórico de perdas consecutivas em compras indicam falta de vantagem clara.",
+     "motivo": "Tendência neutra e histórico de perdas em compras indicam falta de vantagem.",
      "cerebro": "Qwen 27B",
-     "quando": "2027-01-01T18:59",
+     "quando": "2027-01-01T19:29",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 1032.9,
-     "stop_pct": 8.01,
-     "alvo_pct": 24.04,
-     "var_24h_pct": 0.31,
-     "var_7d_pct": 28.69,
+     "preco": 1028.9,
+     "stop_pct": 8.14,
+     "alvo_pct": 24.41,
+     "var_24h_pct": -0.08,
+     "var_7d_pct": 28.2,
      "tendencia_4h": 1.0,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.63,
-     "chance_alvo_venda": 0.07,
-     "chance_stop_venda": 0.59,
-     "valor_esperado_compra": -0.07,
-     "valor_esperado_venda": -0.01,
+     "chance_alvo_compra": 0.16,
+     "chance_stop_compra": 0.57,
+     "chance_alvo_venda": 0.06,
+     "chance_stop_venda": 0.6,
+     "valor_esperado_compra": 0.16,
+     "valor_esperado_venda": -0.05,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 19.0,
@@ -213,10 +208,10 @@
      ],
      "simbolo": "ZECUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "A tendência é de alta, mas o balanço não mostra vantagem real e as últimas compras nessa moeda quase todas deram errado.",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2027-01-01T19:00",
+     "quando": "2027-01-01T19:30",
      "ev_escolhido": 0
     }
    ]
@@ -224,9 +219,7 @@
   "andar2": {
    "nome": "COMITÊ DE RISCO",
    "trabalho": "ranking por valor esperado",
-   "ranking": [
-    "BTCUSDT"
-   ]
+   "ranking": []
   },
   "andar3": {
    "nome": "DIRETORIA",
@@ -238,7 +231,7 @@
   "GPT-OSS 20B": {
    "vereditos": 316,
    "acertos": 160,
-   "soma_pct": 288.11,
+   "soma_pct": 294.02,
    "acerto_pct": 50.6
   },
   "Qwen 27B": {
@@ -255,33 +248,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 4,
-   "cerebro": "Qwen 27B",
-   "preco": 1444.04,
-   "quando": "2026-12-18T14:37",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GLM 5.3",
-   "preco": 55.27,
-   "quando": "2026-12-18T14:38",
-   "resultado": null
-  },
-  {
-   "simbolo": "XRPUSDT",
-   "decisao": "VENDA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 0.7535,
-   "quando": "2026-12-18T14:37",
-   "resultado": -5.96
-  },
   {
    "simbolo": "BTCUSDT",
    "decisao": "FORA",
@@ -25165,7 +25131,7 @@
    "cerebro": "GPT-OSS 20B",
    "preco": 49138.09,
    "quando": "2026-12-31T19:12",
-   "resultado": null
+   "resultado": -0.05
   },
   {
    "simbolo": "ETHUSDT",
@@ -27280,6 +27246,33 @@
    "cerebro": "GLM 5.3",
    "preco": 1032.9,
    "quando": "2027-01-01T19:00",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GPT-OSS 20B",
+   "preco": 49112.21,
+   "quando": "2027-01-01T19:29",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 5,
+   "cerebro": "Qwen 27B",
+   "preco": 1612.57,
+   "quando": "2027-01-01T19:29",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 1028.9,
+   "quando": "2027-01-01T19:30",
    "resultado": null
   }
  ],
