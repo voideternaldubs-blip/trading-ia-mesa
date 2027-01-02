@@ -1,6 +1,6 @@
 {
- "gerado": "2027-01-02T15:53",
- "segundos": 37,
+ "gerado": "2027-01-02T16:11",
+ "segundos": 73,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 129
+   "usados_hoje": 131
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 145
+   "usados_hoje": 146
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 221
+   "usados_hoje": 225
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 46793.38,
-     "stop_pct": 3.54,
-     "alvo_pct": 10.63,
-     "var_24h_pct": -4.7,
-     "var_7d_pct": -5.24,
+     "preco": 47003.49,
+     "stop_pct": 3.38,
+     "alvo_pct": 10.15,
+     "var_24h_pct": -4.25,
+     "var_7d_pct": -5.05,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.15,
-     "chance_stop_compra": 0.63,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.62,
-     "valor_esperado_compra": 0.03,
-     "valor_esperado_venda": 0.04,
+     "chance_alvo_compra": 0.12,
+     "chance_stop_compra": 0.67,
+     "chance_alvo_venda": 0.12,
+     "chance_stop_venda": 0.64,
+     "valor_esperado_compra": -0.11,
+     "valor_esperado_venda": -0.02,
      "financiamento_pct": 0.01,
      "noticias": [
+      "Ataques EUA-Israel ao Irã acabam com a recuperação do Bitcoin no ano novo",
       "Como o preço do Bitcoin se move quando os ETFs à vista dos EUA fecham",
       "O preço do Bitcoin cai 5% enquanto o Irã atinge o sentimento de risco global",
-      "A recuperação do preço do Bitcoin enfrenta ventos contrários à medida que os riscos persistem: cairá abaixo de US$ 40 mil?",
-      "O grande retiro de caixas eletrônicos Bitcoin de 2026: como 12.327 máquinas desapareceram"
+      "A recuperação do preço do Bitcoin enfrenta ventos contrários à medida que os riscos persistem: cairá abaixo de US$ 40 mil?"
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
@@ -94,26 +94,26 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 4,
-     "motivo": "Valor esperado perto de zero, tendência fraca e quedas recentes mostram que comprar esta moeda já falhou várias vezes, então não há vantagem clara nem para cima nem para baixo.",
+     "confianca": 3,
+     "motivo": "Tendência fraca e expectativa negativa para compra, com histórico mostrando que comprar esta moeda vem dando erro repetido.",
      "cerebro": "GLM 5.3",
-     "quando": "2027-01-02T15:53",
+     "quando": "2027-01-02T16:10",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1493.06,
-     "stop_pct": 4.29,
-     "alvo_pct": 12.86,
-     "var_24h_pct": -7.67,
-     "var_7d_pct": -5.23,
+     "preco": 1501.23,
+     "stop_pct": 4.15,
+     "alvo_pct": 12.46,
+     "var_24h_pct": -6.84,
+     "var_7d_pct": -5.05,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.11,
-     "chance_stop_compra": 0.66,
+     "chance_alvo_compra": 0.1,
+     "chance_stop_compra": 0.58,
      "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.56,
-     "valor_esperado_compra": -0.14,
-     "valor_esperado_venda": 0.12,
+     "chance_stop_venda": 0.59,
+     "valor_esperado_compra": 0.0,
+     "valor_esperado_venda": 0.06,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 12.0,
@@ -151,26 +151,26 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "confianca": 4,
+     "motivo": "Valor esperado perto de zero nos dois lados, tendência fraca e seis compras seguidoras erradas nesta moeda não justificam nova entrada.",
      "cerebro": "GLM 5.3",
-     "quando": "2027-01-02T15:53",
+     "quando": "2027-01-02T16:10",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 912.1,
-     "stop_pct": 9.21,
-     "alvo_pct": 27.64,
-     "var_24h_pct": -10.88,
-     "var_7d_pct": 13.28,
+     "preco": 915.0,
+     "stop_pct": 8.66,
+     "alvo_pct": 25.97,
+     "var_24h_pct": -11.17,
+     "var_7d_pct": 13.19,
      "tendencia_4h": 1.0,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.5,
-     "chance_alvo_venda": 0.03,
-     "chance_stop_venda": 0.52,
-     "valor_esperado_compra": 0.15,
-     "valor_esperado_venda": -0.01,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.56,
+     "chance_alvo_venda": 0.05,
+     "chance_stop_venda": 0.57,
+     "valor_esperado_compra": 0.09,
+     "valor_esperado_venda": -0.03,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 12.0,
@@ -208,26 +208,26 @@
      ],
      "simbolo": "ZECUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
+     "confianca": 3,
+     "motivo": "Queda forte de 24h com todas as compras anteriores dando prejuízo e ganho esperado perto de zero, então não há vantagem clara.",
      "cerebro": "GLM 5.3",
-     "quando": "2027-01-02T15:53",
+     "quando": "2027-01-02T16:10",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 56.97,
-     "stop_pct": 4.44,
-     "alvo_pct": 13.32,
-     "var_24h_pct": -5.96,
-     "var_7d_pct": -5.11,
+     "preco": 57.17,
+     "stop_pct": 4.2,
+     "alvo_pct": 12.59,
+     "var_24h_pct": -5.94,
+     "var_7d_pct": -5.22,
      "tendencia_4h": 0.0,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.57,
-     "chance_alvo_venda": 0.08,
-     "chance_stop_venda": 0.61,
-     "valor_esperado_compra": 0.11,
-     "valor_esperado_venda": -0.04,
+     "chance_alvo_compra": 0.12,
+     "chance_stop_compra": 0.61,
+     "chance_alvo_venda": 0.11,
+     "chance_stop_venda": 0.63,
+     "valor_esperado_compra": 0.02,
+     "valor_esperado_venda": -0.09,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 12.0,
@@ -265,10 +265,10 @@
      ],
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
-     "confianca": 3,
-     "motivo": "Sem tendência definida e valor esperado fraco dos dois lados, não há vantagem clara para entrar.",
+     "confianca": 1,
+     "motivo": "",
      "cerebro": "GLM 5.3",
-     "quando": "2027-01-02T15:53",
+     "quando": "2027-01-02T16:11",
      "ev_escolhido": 0
     }
    ]
@@ -311,42 +311,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 47003.04,
-   "quando": "2026-12-19T10:50",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 5,
-   "cerebro": "Qwen 27B",
-   "preco": 1564.94,
-   "quando": "2026-12-19T10:50",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 59.94,
-   "quando": "2026-12-19T10:52",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 47166.17,
-   "quando": "2026-12-19T11:20",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "FORA",
@@ -27345,6 +27309,42 @@
    "cerebro": "GLM 5.3",
    "preco": 56.97,
    "quando": "2027-01-02T15:53",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GLM 5.3",
+   "preco": 47003.49,
+   "quando": "2027-01-02T16:10",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GLM 5.3",
+   "preco": 1501.23,
+   "quando": "2027-01-02T16:10",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 3,
+   "cerebro": "GLM 5.3",
+   "preco": 915.0,
+   "quando": "2027-01-02T16:10",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 1,
+   "cerebro": "GLM 5.3",
+   "preco": 57.17,
+   "quando": "2027-01-02T16:11",
    "resultado": null
   }
  ],
