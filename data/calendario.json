@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-02T03:02",
+ "gerado": "2027-01-02T03:50",
  "eventos": [
   {
    "quando": "2026-12-28T09:30",
@@ -16,6 +16,15 @@
    "nome": "Decisão de juros do Fed",
    "explica": "O Banco Central dos EUA decide os juros. É o evento que mais mexe com bolsa e cripto no mundo.",
    "impacto": "alto",
+   "previsto": "",
+   "anterior": ""
+  },
+  {
+   "quando": "2027-01-02T09:00",
+   "titulo": "President Trump Speaks",
+   "nome": "President Trump Speaks",
+   "explica": "Indicador econômico dos EUA. Impacto conforme a surpresa em relação ao esperado.",
+   "impacto": "médio",
    "previsto": "",
    "anterior": ""
   }
