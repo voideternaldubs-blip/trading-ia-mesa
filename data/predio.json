@@ -1,6 +1,6 @@
 {
- "gerado": "2027-01-02T06:34",
- "segundos": 799,
+ "gerado": "2027-01-02T06:52",
+ "segundos": 80,
  "cerebros": {
   "GPT-OSS 120B": {
    "papel": "comite",
@@ -10,12 +10,12 @@
   "GPT-OSS 20B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 44
+   "usados_hoje": 46
   },
   "Qwen 27B": {
    "papel": "analista",
    "limite_dia": 900,
-   "usados_hoje": 45
+   "usados_hoje": 47
   },
   "Kimi K3.1": {
    "papel": "comite",
@@ -25,7 +25,7 @@
   "GLM 5.3": {
    "papel": "analista",
    "limite_dia": 5000,
-   "usados_hoje": 66
+   "usados_hoje": 70
   }
  },
  "andares": {
@@ -40,24 +40,24 @@
    "analistas": [
     {
      "moeda": "BTC",
-     "preco": 46930.0,
+     "preco": 46907.02,
      "stop_pct": 3.72,
      "alvo_pct": 11.16,
-     "var_24h_pct": -5.04,
-     "var_7d_pct": -4.67,
+     "var_24h_pct": -5.09,
+     "var_7d_pct": -4.72,
      "tendencia_4h": 0.67,
      "chance_alvo_compra": 0.14,
-     "chance_stop_compra": 0.61,
-     "chance_alvo_venda": 0.15,
+     "chance_stop_compra": 0.63,
+     "chance_alvo_venda": 0.13,
      "chance_stop_venda": 0.6,
-     "valor_esperado_compra": 0.08,
-     "valor_esperado_venda": 0.07,
+     "valor_esperado_compra": 0.0,
+     "valor_esperado_venda": 0.04,
      "financiamento_pct": 0.01,
      "noticias": [
-      "Previsão de preço do Bitcoin: padrão de alta prepara cenário para rompimento acima de US$ 50 mil",
-      "A Lei CLARITY falhou em 2026 – o que significa e o que vem a seguir",
-      "Mercado criptográfico hoje, 1º de janeiro: Bitcoin começa 2027 no vermelho após um ano brutal. A criptografia pode encenar um retorno?",
-      "EL SALVADOR CONTINUA COMPRANDO BITCOIN 🇸🇻"
+      "‘Perspectiva alterada’ da escalada: petróleo sobe, bitcoin cai após novos ataques dos EUA ao Irã",
+      "Hack do Alby Hub drena bitcoin e coloca proprietários de nós Lightning em alerta",
+      "‘Perspectiva alterada’ da escalada: petróleo sobe, bitcoin cai após ataques ao Irã",
+      "Previsão de preço do Bitcoin: padrão de alta prepara cenário para rompimento acima de US$ 50 mil"
      ],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
@@ -94,26 +94,26 @@
      ],
      "simbolo": "BTCUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
-     "cerebro": "sem IA (regra)",
-     "quando": "2027-01-02T06:29",
+     "confianca": 4,
+     "motivo": "Valor esperado zerado dos dois lados e chance de stop muito maior que de alvo; sem vantagem clara, melhor ficar de fora.",
+     "cerebro": "GLM 5.3",
+     "quando": "2027-01-02T06:52",
      "ev_escolhido": 0
     },
     {
      "moeda": "ETH",
-     "preco": 1527.09,
-     "stop_pct": 4.17,
-     "alvo_pct": 12.51,
-     "var_24h_pct": -4.58,
-     "var_7d_pct": -2.6,
+     "preco": 1524.53,
+     "stop_pct": 4.18,
+     "alvo_pct": 12.53,
+     "var_24h_pct": -4.74,
+     "var_7d_pct": -2.77,
      "tendencia_4h": 0.67,
-     "chance_alvo_compra": 0.12,
-     "chance_stop_compra": 0.61,
-     "chance_alvo_venda": 0.13,
-     "chance_stop_venda": 0.55,
-     "valor_esperado_compra": 0.01,
-     "valor_esperado_venda": 0.12,
+     "chance_alvo_compra": 0.15,
+     "chance_stop_compra": 0.6,
+     "chance_alvo_venda": 0.11,
+     "chance_stop_venda": 0.58,
+     "valor_esperado_compra": 0.07,
+     "valor_esperado_venda": 0.05,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 12.0,
@@ -151,27 +151,27 @@
      ],
      "simbolo": "ETHUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
-     "cerebro": "sem IA (regra)",
-     "quando": "2027-01-02T06:32",
+     "confianca": 4,
+     "motivo": "Tendência fraca e valor esperado perto de zero nos dois lados, com histórico de seis compras seguidas perdedoras nesta moeda.",
+     "cerebro": "GLM 5.3",
+     "quando": "2027-01-02T06:52",
      "ev_escolhido": 0
     },
     {
      "moeda": "ZEC",
-     "preco": 907.5,
-     "stop_pct": 9.84,
-     "alvo_pct": 29.53,
-     "var_24h_pct": -11.01,
-     "var_7d_pct": 12.79,
+     "preco": 901.7,
+     "stop_pct": 9.91,
+     "alvo_pct": 29.72,
+     "var_24h_pct": -11.58,
+     "var_7d_pct": 12.07,
      "tendencia_4h": 1.0,
-     "chance_alvo_compra": 0.12,
-     "chance_stop_compra": 0.49,
+     "chance_alvo_compra": 0.08,
+     "chance_stop_compra": 0.52,
      "chance_alvo_venda": 0.02,
-     "chance_stop_venda": 0.54,
-     "valor_esperado_compra": 0.11,
-     "valor_esperado_venda": -0.04,
-     "financiamento_pct": 0.01,
+     "chance_stop_venda": 0.5,
+     "valor_esperado_compra": 0.01,
+     "valor_esperado_venda": 0.04,
+     "financiamento_pct": 0.0118,
      "noticias": [],
      "medo_ganancia": 12.0,
      "historico_desta_moeda": [
@@ -208,26 +208,26 @@
      ],
      "simbolo": "ZECUSDT",
      "decisao": "FORA",
-     "confianca": 1,
-     "motivo": "",
-     "cerebro": "sem IA (regra)",
-     "quando": "2027-01-02T06:29",
+     "confianca": 4,
+     "motivo": "Valor esperado perto de zero e seis compras seguidas perdedoras nesta moeda; sem vantagem clara.",
+     "cerebro": "GLM 5.3",
+     "quando": "2027-01-02T06:52",
      "ev_escolhido": 0
     },
     {
      "moeda": "SOL",
-     "preco": 57.51,
-     "stop_pct": 4.47,
-     "alvo_pct": 13.41,
-     "var_24h_pct": -4.44,
-     "var_7d_pct": -4.02,
+     "preco": 57.4,
+     "stop_pct": 4.48,
+     "alvo_pct": 13.44,
+     "var_24h_pct": -4.62,
+     "var_7d_pct": -4.21,
      "tendencia_4h": 0.0,
-     "chance_alvo_compra": 0.13,
-     "chance_stop_compra": 0.56,
-     "chance_alvo_venda": 0.08,
-     "chance_stop_venda": 0.58,
-     "valor_esperado_compra": 0.09,
-     "valor_esperado_venda": -0.01,
+     "chance_alvo_compra": 0.12,
+     "chance_stop_compra": 0.6,
+     "chance_alvo_venda": 0.09,
+     "chance_stop_venda": 0.57,
+     "valor_esperado_compra": -0.02,
+     "valor_esperado_venda": 0.03,
      "financiamento_pct": 0.01,
      "noticias": [],
      "medo_ganancia": 12.0,
@@ -266,9 +266,9 @@
      "simbolo": "SOLUSDT",
      "decisao": "FORA",
      "confianca": 4,
-     "motivo": "Sem tendência definida e valor esperado perto de zero nos dois lados, com histórico de chamadas de venda erradas nesta moeda.",
+     "motivo": "Sem tendência definida e balanço neutro; além disso, vendas anteriores nesta moeda erraram repetidamente, então não há vantagem clara.",
      "cerebro": "GLM 5.3",
-     "quando": "2027-01-02T06:34",
+     "quando": "2027-01-02T06:52",
      "ev_escolhido": 0
     }
    ]
@@ -311,42 +311,6 @@
   }
  },
  "historico": [
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 46245.44,
-   "quando": "2026-12-19T01:23",
-   "resultado": null
-  },
-  {
-   "simbolo": "ETHUSDT",
-   "decisao": "FORA",
-   "confianca": 2,
-   "cerebro": "Qwen 27B",
-   "preco": 1545.67,
-   "quando": "2026-12-19T01:23",
-   "resultado": null
-  },
-  {
-   "simbolo": "SOLUSDT",
-   "decisao": "FORA",
-   "confianca": 3,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 58.98,
-   "quando": "2026-12-19T01:24",
-   "resultado": null
-  },
-  {
-   "simbolo": "BTCUSDT",
-   "decisao": "FORA",
-   "confianca": 1,
-   "cerebro": "GPT-OSS 20B",
-   "preco": 46993.0,
-   "quando": "2026-12-19T01:54",
-   "resultado": null
-  },
   {
    "simbolo": "ETHUSDT",
    "decisao": "FORA",
@@ -27345,6 +27309,42 @@
    "cerebro": "GLM 5.3",
    "preco": 57.51,
    "quando": "2027-01-02T06:34",
+   "resultado": null
+  },
+  {
+   "simbolo": "BTCUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GLM 5.3",
+   "preco": 46907.02,
+   "quando": "2027-01-02T06:52",
+   "resultado": null
+  },
+  {
+   "simbolo": "ETHUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GLM 5.3",
+   "preco": 1524.53,
+   "quando": "2027-01-02T06:52",
+   "resultado": null
+  },
+  {
+   "simbolo": "ZECUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GLM 5.3",
+   "preco": 901.7,
+   "quando": "2027-01-02T06:52",
+   "resultado": null
+  },
+  {
+   "simbolo": "SOLUSDT",
+   "decisao": "FORA",
+   "confianca": 4,
+   "cerebro": "GLM 5.3",
+   "preco": 57.4,
+   "quando": "2027-01-02T06:52",
    "resultado": null
   }
  ],
