@@ -1,22 +1,6 @@
 {
- "gerado": "2027-01-01T22:10",
+ "gerado": "2027-01-02T02:14",
  "documentos": [
-  {
-   "ticker": "NVDA",
-   "form": "4",
-   "dia": "2026-12-28",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml",
-   "descricao": "FORM 4"
-  },
-  {
-   "ticker": "NVDA",
-   "form": "4",
-   "dia": "2026-12-28",
-   "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml",
-   "descricao": "FORM 4"
-  },
   {
    "ticker": "AAPL",
    "form": "4",
@@ -32,14 +16,6 @@
    "explica": "Um diretor ou grande acionista negociou ações da própria empresa.",
    "link": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/xslF345X06/ownership.xml",
    "descricao": "FORM 4"
-  },
-  {
-   "ticker": "META",
-   "form": "144",
-   "dia": "2026-12-28",
-   "explica": "Aviso de que alguém de dentro pretende vender ações.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml",
-   "descricao": ""
   },
   {
    "ticker": "GOOGL",
@@ -136,14 +112,6 @@
    "explica": "Aviso de que alguém de dentro pretende vender ações.",
    "link": "https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/xsl144X01/primary_doc.xml",
    "descricao": ""
-  },
-  {
-   "ticker": "MSTR",
-   "form": "8-K",
-   "dia": "2026-12-28",
-   "explica": "Evento importante comunicado oficialmente (mudança na diretoria, aquisição, resultado, processo).",
-   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
-   "descricao": "8-K"
   }
  ],
  "compras_de_diretores": []
