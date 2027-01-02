@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-02T16:02",
+ "gerado": "2027-01-02T16:09",
  "fim": "2026-11-30",
  "dias_restantes": -33,
  "robos": [
@@ -28,13 +28,13 @@
   {
    "robo": "Tendência cripto",
    "inicial": 100.0,
-   "atual": 105.43,
-   "retorno_pct": 5.43,
+   "atual": 104.76,
+   "retorno_pct": 4.76,
    "operacoes": 0,
    "acerto_pct": null,
    "ganho_medio": null,
    "perda_media": null,
-   "maior_queda_pct": -21.81
+   "maior_queda_pct": -22.01
   },
   {
    "robo": "Ações EUA (Alpaca)",
